@@ -1,5 +1,5 @@
 lockfile_version: '1'
-generated_at: '2026-11-28T15:07:11.259609+00:00'
+generated_at: '2026-11-30T08:00:39.816532+00:00'
 apm_version: 0.33.0
 dependencies:
 - repo_url: mekras/apm-marketplace
@@ -11741,7 +11741,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:aa5f9be26c2e1e21e9a5bf003ee41b683364a2e1d41c8a62ba55c7c87dcea18e
+  content_hash: sha256:1596b053e361c9ac4bea398e0ee9cee8a111ec96e3ad94afaf4a7ff382a7e45a
 - kind: project-relative
   target: claude
   value: .claude/skills/ait-req-analysis/evals/result-scenarios.json
@@ -11750,7 +11750,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:70303d4974a142852cd5ab2f88d4c176bf7ec7e96129c7d90082275a9e30c3e9
+  content_hash: sha256:e27d5c43d3a143390a67d4c46d434cf6730b865d307654137612f1c11f723700
 - kind: project-relative
   target: claude
   value: .claude/skills/ait-req-analysis/evals/triggers.json
@@ -11777,7 +11777,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:35a0a660bd70a038828d286f9019408e9ceeea276e20620673700fb9a478932f
+  content_hash: sha256:5eef3a7395023165973dff2278a01c0933588e76549ed49f6714eafff5f1f164
 - kind: project-relative
   target: claude
   value: .claude/skills/ait-req-elicitation
@@ -17735,7 +17735,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:aa5f9be26c2e1e21e9a5bf003ee41b683364a2e1d41c8a62ba55c7c87dcea18e
+  content_hash: sha256:1596b053e361c9ac4bea398e0ee9cee8a111ec96e3ad94afaf4a7ff382a7e45a
 - kind: project-relative
   target: legacy
   value: .agents/skills/ait-req-analysis/evals/result-scenarios.json
@@ -17744,7 +17744,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:70303d4974a142852cd5ab2f88d4c176bf7ec7e96129c7d90082275a9e30c3e9
+  content_hash: sha256:e27d5c43d3a143390a67d4c46d434cf6730b865d307654137612f1c11f723700
 - kind: project-relative
   target: legacy
   value: .agents/skills/ait-req-analysis/evals/triggers.json
@@ -17771,7 +17771,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:35a0a660bd70a038828d286f9019408e9ceeea276e20620673700fb9a478932f
+  content_hash: sha256:5eef3a7395023165973dff2278a01c0933588e76549ed49f6714eafff5f1f164
 - kind: project-relative
   target: legacy
   value: .agents/skills/ait-req-elicitation
@@ -19958,11 +19958,11 @@ local_deployed_file_hashes:
   .agents/skills/ait-reliability/evals/triggers.json: sha256:2fd9d6a5c3ea113bdb4dcda44d4c95d8cace2e7198416bf0f4c6455728eb5d6d
   .agents/skills/ait-reliability/references/concepts.md: sha256:093d1c0313833c27eed1d86ac5b08489a0d7e4516a895cfcc77748d4c3bfee7a
   .agents/skills/ait-reliability/references/operational-reliability.md: sha256:2d8f3fd5759f730293dfc59fb7c3139b604c85dbb822fff29d6be6d5064ad2f8
-  .agents/skills/ait-req-analysis/SKILL.md: sha256:aa5f9be26c2e1e21e9a5bf003ee41b683364a2e1d41c8a62ba55c7c87dcea18e
-  .agents/skills/ait-req-analysis/evals/result-scenarios.json: sha256:70303d4974a142852cd5ab2f88d4c176bf7ec7e96129c7d90082275a9e30c3e9
+  .agents/skills/ait-req-analysis/SKILL.md: sha256:1596b053e361c9ac4bea398e0ee9cee8a111ec96e3ad94afaf4a7ff382a7e45a
+  .agents/skills/ait-req-analysis/evals/result-scenarios.json: sha256:e27d5c43d3a143390a67d4c46d434cf6730b865d307654137612f1c11f723700
   .agents/skills/ait-req-analysis/evals/triggers.json: sha256:9dbe2bd05dd0d01d4d79c4622bbfd525f8d250a99aa64660292d202459bd6240
   .agents/skills/ait-req-analysis/references/business-rules.md: sha256:f676034d1d24b504eca99597fa2191f2152631581ce6c55cbd07ad25b46083cf
-  .agents/skills/ait-req-analysis/references/guiding-statements.md: sha256:35a0a660bd70a038828d286f9019408e9ceeea276e20620673700fb9a478932f
+  .agents/skills/ait-req-analysis/references/guiding-statements.md: sha256:5eef3a7395023165973dff2278a01c0933588e76549ed49f6714eafff5f1f164
   .agents/skills/ait-req-elicitation/SKILL.md: sha256:d74ee04d6b51bedc1049fa7a0c0c66b63fe7c362ddb09e54290e3c31e4d087ed
   .agents/skills/ait-req-elicitation/evals/result-scenarios.json: sha256:68335b024f577df12a6cbb5bd89c63c19e27f933574143a816884cfebb5539d5
   .agents/skills/ait-req-elicitation/evals/triggers.json: sha256:02524f8ed97d73973ba8915d068b50e099d31e616357971bc43cd40032e78971
@@ -20298,11 +20298,11 @@ local_deployed_file_hashes:
   .claude/skills/ait-reliability/evals/triggers.json: sha256:2fd9d6a5c3ea113bdb4dcda44d4c95d8cace2e7198416bf0f4c6455728eb5d6d
   .claude/skills/ait-reliability/references/concepts.md: sha256:093d1c0313833c27eed1d86ac5b08489a0d7e4516a895cfcc77748d4c3bfee7a
   .claude/skills/ait-reliability/references/operational-reliability.md: sha256:2d8f3fd5759f730293dfc59fb7c3139b604c85dbb822fff29d6be6d5064ad2f8
-  .claude/skills/ait-req-analysis/SKILL.md: sha256:aa5f9be26c2e1e21e9a5bf003ee41b683364a2e1d41c8a62ba55c7c87dcea18e
-  .claude/skills/ait-req-analysis/evals/result-scenarios.json: sha256:70303d4974a142852cd5ab2f88d4c176bf7ec7e96129c7d90082275a9e30c3e9
+  .claude/skills/ait-req-analysis/SKILL.md: sha256:1596b053e361c9ac4bea398e0ee9cee8a111ec96e3ad94afaf4a7ff382a7e45a
+  .claude/skills/ait-req-analysis/evals/result-scenarios.json: sha256:e27d5c43d3a143390a67d4c46d434cf6730b865d307654137612f1c11f723700
   .claude/skills/ait-req-analysis/evals/triggers.json: sha256:9dbe2bd05dd0d01d4d79c4622bbfd525f8d250a99aa64660292d202459bd6240
   .claude/skills/ait-req-analysis/references/business-rules.md: sha256:f676034d1d24b504eca99597fa2191f2152631581ce6c55cbd07ad25b46083cf
-  .claude/skills/ait-req-analysis/references/guiding-statements.md: sha256:35a0a660bd70a038828d286f9019408e9ceeea276e20620673700fb9a478932f
+  .claude/skills/ait-req-analysis/references/guiding-statements.md: sha256:5eef3a7395023165973dff2278a01c0933588e76549ed49f6714eafff5f1f164
   .claude/skills/ait-req-elicitation/SKILL.md: sha256:d74ee04d6b51bedc1049fa7a0c0c66b63fe7c362ddb09e54290e3c31e4d087ed
   .claude/skills/ait-req-elicitation/evals/result-scenarios.json: sha256:68335b024f577df12a6cbb5bd89c63c19e27f933574143a816884cfebb5539d5
   .claude/skills/ait-req-elicitation/evals/triggers.json: sha256:02524f8ed97d73973ba8915d068b50e099d31e616357971bc43cd40032e78971
