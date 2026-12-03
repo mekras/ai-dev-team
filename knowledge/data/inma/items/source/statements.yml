@@ -7,11 +7,11 @@ statements:
     item_id: INMA-source
     kind: limitation
     text: >-
-      Обзорный слой книги не подтверждает полное извлечение: карта охвата
-      отмечает ещё не обработанные части.
-    excerpt: Карта охвата показывает незавершённую обработку.
+      Обзорный слой не заменяет первоисточник: карта фиксирует охват частей
+      книги, но не размечает каждый абзац как отдельное утверждение.
+    excerpt: Охват фиксируется по частям книги.
     artifact: normalized-source.md
-    checked_at: "2026-08-12"
+    checked_at: "2026-12-02"
     checked_by: primary-agent
     locator: раздел «Ограничения»
     scope:
@@ -28,5 +28,5 @@ statements:
     confidence: high
     temporal_status: unknown
     corroboration: single_source
-    limitations: [Карта охвата содержит отложенные части книги.]
+    limitations: [Для сверки формулировок нужен первоисточник.]
     open_questions: []

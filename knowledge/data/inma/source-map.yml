@@ -1,7 +1,7 @@
 source_map_version: 1
 source_id: INMA
 long_source: true
-updated_at: "2026-08-03"
+updated_at: "2026-12-02"
 
 extraction_passport:
   format: pdf
@@ -11,8 +11,9 @@ extraction_passport:
   metadata_source: pdfinfo
   extraction_tool: pdftotext
   extraction_status: >-
-    Текст извлечён локально. Нормализованы только выбранные
-    фрагменты, поэтому сплошное извлечение знаний не завершено.
+    Выгрузка воспроизведена из локального PDF командой pdftotext -layout.
+    Разобраны все части по карте. В Git сохранены краткие утверждения,
+    а исходный текст проверяется по локальной выгрузке.
   publication_safety: >-
     В Git хранятся только метаданные, краткие производные фрагменты
     и утверждения. Полный PDF и текст остаются в локальном слое.
@@ -103,77 +104,123 @@ structure:
 coverage:
   units:
     - unit_id: front-matter
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-031
+        - items/text/statements.yml#INMA-032
+        - items/text/statements.yml#INMA-033
     - unit_id: introduction
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Есть частичный фрагмент, но сплошной охват не проверен.
+      status: extracted
       artifacts:
         - items/fragment-process/process-before-code.md
+        - items/text/normalized.md
       statements:
         - items/fragment-process/statements.yml#INMA-001
         - items/fragment-process/statements.yml#INMA-002
         - items/fragment-process/statements.yml#INMA-003
+        - items/text/statements.yml#INMA-034
+        - items/text/statements.yml#INMA-035
+        - items/text/statements.yml#INMA-036
+        - items/text/statements.yml#INMA-037
     - unit_id: chapter-01
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/fragment-process/process-before-code.md
+        - items/text/normalized.md
+      statements:
+        - items/fragment-process/statements.yml#INMA-001
+        - items/fragment-process/statements.yml#INMA-002
+        - items/fragment-process/statements.yml#INMA-003
+        - items/text/statements.yml#INMA-038
+        - items/text/statements.yml#INMA-039
+        - items/text/statements.yml#INMA-040
+        - items/text/statements.yml#INMA-041
+        - items/text/statements.yml#INMA-042
+        - items/text/statements.yml#INMA-043
     - unit_id: chapter-02
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/fragment-process/process-before-code.md
+        - items/text/normalized.md
+      statements:
+        - items/fragment-process/statements.yml#INMA-002
+        - items/text/statements.yml#INMA-044
+        - items/text/statements.yml#INMA-045
+        - items/text/statements.yml#INMA-046
+        - items/text/statements.yml#INMA-047
+        - items/text/statements.yml#INMA-048
+        - items/text/statements.yml#INMA-049
     - unit_id: chapter-03
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/fragment-features/features-vs-goals.md
+        - items/text/normalized.md
+      statements:
+        - items/fragment-features/statements.yml#INMA-004
+        - items/fragment-features/statements.yml#INMA-005
+        - items/text/statements.yml#INMA-050
+        - items/text/statements.yml#INMA-051
+        - items/text/statements.yml#INMA-052
+        - items/text/statements.yml#INMA-053
+        - items/text/statements.yml#INMA-054
+        - items/text/statements.yml#INMA-055
+        - items/text/statements.yml#INMA-056
     - unit_id: chapter-04
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-057
+        - items/text/statements.yml#INMA-058
+        - items/text/statements.yml#INMA-059
+        - items/text/statements.yml#INMA-060
+        - items/text/statements.yml#INMA-061
+        - items/text/statements.yml#INMA-062
     - unit_id: chapter-05
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-063
+        - items/text/statements.yml#INMA-064
+        - items/text/statements.yml#INMA-065
+        - items/text/statements.yml#INMA-066
     - unit_id: chapter-06
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-067
+        - items/text/statements.yml#INMA-068
+        - items/text/statements.yml#INMA-069
+        - items/text/statements.yml#INMA-070
+        - items/text/statements.yml#INMA-071
     - unit_id: chapter-07
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-072
+        - items/text/statements.yml#INMA-073
+        - items/text/statements.yml#INMA-074
+        - items/text/statements.yml#INMA-075
     - unit_id: chapter-08
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-076
+        - items/text/statements.yml#INMA-077
+        - items/text/statements.yml#INMA-078
+        - items/text/statements.yml#INMA-079
+        - items/text/statements.yml#INMA-080
     - unit_id: chapter-09
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: >-
-        Основные разделы о выявлении и конкретизации персонажей обработаны,
-        но сплошной охват главы не проверен.
+      status: extracted
       artifacts:
         - items/fragment-personas/personas-goals-scenarios.md
+        - items/text/normalized.md
       statements:
         - items/fragment-personas/statements.yml#INMA-006
         - items/fragment-personas/statements.yml#INMA-007
@@ -182,14 +229,19 @@ coverage:
         - items/fragment-personas/statements.yml#INMA-026
         - items/fragment-personas/statements.yml#INMA-027
         - items/fragment-personas/statements.yml#INMA-028
+        - items/text/statements.yml#INMA-081
+        - items/text/statements.yml#INMA-082
+        - items/text/statements.yml#INMA-083
+        - items/text/statements.yml#INMA-084
+        - items/text/statements.yml#INMA-085
+        - items/text/statements.yml#INMA-086
+        - items/text/statements.yml#INMA-087
+        - items/text/statements.yml#INMA-088
     - unit_id: chapter-10
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: >-
-        Разделы о целях и их примерах обработаны. Остальная часть
-        главы о поведении и вежливости продукта ещё не извлечена.
+      status: extracted
       artifacts:
         - items/fragment-personas/personas-goals-scenarios.md
+        - items/text/normalized.md
       statements:
         - items/fragment-personas/statements.yml#INMA-008
         - items/fragment-personas/statements.yml#INMA-009
@@ -204,34 +256,70 @@ coverage:
         - items/fragment-personas/statements.yml#INMA-021
         - items/fragment-personas/statements.yml#INMA-022
         - items/fragment-personas/statements.yml#INMA-023
+        - items/text/statements.yml#INMA-089
+        - items/text/statements.yml#INMA-090
+        - items/text/statements.yml#INMA-091
+        - items/text/statements.yml#INMA-092
+        - items/text/statements.yml#INMA-093
+        - items/text/statements.yml#INMA-094
+        - items/text/statements.yml#INMA-095
+        - items/text/statements.yml#INMA-096
     - unit_id: chapter-11
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сценарии обработаны частично, сплошной охват главы не проверен.
+      status: extracted
       artifacts:
         - items/fragment-personas/personas-goals-scenarios.md
+        - items/text/normalized.md
       statements:
         - items/fragment-personas/statements.yml#INMA-010
         - items/fragment-personas/statements.yml#INMA-011
         - items/fragment-personas/statements.yml#INMA-012
+        - items/text/statements.yml#INMA-097
+        - items/text/statements.yml#INMA-098
+        - items/text/statements.yml#INMA-099
+        - items/text/statements.yml#INMA-100
+        - items/text/statements.yml#INMA-101
+        - items/text/statements.yml#INMA-102
+        - items/text/statements.yml#INMA-103
     - unit_id: chapter-12
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-104
+        - items/text/statements.yml#INMA-105
+        - items/text/statements.yml#INMA-106
+        - items/text/statements.yml#INMA-107
+        - items/text/statements.yml#INMA-108
+        - items/text/statements.yml#INMA-109
+        - items/text/statements.yml#INMA-110
     - unit_id: chapter-13
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-111
+        - items/text/statements.yml#INMA-112
+        - items/text/statements.yml#INMA-113
+        - items/text/statements.yml#INMA-114
+        - items/text/statements.yml#INMA-115
+        - items/text/statements.yml#INMA-116
+        - items/text/statements.yml#INMA-117
+        - items/text/statements.yml#INMA-118
+        - items/text/statements.yml#INMA-119
+        - items/text/statements.yml#INMA-127
     - unit_id: chapter-14
-      status: postponed
-      blocker_code: owner_decision_required
-      reason: Сплошное извлечение знаний ещё не выполнено.
-      artifacts: []
-      statements: []
+      status: extracted
+      artifacts:
+        - items/text/normalized.md
+      statements:
+        - items/text/statements.yml#INMA-120
+        - items/text/statements.yml#INMA-121
+        - items/text/statements.yml#INMA-122
+        - items/text/statements.yml#INMA-123
+        - items/text/statements.yml#INMA-124
+        - items/text/statements.yml#INMA-125
+        - items/text/statements.yml#INMA-126
+        - items/text/statements.yml#INMA-128
 
 quality_limitations:
   - >-

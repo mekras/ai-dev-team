@@ -14733,10 +14733,10 @@ statements:
   path: data/inma/items/source/statements.yml
   status: null
   kind: limitation
-  text: 'Обзорный слой книги не подтверждает полное извлечение: карта охвата отмечает
-    ещё не обработанные части.'
+  text: 'Обзорный слой не заменяет первоисточник: карта фиксирует охват частей книги,
+    но не размечает каждый абзац как отдельное утверждение.'
   artifact: normalized-source.md
-  checked_at: '2026-08-12'
+  checked_at: '2026-12-02'
   processing_status:
     extraction: complete
     traceability: passed
@@ -14749,7 +14749,7 @@ statements:
   temporal_status: unknown
   corroboration: single_source
   limitations:
-  - Карта охвата содержит отложенные части книги.
+  - Для сверки формулировок нужен первоисточник.
 - id: INMA-030
   source_id: INMA
   item_id: INMA-text
@@ -14773,6 +14773,2317 @@ statements:
   corroboration: single_source
   limitations:
   - Полный текст не публикуется в Git.
+- id: INMA-031
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Биографическая справка и благодарности дают контекст происхождения авторского
+    метода: Купер опирается на практику разработки и на работу команды проектировщиков
+    и клиентов.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-032
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Научный редактор русского издания связывает слабое внимание к эргономике с
+    тем, что заказчики не учитывают её будущую отдачу при закупке и разработке ПО.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-033
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В предисловии Пол Саффо призывает менять отношения человека с компьютером
+    на уровне взаимодействия, а не ограничиваться обликом интерфейса.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-034
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: Купер адресует книгу руководителям и обосновывает проектирование взаимодействия.
+    Издание не предназначено служить пошаговым руководством по методу.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-035
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В модели Купера затраты на повторное распространение программы мало говорят
+    о затратах на её создание и развитие. Производственные модели учёта не отражают
+    этого различия.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-036
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В экономической модели Купера проектирование влияет на привлекательность продукта
+    и последующие затраты разработки. Уменьшение начальных затрат не равнозначно росту
+    долгосрочной прибыли.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-037
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Сравнивая разработку с другими инженерными дисциплинами, Купер предлагает
+    различать разработку замысла и его техническое воплощение.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-038
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В разборе рейса American Airlines 965 Купер показывает, как неоднозначный
+    выбор навигационной точки может привести к действию не по намерению оператора.
+    Это иллюстрация риска интерфейса, а не самостоятельное расследование катастрофы.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: secondary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-039
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Камера, будильник и автомобиль в примерах Купера показывают, что дополнительные
+    автоматические функции могут скрывать режим работы и усложнять основные действия.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-040
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примере с банкоматом ошибка в одном шаге заставляет клиента повторить уже
+    выполненные шаги. Этот сброс увеличивает цену исправления.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-041
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примере с редактором задача сохранить документ подменяется разбирательством
+    с именем, каталогом и форматом файла.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-042
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примере с бортовой развлекательной системой централизация управления увеличивает
+    работу экипажа при обслуживании пассажиров.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: secondary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-043
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Автор трактует раздражение от работы с компьютерами как сигнал о поведении
+    продукта и предупреждает, что отзывы после завершения разработки приходят слишком
+    поздно для дешёвого исправления замысла.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-044
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: Когнитивное сопротивление у Купера связано с трудностью построить представление
+    о состоянии и поведении системы. Оно отличается от трудности самого занятия, как
+    в примере с игрой на скрипке.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-045
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: Проектирование взаимодействия определяет наблюдаемое поведение продукта. Проектирование
+    внешнего вида и внутреннее устройство программы решают другие задачи.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-046
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Пульт автомобиля служит примером двух проблем: управление скрытыми режимами
+    перегружает пользователя, а польза дистанционного запирания заставляет принять
+    неудобство. Купер называет такое принятие эффектом танцующего медведя.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-047
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Скрытое состояние и слабая обратная связь затрудняют понимание, выполнилась
+    ли команда, и мешают исправлению ошибки.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-048
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер различает техноэнтузиастов, принимающих сложность, и тех, кто терпит
+    её, чтобы закончить работу. Обе группы могут ограничиться малым набором освоенных
+    функций.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-049
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: При массовом распространении программ сложность нельзя объяснять одной лишь
+    недостаточной подготовкой пользователя. По оценке Купера, это ограничивает доступ
+    к работе и услугам.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-050
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Назначенная дата сдачи не определяет, что значит готовый продукт. Купер предлагает
+    заранее описать продукт или результат взаимодействия, по которому можно судить
+    о готовности.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-051
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Примеры Worlds и GO иллюстрируют разные издержки отсутствия ясного продукта:
+    трудно завершить работу, а раннее появление на рынке само по себе не гарантирует
+    успех.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-052
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: Торг за функции у Купера возникает, когда список возможностей заменяет проект
+    продукта и становится предметом обмена на срок. Наличие функций не устанавливает,
+    достигнуты ли цели людей.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-053
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер оспаривает вывод, будто знание рынка можно получить только серией выпусков.
+    Цели и рабочую обстановку пользователей можно исследовать до дорогой реализации.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-054
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В скрытую цену трудного ПО автор включает ошибки, потери производительности,
+    обучение и поддержку. Эти затраты могут приходиться на людей и подразделения за
+    пределами команды разработки.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-055
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Расширение продукта за счёт новых возможностей имеет альтернативную стоимость:
+    ресурсы уходят с задач, которые могли принести больше пользы.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-056
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Ценность исследовательского прототипа Купер видит в проверенных предположениях.
+    Демонстрация работающего макета не подтверждает, что его код подходит для выпуска.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-057
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примере с видеомагнитофоном наличие режима записи не помогает, если сложно
+    настроить его и узнать, сработает ли он.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-058
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Почтовый клиент в примере организован вокруг сообщений и папок, хотя работа
+    пользователя также включает различение срочного и неважного и возврат к незавершённым
+    делам.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-059
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примерах планирования автор предлагает учитывать время, проекты и занятость
+    ресурсов вместе, а в календаре различать время встречи и время, необходимое на
+    дорогу.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-060
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер приводит ранний веб как пример того, что ценность нового канала может
+    маскировать неудобство навигации и слабую поддержку работы пользователя.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-061
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: В типологии Купера неудачные программы забывают уже известное, перекладывают
+    работу на пользователя, не объясняют состояние, плохо принимают исключения и обвиняют
+    человека в ошибках.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-062
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Система не выполняет свою часть работы, если сообщает о проблеме и оставляет
+    пользователю диагностику и восстановление, которые сама могла облегчить.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-063
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: В модели Ларри Кили, которую пересказывает Купер, у продукта различаются технологический
+    потенциал, жизнеспособность бизнеса и привлекательность для людей.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-064
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Купер различает потребность и привлекательность: продукт может выполнять
+    необходимую работу и всё же не стать добровольным выбором, если есть альтернатива.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-065
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Сопоставление Novell, Microsoft и Apple иллюстрирует авторское различие между
+    вынужденным использованием и приверженностью клиентов. Это исторический пример,
+    а не доказанная универсальная зависимость.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: secondary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-066
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер различает первенство в решении важной проблемы и первенство в добавлении
+    очередной функции. Он связывает долгосрочное преимущество с первым.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-067
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер называет управлением с заднего сиденья ситуацию, когда руководитель
+    формально отвечает за продукт, а его поведение фактически определяют реализующие
+    его инженеры.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-068
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В описанном Скоттом проекте список функций не задал надёжность, время отклика
+    и рабочие объёмы данных. Формальное продвижение по плану не обеспечило пригодность
+    продукта.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: secondary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-069
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примере Джона Ривлина спецификация взаимодействия выявила до реализации,
+    что участники по-разному понимают одно и то же короткое описание продукта.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-070
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер предлагает учитывать ограничения машины во внутреннем устройстве программы,
+    а привычки и цели человека — в её наблюдаемом поведении.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-071
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Пример проекта интернет-коммерции показывает, что улучшенный прототип не отвечает
+    на вопросы о пользователе, его цели и назначении продукта.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-072
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: Homo Logicus — иронический образ автора. Авиационный тест противопоставляет
+    интерес к механизму и управлению интересу к результату. Это метафора, не классификация
+    людей.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-073
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Дополнительный контроль имеет цену в усилиях и сложности. Предпочтения людей,
+    ценящих сам контроль, не заменяют сведения о тех, кому нужен результат.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-074
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Усилия, оправданные для понимания механизмов и обработки редких случаев в
+    коде, не оправдывают усложнение повседневных действий в интерфейсе.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-075
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Купер использует собственную историю как предостережение: техническое превосходство
+    легко принять за право решать, что должны понимать и терпеть другие участники
+    взаимодействия.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-076
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Повествование об архитекторе и строителе иллюстрирует риск расхождения между
+    замыслом и воплощением, когда участники исходят из разных норм работы.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-077
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Повторное использование кода экономит усилия, но может перенести в новый продукт
+    неподходящее поведение. Купер предлагает оценивать этот обмен с точки зрения пользователя.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-078
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В истории Microsoft Explorapedia Купер связывает конфликт по функциям и срокам
+    с отсутствием общей цели взаимодействия и с различием профессиональных культур.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: secondary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-079
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Изоляция команды от пользователей и затраты на переделку уже написанного кода
+    создают стимулы сохранять поведение, даже когда его польза для человека сомнительна.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-080
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Автор критикует перенос привычек времён дефицита вычислительных ресурсов на
+    ситуации, где главная потеря — усилия и время человека.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-081
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Пример чемодана на колёсах и клейких записок иллюстрирует пользу решения конкретной
+    задачи. Критика гибкого образа пользователя направлена против изменения представлений
+    об аудитории под каждую спорную функцию.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-082
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Компетентность персонажа зависит от задачи и среды. Купер предлагает выяснять
+    опыт и условия работы конкретного человека вместо того, чтобы выводить его подготовленность
+    из общей шкалы навыков.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-083
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Конкретный персонаж превращает общий спор о функции в вопрос о том, кому и
+    для какой работы она нужна. В примере печать оправдывают квартальные отчёты конкретного
+    персонажа.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-084
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: При выборе персонажа Купер предлагает различать покупателя и непосредственного
+    пользователя. Это разные роли, даже когда продукт приобретают для другого человека.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-085
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В проекте службы поддержки Remedy действующий основной пользователь не стал
+    главным персонажем. Модель трёх участников помогла обнаружить, что для результата
+    важнее упростить путь человека, который обращается за помощью.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-086
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: Ключевой персонаж в методе Купера имеет такие потребности во взаимодействии,
+    что интерфейс для другого персонажа не удовлетворит их. Разные ключевые персонажи
+    могут требовать разных интерфейсов.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-087
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В проекте Sony P@ssport исследование пассажиров и экипажа помогло выбрать
+    Клевиса как ключевого пассажира. Исходный прототип заставлял выбирать категории,
+    не показывая, что именно за ними доступно.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-088
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Вместо предварительного выбора категории пассажиру показали прокручиваемую
+    ленту из фильмов, музыки и игр. Обслуживание и диагностику проектировали отдельно
+    от пассажирского интерфейса.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-089
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: 'Купер использует вежливость как критерий поведения программы: видеть работу
+    с точки зрения человека, сообщать уместное и помогать без лишних усилий. Он ссылается
+    на работу Ривза и Насса о социальной реакции на технику.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-090
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примерах вежливого поведения программа учитывает доступные сведения и контекст,
+    не требует их повторного ввода, не унижает сообщениями и помогает предвидеть следующий
+    шаг.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-091
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Отзывчивость, осведомлённость и проницательность означают давать обратную
+    связь по ходу работы, сообщать значимые обстоятельства и замечать повторяющиеся
+    предпочтения.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-092
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер предлагает заменять ненужные подтверждения возможностью исправить действие
+    и использовать разумный выбор по умолчанию вместо серии вопросов, несущественных
+    для цели.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-093
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примере обработки заказа Купер различает жёсткую последовательность и возможность
+    продолжить работу, временно отложив предпосылку. Это пример гибкости процесса,
+    а не основание обходить авторизацию или контроль.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-094
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Вежливая программа быстро сообщает полезный результат и бережёт доверенные
+    ей сведения. Купер связывает доверие с предсказуемым поведением продукта.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-095
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В Drumbeat цели дизайнера Бетси и инженера Эрни привели к разделению создания
+    и использования компонентов. Это пример того, как взаимодействие может менять
+    внутреннюю архитектуру.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-096
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Исключительные задачи в Drumbeat могут по-прежнему требовать помощи инженера.
+    Это не повод делать обычную работу дизайнера зависимой от инженера или держать
+    редкие инструменты постоянно на виду.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-097
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Адаптирующийся интерфейс может держать частые команды на виду, не удаляя редкие.
+    Купер отличает это от упрощения путём сокращения возможностей.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-098
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: fact
+  text: Модель вечных середняков описывает пользователей, проводящих большую часть
+    времени между первым знакомством и экспертным владением. Купер рекомендует не
+    отдавать весь интерфейс нуждам этих двух крайних групп.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: strong
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-099
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Словарь предметной области помогает выявлять расхождения в смысле раньше,
+    чем неточные слова будут закреплены в коде. Мысленный сценарий позволяет исследовать
+    решение до обсуждения реализации.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-100
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В проекте Logitech Scanman поведение для персонажа DPI Магнум строили вокруг
+    рабочих действий с изображением, а не вокруг параметров сканера.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-101
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В примере Scanman обрезку, размер и ориентацию проектировали как действия
+    над видимым изображением, с быстрым доступом к результату.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-102
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В составном продукте граница между устройством и программой не обязана становиться
+    границей пользовательской работы. Купер противопоставляет возобновление работы
+    в PalmPilot недостаточной обратной связи у принтеров HP.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-103
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Сокращение лишних функций и осмысленная организация оставшихся могут сделать
+    доступные возможности полезнее. Купер отличает это от демонстрации технической
+    сложности интерфейса.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-104
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Купер придаёт значение порядку работ: поведение для пользователя определяют
+    до того, как дорогостоящая реализация закрепит ранние предположения.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-105
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В книге тестирование удобства помогает обнаруживать препятствия до реализации
+    и улучшать уже задуманное взаимодействие. Оно не заменяет проектирование, а наблюдение
+    за тестом полезно и разработчикам.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-106
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Многопрофильность команды и владение кодом не заменяют компетенцию в проектировании
+    взаимодействия. Купер обосновывает проектные решения наблюдениями, опытом и профессиональным
+    суждением.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-107
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Руководство по стилю помогает согласовать элементы интерфейса, но не определяет
+    поведение продукта для конкретной цели. Купер также различает интересы платформы
+    и интересы отдельных продуктов.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-108
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: По Куперу, реакция группы на незнакомую идею и наблюдение за тем, как человек
+    работает, отвечают на разные вопросы. Первое ограниченно пригодно для выбора нового
+    взаимодействия.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-109
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Визуальный и промышленный дизайн, как и новые технологии ввода, могут улучшать
+    продукт, но сами по себе не устраняют неопределённость в его поведении.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-110
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер критикует использование выпуска за выпуском как замены проектированию.
+    История Microsoft иллюстрирует стоимость такой стратегии и ограниченность её переноса
+    на небольшие компании.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-111
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер различает выслушивание клиентов и согласие реализовать каждый их запрос.
+    Предлагаемое клиентом решение нужно соотнести с задачей и замыслом продукта.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-112
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Концептуальная целостность у Купера означает, что части продукта выражают
+    единый замысел. Краткосрочные заказы могут оказаться выгодны по отдельности и
+    одновременно ослаблять целостность.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-113
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В описании управляемого процесса руководитель берёт ответственность за направление
+    и выделяет время на работу до программирования. Это может означать отказ от привлекательного,
+    но несогласованного заказа.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-114
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Аналогия с кино показывает различие цены изменений на подготовке и во время
+    производства. В ПО Купер предлагает использовать раннее проектирование для проверки
+    и согласования намерений.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-115
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Купер предлагает фиксировать замысел в форме, понятной реализующей команде:
+    текстом, схемами, последовательностями экранов или прототипом. Ценность документа
+    определяется тем, можно ли по нему воплотить поведение.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-116
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Описание пользовательского поведения может влиять на архитектуру реализации
+    и уточнять критерий готовности. Оно даёт руководителю и команде общий предмет
+    для обсуждения хода проекта.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-117
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Проектные материалы помогают маркетингу, продажам, поддержке и руководству
+    понять будущий продукт до выпуска. Прогноз выпуска при этом опирается на согласованный
+    замысел.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-118
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Ответственность за качество взаимодействия требует права принимать проектные
+    решения. Купер предлагает выделять время, полномочия и отдельную компетенцию для
+    проектирования.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-119
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Для команды проектировщиков Купер предлагает искать дополняющие способности
+    и выделять отдельное время для работы над замыслом, сохраняя связь с людьми, которые
+    знают продукт и пользователей.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-120
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Изменение процесса, по Куперу, требует явного решения руководства и готовности
+    не начинать реализацию, пока основное взаимодействие не спроектировано.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-121
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'В проекте SHS большой объём работ разделили по персонажам: начальное проектирование
+    сосредоточили на двух ключевых из пяти, остальных оставили для последующих этапов.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-122
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер предлагает сделать проектирование взаимодействия осознанной профессиональной
+    обязанностью, подобной юридической или маркетинговой работе в компании.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-123
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: 'Критика серийных выпусков вместо проектирования не исключает итераций: Купер
+    допускает повторные попытки, чтобы уточнить детали осмысленного решения.'
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-124
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Привыкшие к технике разработчики могут недооценивать цену сложного интерфейса
+    для массовой аудитории. Купер отвергает неизбежный обмен между возможностями и
+    простотой применения.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-125
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Проектировщик и программист могут согласовать работу через достаточно точную
+    спецификацию взаимодействия. Она делает спор о том, что строить, проверяемым до
+    воплощения.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-126
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: В заключении Купер использует письма читателей Business Week как сигнал разрыва
+    между жалобами пользователей и реакцией людей, принимающих решения о продуктах.
+    Письма не дают оценки распространённости проблемы.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: secondary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
+- id: INMA-127
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Купер определяет, какие решения нужно зафиксировать, а какие можно оставить
+    разработчику. В спецификации он сначала излагает главное, затем добавляет подробности
+    для тех, кому они нужны.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: unknown
+  corroboration: single_source
+  limitations:
+  - Позиция автора. Применимость к конкретному проекту не проверялась.
+- id: INMA-128
+  source_id: INMA
+  item_id: INMA-text
+  path: data/inma/items/text/statements.yml
+  status: null
+  kind: observation
+  text: Наблюдения за работой медиков привели в проекте SHS к общей карте пациента
+    вместо изолированных данных двух подсистем. Различия между персонажами учли в
+    интерфейсах, не разделяя данные заново.
+  artifact: normalized.md
+  checked_at: '2026-12-02'
+  processing_status:
+    extraction: complete
+    traceability: passed
+    semantic_review: passed
+    strong_review: not_required
+    corroboration_check: complete
+  source_role: primary
+  evidence_strength: moderate
+  confidence: high
+  temporal_status: historical
+  corroboration: single_source
+  limitations:
+  - Исторический пример. Исходные данные не проверялись независимо.
 - id: INMA-001
   source_id: INMA
   item_id: INMA-fragment-process
