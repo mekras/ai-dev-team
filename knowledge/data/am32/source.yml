@@ -9,22 +9,26 @@ priority: high
 carrier_type: website
 source_kind: normative
 long_source: false
-adapter: manual
+adapter: project.http-index
+index_unresolved_units:
+  AM32-motivation: >-
+    Главу 6 не сверяли. Спецификация сохранена как справочная ссылка,
+    получение текста для проекта отключено.
 storage_strategy: external_reference
-processing_scope: selected_fragments
-retrieval_mode: on_demand
+processing_scope: metadata_only
+retrieval_mode: blocked
 copy_policy: no_bulk_copy
 allowed_use: >-
-  Точечная проверка понятий и связей ArchiMate со ссылкой на первоисточник.
-  Полный текст спецификации и её перевод в корпус не переносятся.
+  Только справочные сведения о публикации. Материалы этой записи не
+  используются как основание рекомендаций проекта.
 requires_access_check: true
 url: https://www.opengroup.org/archimate-licensed-downloads
 locator: https://www.opengroup.org/archimate-licensed-downloads
 public_reference: https://www.opengroup.org/certifications/archimate
 license_or_terms: >-
-  Спецификация ArchiMate 3.2 доступна по лицензии The Open Group. Условия
-  распространяются также на переводы. Перераспространение текста не
-  предполагается.
+  Условия оценочной и членской лицензий The Open Group ограничивают
+  обработку текста генеративным ИИ. Текст и его перевод не переносятся
+  в корпус.
 access:
   default: >-
     Внешние официальные страницы доступны публично. Полный стандарт требует
@@ -50,6 +54,9 @@ known_limitations:
     Практическое введение сообщества помогает понять назначение областей, но не
     заменяет стандарт.
 processing_notes:
+  - >-
+    С 3 декабря 2026 года прежние производные материалы сохраняются для
+    справки. Содержание главы 6 «Motivation Elements» не сверено.
   - >-
     Нормализован только выбранный материал, относящийся к промежуточному слою
     между замыслом, архитектурой и требованиями.

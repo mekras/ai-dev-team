@@ -4,7 +4,10 @@ title: Внешний публичный веб-источник `Perplexity Res
 status: approved
 carrier_type: web_page
 source_kind: article
-adapter: manual
+adapter: project.local-index
+# Оба адреса издателя возвращают 403. Сверяется только сохранённый HTML.
+index_snapshot_units:
+- PPRX-designing-refining-maintaining-agent-skills
 access:
   default: Смотри карточки единиц источника в knowledge/data/pprx/ и общие ограничения
     в knowledge/source-attribution.md.

@@ -8,7 +8,11 @@ priority: high
 carrier_type: document
 source_kind: normative
 long_source: false
-adapter: manual
+adapter: project.http-index
+index_targets:
+  UMOC-specifications:
+  - https://www.omg.org/spec/UML/2.5.1/PDF
+  - https://www.omg.org/spec/OCL/2.4/PDF
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

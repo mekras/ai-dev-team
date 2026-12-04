@@ -4,7 +4,14 @@ title: 'Внешний публичный веб-источник: докуме�
 status: approved
 carrier_type: web_page
 source_kind: article
-adapter: manual
+adapter: project.http-index
+index_targets:
+  VSCD-source:
+  - https://code.visualstudio.com/docs/agent-customization/custom-instructions
+  VSCD-custom-instructions:
+  - https://code.visualstudio.com/docs/agent-customization/custom-instructions
+index_local_units:
+- VSCD-normalized-VSCD-pages-custom-instructions-index.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/vscd/ и общие ограничения
     в knowledge/source-attribution.md.

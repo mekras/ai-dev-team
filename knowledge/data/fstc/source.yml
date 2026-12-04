@@ -7,7 +7,12 @@ status: approved
 priority: high
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_same_origin_docx: true
+index_confirm_markers: true
+index_targets:
+  FSTC-21:
+  - https://cbs.minzdrav.gov.ru/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBLZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3366f13f18bde0b4f5696434006d92541367a7df/%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%D0%A4%D0%A1%D0%A2%D0%AD%D0%9A%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%20%D0%BE%D1%82%2018.02.2013%20N%2021%20(%D1%80%D0%B5%D0%B4.%20%D0%BE%D1%82%2014.05.2020).docx?disposition=attachment
 storage_strategy: external_reference
 processing_scope: fragments_only
 retrieval_mode: on_demand

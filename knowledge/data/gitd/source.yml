@@ -4,7 +4,13 @@ title: Официальная документация Git по сообщени
 status: approved
 carrier_type: web_page
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  GITD-source:
+  - https://git-scm.com/docs
+  GITD-commit-message-support:
+  - https://git-scm.com/docs/githooks
+  - https://git-scm.com/docs/git-commit
 storage_strategy: external_reference
 retrieval_mode: on_demand
 copy_policy: fragments_only

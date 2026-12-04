@@ -2,27 +2,45 @@ verification_contract_version: 1
 artifact: normalized.md
 hash:
   algorithm: sha256
-  value: 2bf238d737e9782a8951054c3385c581c56af31f1ca9e64d10ec7e7be7f35c41
+  value: 8da884cbc6a973c291c6b5f9f041011f0a1a6378c53f7bfefeb77e0df84d3ac4
 acquisition:
   method: unknown_legacy
   recorded_at: '2026-07-18'
 verification:
-  method: local_integrity_only
-  checked_at: '2026-09-03'
+  method: manual_confirmation
+  checked_at: '2026-12-03'
   checked_by:
     role: corpus_maintainer
   scope:
-    content: full_text
+    content: fragment
+    fragment: Пять записей о положениях статей 3, 5, 6, 14, 18 и 21. Статья 12 использована для различения
+      редакций.
     metadata: []
   result:
-    overall: unverified
-    content_match: unverified
-    scope_completeness: complete
+    overall: partially_verified
+    content_match: partially_verified
+    scope_completeness: partial
     metadata:
       author: unverified
       locator: unverified
       publication_date: unverified
+  evidence:
+  - https://mintrud.gov.ru/docs/laws/130
+  - https://mintrud.gov.ru/document/document/download/11429
+  - 'Предоставленный document_11429.docx. SHA-256: 5b39f0eb0dba07412843e960869fc231f7bcd6008efb1b50948cf4818bad64bf.'
+  - https://base.garant.ru/12148567/
+  - https://sozd.duma.gov.ru/bill/951518-8
+  - https://base.garant.ru/12148567/5ac206a89ea76855804609cd950fcaf7/
+  - https://base.garant.ru/12148567/5633a92d35b966c2ba2f1e859e7bdd69/
+  - https://base.garant.ru/12148567/8b7b3c1c76e91f88d33c08b3736aa67a/
+  - https://base.garant.ru/12148567/b6e02e45ca70d110df0019b9fe339c70/
+  - https://base.garant.ru/12148567/888134b28b1397ffae87a0ab1e117954/
+  - https://base.garant.ru/12148567/a573badcfa856325a7f6c5597efaaedf/
+  - https://base.garant.ru/12148567/b89f3082384f3d024adf2f3a41be9756/
+  - https://base.garant.ru/12148567/b5dae26bebf2908c0e8dd3b8a66868fe/
   limitations:
-  - Способ получения старого снимка не зафиксирован.
-  - 3 сентября 2026 года официальный портал правовой информации не ответил на проверочное
-    обращение.
+  - Происхождение предоставленного экземпляра с поправкой № 265-ФЗ подтверждено пользователем. Это
+    не повторное получение с официального портала.
+  - Предоставленная копия Минтруда в редакции от 24 июня 2025 года проверена раньше и не содержит
+    поправку № 265-ФЗ.
+  - Полная официальная сверка редакции на дату работы не выполнена.

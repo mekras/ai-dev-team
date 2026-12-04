@@ -1,0 +1,23 @@
+contract_version: 1
+source_id: RKN
+checked_at: '2026-12-02T10:41:40.115345+00:00'
+reviewed_at: '2026-12-02T10:41:40.115345+00:00'
+units:
+  RKN-cross-border:
+    fingerprint: d26ed8a84591fa9a335d4f2763c83ff347ff12020a7f1bc1c452593e5599cdab
+  RKN-incidents:
+    fingerprint: fcf5a206a414ddb335bbda1fd99d3f104ac20028bc90b189b35ab9c3642b9a42
+  RKN-registry:
+    fingerprint: 8e12345ccffb5beb22a4a7417690f40f60f896bf785640e651145b8432c979f7
+observation:
+  scope: registered-unit-http-metadata-v1
+  units:
+    RKN-cross-border:
+      locator: https://pd.rkn.gov.ru/cross-border-transmission/
+      fingerprint: cb80e8494a22fa8db297ac64996193c3212a3876ffe25847ea84b88bf702b445
+    RKN-incidents:
+      locator: https://pd.rkn.gov.ru/incidents/
+      fingerprint: d857e6e2e338687c3a8f7f4d613fec670b2e8741c521c03169243c134e1ed111
+    RKN-registry:
+      locator: https://pd.rkn.gov.ru/operators-registry/
+      fingerprint: 1fe10fc3a74954ac1fb27bccc58e669cc1bace974aa1e16a1269af3371c8a041

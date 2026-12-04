@@ -6,7 +6,12 @@ status: approved
 priority: high
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ISOA-source:
+  - https://www.iso.org/standard/42001
+  - https://www.iso.org/standard/77304.html
+  - https://www.iso.org/standard/27090
 storage_strategy: external_reference
 processing_scope: metadata_only
 retrieval_mode: on_demand

@@ -5,7 +5,10 @@ status: approved
 priority: medium
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  MSAI-source:
+  - https://learn.microsoft.com/ru-ru/security/engineering/threat-modeling-aiml
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

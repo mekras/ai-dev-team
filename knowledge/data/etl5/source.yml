@@ -5,7 +5,15 @@ title: Отчёт `ENISA Threat Landscape 2025` — ежегодный анал�
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ETL5-source:
+  - https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf
+  ETL5-pdf:
+  - https://www.enisa.europa.eu/sites/default/files/2025-11/ENISA%20Threat%20Landscape%202025.pdf
+index_local_units:
+- ETL5-text
+- ETL5-primary-ETL5-page-index.tsv
 access:
   default: Смотри карточки единиц источника в knowledge/data/etl5/ и общие ограничения
     в knowledge/source-attribution.md.

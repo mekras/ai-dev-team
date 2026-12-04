@@ -4176,7 +4176,7 @@ statements:
   kind: observation
   text: источник `AR42` представляет собой распакованный ZIP-архив шаблона `arc42-template-EN-plain-asciidoc`.
   artifact: source.md
-  checked_at: '2026-06-05'
+  checked_at: '2026-12-02'
   processing_status: null
   source_role: null
   evidence_strength: null
@@ -4190,9 +4190,9 @@ statements:
   path: data/ar42/items/primary-ar42-page-index.tsv/statements.yml
   status: ready_for_review
   kind: observation
-  text: основной текстовый слой шаблона находится в наборе файлов files/src/*.adoc`.
+  text: основной текстовый слой шаблона находится в файлах `src/*.adoc` внутри архива.
   artifact: page-index.tsv
-  checked_at: '2026-06-05'
+  checked_at: '2026-12-02'
   processing_status: null
   source_role: null
   evidence_strength: null
@@ -4208,7 +4208,7 @@ statements:
   kind: limitation
   text: источник разрешает производную обработку при соблюдении условий CC BY-SA 4.0`.
   artifact: AR42.md
-  checked_at: '2026-06-05'
+  checked_at: '2026-12-02'
   processing_status: null
   source_role: null
   evidence_strength: null
@@ -21349,11 +21349,11 @@ statements:
   path: data/rupd/items/law-152/statements.yml
   status: verified
   kind: fact
-  text: для сбора через Интернет персональных данных граждан Российской Федерации
-    закон устанавливает требование использовать базы данных на территории Российской
-    Федерации для перечисленных операций.
+  text: При сборе персональных данных граждан России, в том числе через Интернет,
+    часть 5 статьи 18 запрещает использовать базы за пределами России для перечисленных
+    в ней операций. Исключения указаны в пунктах 2, 3, 4 и 8 части 1 статьи 6.
   artifact: normalized.md
-  checked_at: '2026-07-18'
+  checked_at: '2026-12-03'
   processing_status: null
   source_role: null
   evidence_strength: null
@@ -31258,7 +31258,7 @@ statements:
   text: TOGAF Standard, 10th Edition разделён на Fundamental Content с основными понятиями
     и практиками и Series Guides с руководствами по настройке.
   artifact: normalized.md
-  checked_at: '2026-07-27'
+  checked_at: '2026-12-03'
   processing_status: null
   source_role: null
   evidence_strength: null
@@ -31275,7 +31275,7 @@ statements:
   text: TOGAF 10 предполагает адаптацию общих понятий и практик к настроенной практике
     архитектуры предприятия конкретной организации.
   artifact: normalized.md
-  checked_at: '2026-07-27'
+  checked_at: '2026-12-03'
   processing_status: null
   source_role: null
   evidence_strength: null
@@ -31287,7 +31287,7 @@ statements:
   source_id: TG10
   item_id: TG10-principles
   path: data/tg10/items/principles/statements.yml
-  status: verified
+  status: needs_source_refresh
   kind: fact
   text: В структуре TOGAF 10 архитектурные принципы относятся к техникам ADM.
   artifact: normalized.md
@@ -31303,7 +31303,7 @@ statements:
   source_id: TG10
   item_id: TG10-principles
   path: data/tg10/items/principles/statements.yml
-  status: verified
+  status: needs_source_refresh
   kind: fact
   text: В официальном наборе шаблонов TOGAF 10 Architecture Principles и Business
     Principles, Goals, and Drivers представлены как отдельные результаты Preliminary
@@ -31321,7 +31321,7 @@ statements:
   source_id: TG10
   item_id: TG10-principles
   path: data/tg10/items/principles/statements.yml
-  status: verified
+  status: needs_source_refresh
   kind: fact
   text: Официальный набор шаблонов TOGAF 10 отдельно указывает Architecture Requirements
     Specification как результат Phase B.

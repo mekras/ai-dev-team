@@ -7,7 +7,11 @@ status: approved
 priority: medium
 carrier_type: web_page
 source_kind: article
-adapter: manual
+adapter: project.http-index
+index_targets:
+  # Адаптер читает dateModified записи BlogPosting именно этой статьи.
+  AUGR-guide:
+  - https://www.augmentcode.com/guides/spec-as-source-of-truth-rebuildable-codebase
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

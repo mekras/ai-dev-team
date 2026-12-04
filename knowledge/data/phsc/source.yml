@@ -4,7 +4,14 @@ title: Внешний публичный блог с практическими 
 status: approved
 carrier_type: web_page
 source_kind: article
-adapter: manual
+adapter: project.http-index
+index_targets:
+  PHSC-source:
+  - https://www.philschmid.de/writing-good-agents
+  PHSC-writing-good-agents:
+  - https://www.philschmid.de/writing-good-agents
+index_local_units:
+- PHSC-normalized-PHSC-pages-writing-good-agents-index.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/phsc/ и общие ограничения
     в knowledge/source-attribution.md.

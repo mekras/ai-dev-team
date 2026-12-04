@@ -6,7 +6,12 @@ status: approved
 priority: high
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  APHG-source:
+  - https://developer.apple.com/design/human-interface-guidelines/
+  APHG-hig:
+  - https://developer.apple.com/design/tips/
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

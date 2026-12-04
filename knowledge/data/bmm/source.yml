@@ -8,7 +8,11 @@ priority: high
 carrier_type: document
 source_kind: normative
 long_source: false
-adapter: manual
+adapter: project.http-index
+index_targets:
+  BMM-core:
+    - https://www.omg.org/spec/BMM/1.3/PDF
+    - https://www.omg.org/oceb/BMM_Overview-Core_Concepts_%5B081208%5D.pdf
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

@@ -6,7 +6,18 @@ status: approved
 priority: high
 carrier_type: repository
 source_kind: knowledge_base
-adapter: manual
+adapter: project.http-index
+index_html_revision: true
+index_content_roots:
+  https://impeccable.style/docs/impeccable/: main
+index_confirm_markers: true
+index_targets:
+  IMPD-source:
+  - https://github.com/pbakaus/impeccable
+  IMPD-repository:
+  - https://github.com/pbakaus/impeccable
+  IMPD-docs:
+  - https://impeccable.style/docs/impeccable/
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

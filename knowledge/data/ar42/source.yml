@@ -5,7 +5,31 @@ title: Внешний публичный файловый источник arc42
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  AR42-source: &id001
+  - https://api.github.com/repos/arc42/arc42-template/releases/latest?asset=arc42-template-EN-plain-asciidoc.zip
+  AR42-arc42-template.adoc: *id001
+  AR42-images-arc42-logo.png: *id001
+  AR42-src-01_introduction_and_goals.adoc: *id001
+  AR42-src-02_architecture_constraints.adoc: *id001
+  AR42-src-03_context_and_scope.adoc: *id001
+  AR42-src-04_solution_strategy.adoc: *id001
+  AR42-src-05_building_block_view.adoc: *id001
+  AR42-src-06_runtime_view.adoc: *id001
+  AR42-src-07_deployment_view.adoc: *id001
+  AR42-src-08_concepts.adoc: *id001
+  AR42-src-09_architecture_decisions.adoc: *id001
+  AR42-src-10_quality_requirements.adoc: *id001
+  AR42-src-11_technical_risks.adoc: *id001
+  AR42-src-12_glossary.adoc: *id001
+  AR42-src-about-arc42.adoc: *id001
+  AR42-src-config.adoc: *id001
+  AR42-images-arc42-logo.svg: *id001
+  AR42-src-arc42-help-style.adoc: *id001
+index_local_units:
+- AR42-primary-AR42-page-index.tsv
+- AR42-inventory-AR42.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/ar42/ и общие ограничения
     в knowledge/source-attribution.md.
@@ -13,7 +37,7 @@ reliability: Смотри паспорт источника и атрибуци�
 refresh_policy: Обновлять по правилам источника и через маршруты корпуса знаний проекта.
 provenance:
   origin: external_material
-  locator: https://github.com/arc42/arc42-template/raw/master/dist/arc42-template-EN-plain-asciidoc.zip
+  locator: https://github.com/arc42/arc42-template/releases/download/2026.11.28/arc42-template-EN-plain-asciidoc.zip
 admission:
   decision:
     ref: .ai-dev-team/decisions/source-admission-2026-10-13.yml

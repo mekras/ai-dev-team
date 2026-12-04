@@ -5,12 +5,27 @@ title: 'Внешний публичный источник на платформ
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  XEM7-status:
+  - https://x.com/EXM7777/status/2060736517564477901
+  XEM7-article:
+  - https://x.com/EXM7777/article/2060736517564477901
+  XEM7-article-body:
+  - https://x.com/EXM7777/article/2060736517564477901
+index_local_units:
+- XEM7-source
+- XEM7-primary-XEM7-page-index.tsv
 access:
   default: Смотри карточки единиц источника в knowledge/data/xem7/ и общие ограничения
     в knowledge/source-attribution.md.
 reliability: Смотри паспорт источника и атрибуцию проекта.
 refresh_policy: Обновлять по правилам источника и через маршруты корпуса знаний проекта.
+processing_notes:
+- >-
+  Публичный адрес статьи взят из ссылки исходного поста. Сверка проверяет
+  канонический адрес, идентификатор связанной статьи, заголовок и тело
+  на обеих страницах. Старый адрес сохранён в карточках прежних снимков.
 provenance:
   origin: external_material
   locator: https://x.com/EXM7777/status/2060736517564477901

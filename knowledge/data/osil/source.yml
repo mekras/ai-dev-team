@@ -4,7 +4,12 @@ title: Внешняя публичная страница Open Source Initiative
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  OSIL-source:
+  - https://opensource.org/licenses
+  OSIL-licenses:
+  - https://opensource.org/licenses
 access:
   default: Смотри карточки единиц источника в knowledge/data/osil/ и общие ограничения
     в knowledge/source-attribution.md.

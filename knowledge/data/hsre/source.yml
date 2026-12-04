@@ -6,7 +6,21 @@ title: '`Handbook of Software Reliability Engineering` под редакцией
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_pdf_range: true
+index_confirm_markers: true
+index_targets:
+  HSRE-source:
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_3.pdf
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_4.pdf
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_5.pdf
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_9.pdf
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_12.pdf
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_13.pdf
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_14.pdf
+  - https://appsrv.cse.cuhk.edu.hk/~lyuwww/book/reliability/pdf/Chap_15.pdf
+index_local_units:
+- HSRE-normalized-HSRE-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/hsre/ и общие ограничения
     в knowledge/source-attribution.md.

@@ -24,6 +24,42 @@
 
 operations_version: 1
 
+# В source.yml поле index_targets перечисляет HTTPS-адреса по id единицы.
+# В index_local_units перечисляются локальные производные без внешних адресов.
+# В index_unresolved_units указываются единицы без подтверждённого маршрута.
+# HTTP-сверка использует заголовки, метаданные редакции или метку пути Git.
+# Для явно настроенных адресов доступны ETag частичного ответа PDF,
+# хэш раздела HTML и переход к DOCX в пределах исходного сайта.
+# Локальная сверка сравнивает только SHA-256 закреплённых первичных файлов.
+adapters:
+  project.http-index:
+    contract_version: 2
+    operations:
+      probe:
+        argv: [python3, tools/check-knowledge-source-index.py, probe,
+               "{source_id}", "{source_dir}"]
+        working_directory: .
+        write_paths: []
+      index:
+        argv: [python3, tools/check-knowledge-source-index.py, index,
+               "{source_id}", "{source_dir}"]
+        working_directory: .
+        # Контроллер требует непустую область, но адаптер в неё не пишет.
+        write_paths: [.local/state/http-index]
+  project.local-index:
+    contract_version: 2
+    operations:
+      probe:
+        argv: [python3, tools/check-knowledge-source-index.py, --adapter,
+               project.local-index, probe, "{source_id}", "{source_dir}"]
+        working_directory: .
+        write_paths: []
+      index:
+        argv: [python3, tools/check-knowledge-source-index.py, --adapter,
+               project.local-index, index, "{source_id}", "{source_dir}"]
+        working_directory: .
+        write_paths: [.local/state/http-index]
+
 report:
   path: .local/reports/corpus-operations.md
 

@@ -2,13 +2,13 @@ verification_contract_version: 1
 artifact: AR42.md
 hash:
   algorithm: sha256
-  value: 4ee8eafa5aaebc3c9ccf254c4c24b702e6384a230f45315d6a70533ea87dc1cc
+  value: c8a4a7a23f7357991d12cee28c24958bab1d0ebe1a66c0f9909c8043797cee46
 acquisition:
   method: manual_copy
-  recorded_at: '2026-09-03'
+  recorded_at: '2026-12-02'
 verification:
   method: local_integrity_only
-  checked_at: '2026-09-03'
+  checked_at: '2026-12-02'
   checked_by:
     role: corpus_maintainer
   scope:
@@ -24,5 +24,5 @@ verification:
       locator: unverified
       publication_date: unverified
   limitations:
-  - Инвентарная запись является производным локальным описанием. Её внешнее сопоставление
-    не выполнялось.
+  - Проверена целостность локальной записи. Состав и происхождение сверены по ZIP
+    релиза 2026.11.28.

@@ -5,7 +5,12 @@ status: candidate
 priority: medium
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_confirm_markers: true
+index_targets:
+  SBMT-source:
+  - https://digital.sber.ru/common/img/uploaded/kibrary/themap/model_ugroz_kiberbezopasnosti_ai.pdf
+  - https://digital.sber.ru/common/img/uploaded/kibrary/reminders/model_ugroz_kiberbezopasnosti_v2.0.pdf
 storage_strategy: external_reference
 processing_scope: metadata_only
 retrieval_mode: on_demand
@@ -38,6 +43,11 @@ processing_notes:
     JavaScript-защиту вместо статьи. Владелец отложил обработку источника."
   - "2026-09-02: официальный локатор вернул ошибку 502 через средство
     проверки доступа. Содержательная публикация не получена."
+  - >-
+    2026-12-03: сверены два опубликованных PDF на digital.sber.ru, включая
+    версию 2.0. Сверка отслеживает метки этих двух файлов, но не появление
+    новых выпусков на странице издателя. Содержание не извлекалось,
+    условия содержательного использования не проверены.
 provenance:
   origin: external_material
   locator: https://www.sberbank.ru/ru/person/kibrary/experts/model-ugroz-kiberbezopasnosti-ai

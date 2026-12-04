@@ -5,7 +5,60 @@ title: 'Внешний публичный веб-источник: сайт ме
 status: approved
 carrier_type: web_page
 source_kind: article
-adapter: manual
+adapter: project.http-index
+index_confirm_markers: true
+index_targets:
+  C4M-source:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/index.md
+  C4M--introduction:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/introduction.md
+  C4M--history:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/history.md
+  C4M--abstractions:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/index.md
+  C4M--abstractions-software-system:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/01-software-system.md
+  C4M--abstractions-container:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/02-container.md
+  C4M--abstractions-component:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/03-component.md
+  C4M--abstractions-code:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/04-code.md
+  C4M--abstractions-microservices:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/11-microservices.md
+  C4M--abstractions-queues-and-topics:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/12-queues-and-topics.md
+  C4M--abstractions-faq:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/abstractions/99-faq.md
+  C4M--diagrams:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/index.md
+  C4M--diagrams-system-context:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/01-system-context.md
+  C4M--diagrams-container:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/02-container.md
+  C4M--diagrams-component:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/03-components.md
+  C4M--diagrams-code:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/04-code.md
+  C4M--diagrams-system-landscape:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/05-system-landscape.md
+  C4M--diagrams-dynamic:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/06-dynamic.md
+  C4M--diagrams-deployment:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/07-deployment.md
+  C4M--diagrams-notation:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/11-notation.md
+  C4M--diagrams-checklist:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/12-checklist.md
+  C4M--diagrams-faq:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/diagrams/99-faq.md
+  C4M--tooling:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/tooling/index.md
+  C4M--faq:
+  - https://raw.githubusercontent.com/simonbrowndotje/c4model/master/faq.md
+index_local_units:
+- C4M-primary-C4M-page-index.tsv
+- C4M-inventory-C4M.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/c4m/ и общие ограничения
     в knowledge/source-attribution.md.

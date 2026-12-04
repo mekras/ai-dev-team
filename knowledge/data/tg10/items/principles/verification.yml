@@ -2,27 +2,26 @@ verification_contract_version: 1
 artifact: normalized.md
 hash:
   algorithm: sha256
-  value: b60203a9a6439bc0d81503101983fea6220d2e633caecc914c6a3a747384e72d
+  value: b13a379797c44121bdb94dda56f4404b939580fde4868e5a064e6215904d8916
 acquisition:
   method: manual_copy
   recorded_at: '2026-09-03'
 verification:
-  method: local_integrity_only
-  checked_at: '2026-09-03'
+  method: direct_reopen
+  checked_at: '2026-12-03'
   checked_by:
     role: corpus_maintainer
   scope:
-    content: none
-    metadata:
-    - locator
+    content: fragment
+    fragment: Структура стандарта и настраиваемость практики по открытой справке.
+    metadata: []
   result:
-    overall: unverified
-    content_match: unverified
-    scope_completeness: complete
+    overall: partially_verified
+    content_match: partially_verified
+    scope_completeness: partial
     metadata:
       author: unverified
       locator: unverified
       publication_date: unverified
   limitations:
-  - Проверена только целостность локального нормализованного представления; повторное
-    сопоставление с первоисточником не выполнялось.
+  - Разделы C220 и шаблоны I094 не сверены. Прежние сведения оставлены для истории.

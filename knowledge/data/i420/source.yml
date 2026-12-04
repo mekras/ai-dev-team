@@ -8,7 +8,9 @@ priority: high
 carrier_type: document
 source_kind: normative
 long_source: false
-adapter: manual
+adapter: project.http-index
+index_unresolved_units:
+  I420-standard: Политика карточки запрещает получение текста стандарта.
 storage_strategy: external_reference
 processing_scope: metadata_only
 retrieval_mode: blocked

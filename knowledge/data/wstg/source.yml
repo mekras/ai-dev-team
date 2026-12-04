@@ -5,7 +5,12 @@ title: '`OWASP Web Security Testing Guide` — открытое руководс
 status: approved
 carrier_type: document
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  WSTG-source:
+  - https://api.github.com/repos/OWASP/wstg/commits?path=document&per_page=1&sha=master
+index_local_units:
+- WSTG-normalized-WSTG-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/wstg/ и общие ограничения
     в knowledge/source-attribution.md.

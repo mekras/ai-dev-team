@@ -7,7 +7,19 @@ status: approved
 priority: high
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_content_roots:
+  https://pd.rkn.gov.ru/operators-registry/: '#content'
+  https://pd.rkn.gov.ru/incidents/: '#content'
+  https://pd.rkn.gov.ru/cross-border-transmission/: '#content'
+index_confirm_markers: true
+index_targets:
+  RKN-registry:
+  - https://pd.rkn.gov.ru/operators-registry/
+  RKN-incidents:
+  - https://pd.rkn.gov.ru/incidents/
+  RKN-cross-border:
+  - https://pd.rkn.gov.ru/cross-border-transmission/
 storage_strategy: external_reference
 processing_scope: fragments_only
 retrieval_mode: on_demand

@@ -7,7 +7,10 @@ status: approved
 priority: high
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  SPKT-spec-driven:
+  - https://raw.githubusercontent.com/github/spec-kit/main/spec-driven.md
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

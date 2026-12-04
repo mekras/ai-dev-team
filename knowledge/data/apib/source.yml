@@ -6,7 +6,16 @@ title: Локальная markdown-копия книги `API` (`The API Book`) 
 status: approved
 carrier_type: document
 source_kind: book
-adapter: manual
+adapter: project.http-index
+index_git_upstream: true
+index_targets:
+  APIB-source:
+  - https://api.github.com/repos/twirl/The-API-Book/commits?path=src%2Fru%2Fclean-copy&per_page=1&sha=gh-pages
+  APIB-md:
+  - https://api.github.com/repos/twirl/The-API-Book/commits?path=src%2Fru%2Fclean-copy&per_page=1&sha=gh-pages
+index_local_units:
+- APIB-pdf
+- APIB-text
 storage_strategy: local_only
 retrieval_mode: on_demand
 copy_policy: fragments_only

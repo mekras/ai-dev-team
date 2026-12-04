@@ -5,7 +5,15 @@ title: 'Внешний публичный материал платформы Gi
 status: approved
 carrier_type: repository
 source_kind: source_code
-adapter: manual
+adapter: project.http-index
+index_confirm_markers: true
+index_targets:
+  GIST-source:
+  - https://gist.githubusercontent.com/0xfauzi/7c8f65572930a21efa62623557d83f6e/raw/agents-md-best-practices.md
+  GIST-7c8f65572930a21efa62623557d83f6e:
+  - https://gist.githubusercontent.com/0xfauzi/7c8f65572930a21efa62623557d83f6e/raw/agents-md-best-practices.md
+index_local_units:
+- GIST-normalized-GIST-pages-7c8f65572930a21efa62623557d83f6e-index.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/gist/ и общие ограничения
     в knowledge/source-attribution.md.

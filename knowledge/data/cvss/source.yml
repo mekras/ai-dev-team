@@ -5,7 +5,12 @@ title: '`CVSS v4.0` (Common Vulnerability Scoring System) — открытая �
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  CVSS-source:
+  - https://www.first.org/cvss/v4.0/specification-document
+index_local_units:
+- CVSS-normalized-CVSS-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/cvss/ и общие ограничения
     в knowledge/source-attribution.md.

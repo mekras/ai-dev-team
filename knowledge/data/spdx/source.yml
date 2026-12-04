@@ -5,7 +5,19 @@ title: Внешний публичный набор справочных стр�
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  SPDX-licenses:
+  - https://spdx.org/licenses/
+  SPDX-exceptions-index:
+  - https://spdx.org/licenses/exceptions-index.html
+  SPDX-license-expressions:
+  - https://spdx.github.io/spdx-spec/latest/annexes/spdx-license-expressions/
+  SPDX-matching-guidelines:
+  - https://spdx.github.io/spdx-spec/latest/annexes/license-matching-guidelines-and-templates/
+index_local_units:
+- SPDX-source
+- SPDX-primary-SPDX-page-index.tsv
 access:
   default: Смотри карточки единиц источника в knowledge/data/spdx/ и общие ограничения
     в knowledge/source-attribution.md.

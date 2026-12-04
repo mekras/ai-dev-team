@@ -5,7 +5,14 @@ title: 'Внешний публичный PDF-документ Linux Foundation:
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  LFSP-source:
+  - https://www.linuxfoundation.org/hubfs/spdx_oslbp_022525a.pdf
+  LFSP-spdx-oslbp-022525a:
+  - https://www.linuxfoundation.org/hubfs/spdx_oslbp_022525a.pdf
+index_local_units:
+- LFSP-primary-LFSP-files-spdx-oslbp-022525a.txt
 access:
   default: Смотри карточки единиц источника в knowledge/data/lfsp/ и общие ограничения
     в knowledge/source-attribution.md.

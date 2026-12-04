@@ -7,7 +7,67 @@ status: approved
 priority: high
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  RUPD-152:
+  - https://base.garant.ru/12148567/5ac206a89ea76855804609cd950fcaf7/
+  - https://base.garant.ru/12148567/5633a92d35b966c2ba2f1e859e7bdd69/
+  - https://base.garant.ru/12148567/8b7b3c1c76e91f88d33c08b3736aa67a/
+  - https://base.garant.ru/12148567/b6e02e45ca70d110df0019b9fe339c70/
+  - https://base.garant.ru/12148567/888134b28b1397ffae87a0ab1e117954/
+  - https://base.garant.ru/12148567/a573badcfa856325a7f6c5597efaaedf/
+  - https://base.garant.ru/12148567/b89f3082384f3d024adf2f3a41be9756/
+  - https://base.garant.ru/12148567/b5dae26bebf2908c0e8dd3b8a66868fe/
+  RUPD-security:
+  - https://base.garant.ru/70252506/
+  - https://base.garant.ru/193875/
+  - https://base.garant.ru/405821227/
+  - https://base.garant.ru/405821247/
+  - https://base.garant.ru/405947585/
+  - https://base.garant.ru/405947585/53f89421bbdaf741eb2d1ecc4ddb4c33/
+  - https://base.garant.ru/405947585/f7ee959fd36b5699076b35abf4f52c5c/
+  - https://base.garant.ru/405947585/3e22e51c74db8e0b182fad67b502e640/
+  - https://base.garant.ru/412428220/
+  - https://base.garant.ru/412428220/53f89421bbdaf741eb2d1ecc4ddb4c33/
+  - https://base.garant.ru/412428220/f7ee959fd36b5699076b35abf4f52c5c/
+  RUPD-liability:
+  - https://base.garant.ru/411024052/1cafb24d049dcd1e7707a22d98e9858f/
+  - https://base.garant.ru/411024054/
+  - https://base.garant.ru/414652950/1cafb24d049dcd1e7707a22d98e9858f/
+  - https://base.garant.ru/12125267/b369434ee740927935cc6f0a04242543/
+  - https://base.garant.ru/10108000/ebc50e6ddaded94a364f6da2a2cc3355/
+  - https://base.garant.ru/10108000/8258b99e15c780ec0d7c9a628d13c3b2/
+  - https://base.garant.ru/10108000/3c34f22d1e2d123fef83b0ecd7fbff04/
+  - https://base.garant.ru/12125267/e9eafe51df9108a0f2197063f477b84f/
+index_content_roots:
+  https://base.garant.ru/12148567/5ac206a89ea76855804609cd950fcaf7/: '#doc_content'
+  https://base.garant.ru/12148567/5633a92d35b966c2ba2f1e859e7bdd69/: '#doc_content'
+  https://base.garant.ru/12148567/8b7b3c1c76e91f88d33c08b3736aa67a/: '#doc_content'
+  https://base.garant.ru/12148567/b6e02e45ca70d110df0019b9fe339c70/: '#doc_content'
+  https://base.garant.ru/12148567/888134b28b1397ffae87a0ab1e117954/: '#doc_content'
+  https://base.garant.ru/12148567/a573badcfa856325a7f6c5597efaaedf/: '#doc_content'
+  https://base.garant.ru/12148567/b89f3082384f3d024adf2f3a41be9756/: '#doc_content'
+  https://base.garant.ru/12148567/b5dae26bebf2908c0e8dd3b8a66868fe/: '#doc_content'
+  https://base.garant.ru/70252506/: '#doc_content'
+  https://base.garant.ru/193875/: '#doc_content'
+  https://base.garant.ru/405821227/: '#doc_content'
+  https://base.garant.ru/405821247/: '#doc_content'
+  https://base.garant.ru/405947585/: '#doc_content'
+  https://base.garant.ru/405947585/53f89421bbdaf741eb2d1ecc4ddb4c33/: '#doc_content'
+  https://base.garant.ru/405947585/f7ee959fd36b5699076b35abf4f52c5c/: '#doc_content'
+  https://base.garant.ru/405947585/3e22e51c74db8e0b182fad67b502e640/: '#doc_content'
+  https://base.garant.ru/412428220/: '#doc_content'
+  https://base.garant.ru/412428220/53f89421bbdaf741eb2d1ecc4ddb4c33/: '#doc_content'
+  https://base.garant.ru/412428220/f7ee959fd36b5699076b35abf4f52c5c/: '#doc_content'
+  https://base.garant.ru/411024052/1cafb24d049dcd1e7707a22d98e9858f/: '#doc_content'
+  https://base.garant.ru/411024054/: '#doc_content'
+  https://base.garant.ru/414652950/1cafb24d049dcd1e7707a22d98e9858f/: '#doc_content'
+  https://base.garant.ru/12125267/b369434ee740927935cc6f0a04242543/: '#doc_content'
+  https://base.garant.ru/10108000/ebc50e6ddaded94a364f6da2a2cc3355/: '#doc_content'
+  https://base.garant.ru/10108000/8258b99e15c780ec0d7c9a628d13c3b2/: '#doc_content'
+  https://base.garant.ru/10108000/3c34f22d1e2d123fef83b0ecd7fbff04/: '#doc_content'
+  https://base.garant.ru/12125267/e9eafe51df9108a0f2197063f477b84f/: '#doc_content'
+index_confirm_markers: true
 storage_strategy: external_reference
 processing_scope: fragments_only
 retrieval_mode: on_demand
@@ -40,7 +100,13 @@ scope:
 known_limitations:
   - Перед каждым юридически значимым выводом сверять действующую редакцию.
   - Не использовать краткие фрагменты как замену полного текста правового акта.
-processing_notes: []
+processing_notes:
+  - >-
+    На 3 декабря 2026 года согласовано сравнение выбранных положений по
+    справочным копиям. Указатели index_targets и index-baseline.yml относятся
+    к открытым фрагментам правовой системы «Гарант». Они не заменяют
+    официальные локаторы и не подтверждают действующие редакции целиком.
+    last_checked_at по-прежнему обозначает историческую официальную сверку.
 provenance:
   origin: external_material
   locator: https://pravo.gov.ru/

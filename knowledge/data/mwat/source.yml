@@ -5,7 +5,17 @@ title: 'Связанные таксономии MITRE: `CWE` (слабости �
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_content_roots:
+  https://cwe.mitre.org/about/termsofuse.html: '#Contentpane'
+index_confirm_markers: true
+index_targets:
+  MWAT-source:
+  - https://cwe.mitre.org/data/xml/cwec_latest.xml.zip
+  - https://capec.mitre.org/data/xml/capec_latest.xml
+  - https://cwe.mitre.org/about/termsofuse.html
+index_local_units:
+- MWAT-normalized-MWAT-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/mwat/ и общие ограничения
     в knowledge/source-attribution.md.

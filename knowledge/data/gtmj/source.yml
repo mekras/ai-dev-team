@@ -4,7 +4,16 @@ title: Официальная спецификация Gitmoji.
 status: approved
 carrier_type: web_page
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  GTMJ-source:
+  - https://api.github.com/repos/carloscuesta/gitmoji/commits?path=packages%2Fwebsite%2Fsrc%2Fapp%2Fspecification&per_page=1&sha=master
+  - https://api.github.com/repos/carloscuesta/gitmoji/commits?path=packages%2Fgitmojis%2Fsrc%2Fgitmojis.json&per_page=1&sha=master
+  GTMJ-specification:
+  - https://api.github.com/repos/carloscuesta/gitmoji/commits?path=packages%2Fwebsite%2Fsrc%2Fapp%2Fspecification&per_page=1&sha=master
+  - https://api.github.com/repos/carloscuesta/gitmoji/commits?path=packages%2Fgitmojis%2Fsrc%2Fgitmojis.json&per_page=1&sha=master
+  GTMJ-tooling:
+  - https://github.com/carloscuesta/gitmoji-cli
 storage_strategy: external_reference
 retrieval_mode: on_demand
 copy_policy: fragments_only

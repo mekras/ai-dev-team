@@ -8,14 +8,19 @@ priority: high
 carrier_type: website
 source_kind: normative
 long_source: false
-adapter: manual
+adapter: project.http-index
+index_unresolved_units:
+  TG10-principles: >-
+    Открытая справка подтверждает общие сведения, но адаптер не получает
+    устойчивый отпечаток справки. Текст C220 и шаблоны I094 не сверены.
 storage_strategy: external_reference
-processing_scope: selected_fragments
+processing_scope: metadata_only
 retrieval_mode: on_demand
 copy_policy: no_bulk_copy
 allowed_use: >-
-  Точечная проверка структуры TOGAF, места архитектурных принципов и требований
-  со ссылкой на первоисточник. Полный текст стандарта не копируется.
+  Проверка структуры TOGAF и настраиваемости практики по открытой справке
+  издателя. Сведения о принципах, требованиях и шаблонах не используются
+  как основания проекта без повторной сверки.
 requires_access_check: true
 url: https://publications.opengroup.org/c220
 locator: https://publications.opengroup.org/c220
@@ -35,13 +40,11 @@ last_checked_at: "2026-07-27"
 scope:
   includes:
     - настраиваемая практика архитектуры предприятия
-    - архитектурные принципы
-    - бизнес-принципы, цели и движущие силы
-    - спецификация архитектурных требований
   excludes:
     - обязательное применение TOGAF во всех проектах
     - полный метод ADM
     - локальная копия стандарта и шаблонов
+    - нормативные определения, результаты этапов и формы шаблонов
 known_limitations:
   - >-
     Полные определения и рекомендуемый шаблон архитектурного принципа нужно
@@ -50,6 +53,10 @@ known_limitations:
     Страницы каталога показывают состав и назначение материалов, но не заменяют
     нормативный текст.
 processing_notes:
+  - >-
+    Подтверждённое основание: открытая справка Understanding the TOGAF Standard,
+    https://help.opengroup.org/hc/en-us/articles/32726995273362.
+    Прежние записи о принципах и требованиях оставлены для истории.
   - >-
     Нормализованы только публичные метаданные, относящиеся к принципам,
     требованиям и настраиваемости подхода.

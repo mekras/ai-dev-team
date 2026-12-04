@@ -4,7 +4,12 @@ title: 'Внешний публичный методический матери�
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  TODO-source:
+  - https://todogroup.org/resources/guides/using-open-source-code/
+  TODO-using-open-source-code:
+  - https://todogroup.org/resources/guides/using-open-source-code/
 access:
   default: Смотри карточки единиц источника в knowledge/data/todo/ и общие ограничения
     в knowledge/source-attribution.md.

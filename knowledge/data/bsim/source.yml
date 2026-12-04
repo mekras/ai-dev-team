@@ -5,7 +5,14 @@ title: '`BSIMM` (Building Security In Maturity Model) — модель зрел�
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_pdf_range: true
+index_confirm_markers: true
+index_targets:
+  BSIM-source:
+  - https://assets.blackduck.com/image/upload/bsimm-report.pdf
+index_local_units:
+- BSIM-normalized-BSIM-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/bsim/ и общие ограничения
     в knowledge/source-attribution.md.

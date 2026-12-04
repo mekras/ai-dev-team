@@ -6,7 +6,17 @@ title: Документ NIST `SP 800-218` (Secure Software Development Framework
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_pdf_range: true
+index_confirm_markers: true
+index_targets:
+  SSDF-source:
+  - https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf
+  SSDF-pdf:
+  - https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf
+index_local_units:
+- SSDF-text
+- SSDF-primary-SSDF-page-index.tsv
 access:
   default: Смотри карточки единиц источника в knowledge/data/ssdf/ и общие ограничения
     в knowledge/source-attribution.md.

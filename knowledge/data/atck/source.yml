@@ -5,7 +5,13 @@ title: '`MITRE ATT&CK` — база знаний тактик, техник и �
 status: approved
 carrier_type: website
 source_kind: knowledge_base
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ATCK-source:
+  - https://attack.mitre.org/
+  - https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+index_local_units:
+- ATCK-normalized-ATCK-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/atck/ и общие ограничения
     в knowledge/source-attribution.md.

@@ -6,7 +6,16 @@ status: approved
 priority: high
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_confirm_markers: true
+index_content_roots:
+  https://developer.android.com/develop/ui/compose/designsystems/material3: article
+index_targets:
+  # Для обзора адаптер находит опубликованный JSON через текущую сборку сайта.
+  MD3-source:
+  - https://m3.material.io/
+  MD3-guidelines:
+  - https://developer.android.com/develop/ui/compose/designsystems/material3
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

@@ -6,7 +6,12 @@ title: '`adr.github.io` — сайт организации ADR на GitHub: с�
 status: approved
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ADRG-source:
+  - https://adr.github.io/
+index_local_units:
+- ADRG-normalized-ADRG-source.md
 storage_strategy: external_reference
 retrieval_mode: on_demand
 copy_policy: fragments_only

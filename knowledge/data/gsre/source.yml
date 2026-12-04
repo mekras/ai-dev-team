@@ -6,7 +6,26 @@ title: 'Книги Google по эксплуатационной надёжнос
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_local_units:
+- GSRE-normalized-GSRE-source.md
+index_confirm_markers: true
+index_targets:
+  GSRE-source:
+  - https://sre.google/sre-book/embracing-risk/
+  - https://sre.google/sre-book/service-level-objectives/
+  - https://sre.google/sre-book/eliminating-toil/
+  - https://sre.google/sre-book/monitoring-distributed-systems/
+  - https://sre.google/sre-book/automation-at-google/
+  - https://sre.google/sre-book/simplicity/
+  - https://sre.google/sre-book/being-on-call/
+  - https://sre.google/sre-book/managing-incidents/
+  - https://sre.google/sre-book/postmortem-culture/
+  - https://sre.google/sre-book/testing-reliability/
+  - https://sre.google/sre-book/handling-overload/
+  - https://sre.google/sre-book/addressing-cascading-failures/
+  - https://sre.google/workbook/implementing-slos/
+  - https://sre.google/workbook/error-budget-policy/
 access:
   default: Смотри карточки единиц источника в knowledge/data/gsre/ и общие ограничения
     в knowledge/source-attribution.md.

@@ -8,7 +8,13 @@ priority: high
 carrier_type: website
 source_kind: reference
 long_source: false
-adapter: manual
+adapter: project.http-index
+index_targets:
+  SQLT-schema-constraints:
+  - https://www.sqlite.org/lang_createtable.html
+  - https://www.sqlite.org/datatype3.html
+  - https://www.sqlite.org/foreignkeys.html
+  - https://www.sqlite.org/stricttables.html
 storage_strategy: index_only
 processing_scope: selected_fragments
 retrieval_mode: on_demand

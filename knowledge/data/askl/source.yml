@@ -4,7 +4,20 @@ title: Внешний публичный веб-источник о создан
 status: approved
 carrier_type: web_page
 source_kind: article
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ASKL-source:
+  - https://agentskills.io/skill-creation/optimizing-descriptions
+  ASKL-best-practices:
+  - https://agentskills.io/skill-creation/best-practices
+  ASKL-optimizing-descriptions:
+  - https://agentskills.io/skill-creation/optimizing-descriptions
+  ASKL-evaluating-skills:
+  - https://agentskills.io/skill-creation/evaluating-skills
+index_local_units:
+- ASKL-normalized-ASKL-pages-best-practices-index.md
+- ASKL-normalized-ASKL-pages-optimizing-descriptions-index.md
+- ASKL-normalized-ASKL-pages-evaluating-skills-index.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/askl/ и общие ограничения
     в knowledge/source-attribution.md.

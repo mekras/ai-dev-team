@@ -5,7 +5,14 @@ title: '`OWASP CycloneDX` — стандарт Bill of Materials (SBOM и сме
 status: approved
 carrier_type: document
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  CYDX-source:
+  - https://raw.githubusercontent.com/CycloneDX/specification/master/schema/bom-1.7.schema.json
+  - https://raw.githubusercontent.com/CycloneDX/specification/master/schema/bom-1.7.xsd
+  - https://raw.githubusercontent.com/CycloneDX/specification/master/schema/bom-1.7.proto
+index_local_units:
+- CYDX-normalized-CYDX-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/cydx/ и общие ограничения
     в knowledge/source-attribution.md.

@@ -5,7 +5,14 @@ title: Внешний публичный веб-источник с официа
 status: approved
 carrier_type: web_page
 source_kind: article
-adapter: manual
+adapter: project.http-index
+index_targets:
+  CODX-source:
+  - https://learn.chatgpt.com/docs/agent-configuration/agents-md
+  CODX-agents-md:
+  - https://learn.chatgpt.com/docs/agent-configuration/agents-md
+index_local_units:
+- CODX-normalized-CODX-pages-agents-md-index.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/codx/ и общие ограничения
     в knowledge/source-attribution.md.

@@ -2,13 +2,13 @@ verification_contract_version: 1
 artifact: source.md
 hash:
   algorithm: sha256
-  value: 58e9c8de1fdd59cf9bc8f7123eb90f6150674af843da4fc0306eb54de2bdbf6c
+  value: fac33cb1ef5404ffa33a102489096c07399ce25bce01599b117e90f4047815fd
 acquisition:
   method: manual_copy
-  recorded_at: '2026-09-03'
+  recorded_at: '2026-12-02'
 verification:
   method: local_integrity_only
-  checked_at: '2026-09-03'
+  checked_at: '2026-12-02'
   checked_by:
     role: corpus_maintainer
   scope:
@@ -24,5 +24,5 @@ verification:
       locator: unverified
       publication_date: unverified
   limitations:
-  - Внешний ZIP-архив не сверялся повторно. Подтверждена целостность локальной записи
-    происхождения.
+  - Проверена целостность локальной записи. Состав и происхождение сверены по ZIP
+    релиза 2026.11.28.

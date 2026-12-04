@@ -5,7 +5,11 @@ status: approved
 priority: high
 carrier_type: website
 source_kind: knowledge_base
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ATLS-source:
+  - https://api.github.com/repos/mitre-atlas/atlas-data/commits?path=dist&per_page=1
+  - https://atlas.mitre.org/
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

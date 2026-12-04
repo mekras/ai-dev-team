@@ -5,7 +5,61 @@ title: 'Внешний публичный веб-источник: раздел 
 status: approved
 carrier_type: document
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  WTDG-source:
+  - https://www.writethedocs.org/guide/
+  WTDG-about:
+  - https://www.writethedocs.org/guide/about/
+  WTDG-choosing-tools:
+  - https://www.writethedocs.org/guide/choosing-tools/
+  WTDG-contributing:
+  - https://www.writethedocs.org/guide/contributing/
+  WTDG-imposter:
+  - https://www.writethedocs.org/guide/imposter/
+  WTDG-seo:
+  - https://www.writethedocs.org/guide/seo/
+  WTDG-starting:
+  - https://www.writethedocs.org/guide/starting/
+  WTDG-tools:
+  - https://www.writethedocs.org/guide/tools/
+  WTDG-ux-writing:
+  - https://www.writethedocs.org/guide/ux-writing/
+  WTDG-writing-accessibility:
+  - https://www.writethedocs.org/guide/writing/accessibility/
+  WTDG-writing-asciidoc:
+  - https://www.writethedocs.org/guide/writing/asciidoc/
+  WTDG-writing-beginners-guide-to-docs:
+  - https://www.writethedocs.org/guide/writing/beginners-guide-to-docs/
+  WTDG-writing-docs-principles:
+  - https://www.writethedocs.org/guide/writing/docs-principles/
+  WTDG-writing-markdown:
+  - https://www.writethedocs.org/guide/writing/markdown/
+  WTDG-writing-mindshare:
+  - https://www.writethedocs.org/guide/writing/mindshare/
+  WTDG-writing-reStructuredText:
+  - https://www.writethedocs.org/guide/writing/reStructuredText/
+  WTDG-writing-reducing-bias:
+  - https://www.writethedocs.org/guide/writing/reducing-bias/
+  WTDG-writing-style-guides:
+  - https://www.writethedocs.org/guide/writing/style-guides/
+  WTDG-writing-support-team:
+  - https://www.writethedocs.org/guide/writing/support-team/
+  WTDG-writing-xml:
+  - https://www.writethedocs.org/guide/writing/xml/
+index_local_units:
+- WTDG-normalized-WTDG-overview-source.md
+- WTDG-normalized-WTDG-pages-writing-docs-principles-index.md
+- WTDG-normalized-WTDG-pages-writing-beginners-guide-to-docs-index.md
+- WTDG-normalized-WTDG-pages-writing-mindshare-index.md
+- WTDG-normalized-WTDG-pages-writing-style-guides-index.md
+- WTDG-normalized-WTDG-pages-writing-accessibility-index.md
+- WTDG-normalized-WTDG-pages-writing-reducing-bias-index.md
+- WTDG-normalized-WTDG-pages-ux-writing-index.md
+- WTDG-normalized-WTDG-pages-choosing-tools-index.md
+- WTDG-normalized-WTDG-pages-tools-index.md
+- WTDG-normalized-WTDG-pages-imposter-index.md
+- WTDG-normalized-WTDG-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/wtdg/ и общие ограничения
     в knowledge/source-attribution.md.

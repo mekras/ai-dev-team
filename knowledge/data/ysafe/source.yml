@@ -5,7 +5,10 @@ status: approved
 priority: medium
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  YSAFE-source:
+  - https://yandex.cloud/ru/security/ai-safe
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

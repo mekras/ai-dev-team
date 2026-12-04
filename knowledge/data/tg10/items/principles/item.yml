@@ -7,11 +7,10 @@ access: Публичные страницы каталога The Open Group. П�
 status: confirmed
 workflow_stage: verification_assessed
 long_source: false
-processing_scope: selected_fragments
+processing_scope: metadata_only
 retrieval_mode: on_demand
 copy_policy: no_bulk_copy
-allowed_use: Краткое нормализованное описание структуры стандарта и места принципов
-  и требований без копирования лицензированных шаблонов.
+allowed_use: Структура стандарта и настраиваемость практики по открытой справке.
 requires_access_check: true
 files:
   tracked:
@@ -19,6 +18,8 @@ files:
   - statements.yml
 known_limitations:
 - Нормализованный материал не содержит рекомендуемый шаблон принципа.
+- Прежние сведения о принципах и результатах этапов не сверены и не служат
+  основанием рекомендаций.
 processing_notes:
 - Проверены каталог стандарта, обзор TOGAF и каталог шаблонов результатов десятой
   редакции.

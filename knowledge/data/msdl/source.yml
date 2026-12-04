@@ -5,7 +5,16 @@ title: '`Microsoft Security Development Lifecycle (SDL)` — методолог�
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_html_revision: true
+index_content_roots:
+  https://www.microsoft.com/en-us/securityengineering/sdl/practices: main
+index_confirm_markers: true
+index_targets:
+  MSDL-source:
+  - https://www.microsoft.com/en-us/securityengineering/sdl/practices
+index_local_units:
+- MSDL-normalized-MSDL-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/msdl/ и общие ограничения
     в knowledge/source-attribution.md.

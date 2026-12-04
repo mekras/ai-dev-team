@@ -5,7 +5,13 @@ status: approved
 priority: high
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_pdf_range: true
+index_confirm_markers: true
+index_targets:
+  NIST-source:
+  - https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+  - https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

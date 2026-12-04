@@ -6,7 +6,14 @@ status: approved
 priority: high
 carrier_type: repository
 source_kind: knowledge_base
-adapter: manual
+adapter: project.http-index
+index_targets:
+  OPDS-source:
+  - https://github.com/nexu-io/open-design
+  OPDS-repository:
+  - https://github.com/nexu-io/open-design
+  OPDS-quickstart:
+  - https://raw.githubusercontent.com/nexu-io/open-design/main/QUICKSTART.md
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

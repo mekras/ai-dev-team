@@ -7,7 +7,13 @@ title: '`Web Content Accessibility Guidelines (WCAG) 2.2` — рекоменда
 status: approved
 carrier_type: document
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  WCAG-source:
+  - https://www.w3.org/TR/WCAG22/
+  - https://www.w3.org/WAI/standards-guidelines/wcag/
+index_local_units:
+- WCAG-normalized-WCAG-source.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/wcag/ и общие ограничения
     в knowledge/source-attribution.md.

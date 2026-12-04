@@ -2,27 +2,44 @@ verification_contract_version: 1
 artifact: normalized.md
 hash:
   algorithm: sha256
-  value: 7456442eead43993f0a59a9b085a9544e8a468aa00e3fe9cb31c7c70dc3ac9ac
+  value: f429e61ba6c7359e29ffba52df190a45ed66936114d37261e01cb3e31d8bf310
 acquisition:
   method: unknown_legacy
   recorded_at: '2026-09-03'
 verification:
-  method: local_integrity_only
-  checked_at: '2026-09-03'
+  method: manual_confirmation
+  checked_at: '2026-12-03'
   checked_by:
     role: corpus_maintainer
   scope:
-    content: full_text
+    content: fragment
+    fragment: Пункты 4–9 постановления № 1119, пункт 3 и приложение к № 687, выбранные положения приказов
+      № 178, 179, 180 и 140.
     metadata: []
   result:
-    overall: unverified
-    content_match: unverified
-    scope_completeness: complete
+    overall: partially_verified
+    content_match: partially_verified
+    scope_completeness: partial
     metadata:
       author: unverified
       locator: unverified
       publication_date: unverified
+  evidence:
+  - https://rg.ru/documents/2012/11/07/pers-dannye-dok.html
+  - https://rg.ru/documents/2008/09/24/dannye-obrabotka-dok.html
+  - https://www.szrf.ru/api/issues/document?volid=1002025003000&nd=61
+  - https://base.garant.ru/70252506/
+  - https://base.garant.ru/193875/
+  - https://base.garant.ru/405821227/
+  - https://base.garant.ru/405821247/
+  - https://base.garant.ru/405947585/
+  - https://base.garant.ru/405947585/53f89421bbdaf741eb2d1ecc4ddb4c33/
+  - https://base.garant.ru/405947585/f7ee959fd36b5699076b35abf4f52c5c/
+  - https://base.garant.ru/405947585/3e22e51c74db8e0b182fad67b502e640/
+  - https://base.garant.ru/412428220/
+  - https://base.garant.ru/412428220/53f89421bbdaf741eb2d1ecc4ddb4c33/
+  - https://base.garant.ru/412428220/f7ee959fd36b5699076b35abf4f52c5c/
   limitations:
-  - Способ получения старого снимка не зафиксирован.
-  - 3 сентября 2026 года официальный сайт government.ru не ответил на проверочное
-    обращение.
+  - Официальные публикации двух постановлений доступны. Копии приказов сверены в границах выбранных
+    положений и не заменяют публикации портала.
+  - Полная официальная сверка редакции на дату работы не выполнена.

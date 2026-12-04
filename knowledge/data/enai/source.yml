@@ -5,7 +5,10 @@ status: approved
 priority: high
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ENAI-source:
+  - https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

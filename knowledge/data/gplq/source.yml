@@ -4,12 +4,25 @@ title: Внешний публичный FAQ GNU о GPL.
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_confirm_markers: true
+index_content_roots:
+  https://web.archive.org/web/20261202022012/https://www.gnu.org/licenses/gpl-faq.html: '#content'
+index_targets:
+  GPLQ-source:
+  # Проверяется снимок от 2 декабря, а не текущий ответ сайта GNU.
+  - https://web.archive.org/web/20261202022012/https://www.gnu.org/licenses/gpl-faq.html
+index_local_units:
+- GPLQ-inventory-GPLQ.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/gplq/ и общие ограничения
     в knowledge/source-attribution.md.
 reliability: Смотри паспорт источника и атрибуцию проекта.
 refresh_policy: Обновлять по правилам источника и через маршруты корпуса знаний проекта.
+known_limitations:
+- Архивный маршрут проверяет фиксированный снимок от 2 декабря 2026 года.
+  Для сверки текущей публикации нужен прямой доступ к GNU или сопоставление
+  с более новым снимком той же страницы.
 provenance:
   origin: external_material
   locator: https://www.gnu.org

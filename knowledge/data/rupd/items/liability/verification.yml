@@ -2,26 +2,41 @@ verification_contract_version: 1
 artifact: normalized.md
 hash:
   algorithm: sha256
-  value: 6d5c99ad82bbd9391d485320fcd7bd269feb571a14dc30e77520d4577c0f81a6
+  value: 4af68dbe35f528d48c8551b5e103417262d719f8fdb8d276c4edf4bc0ca04190
 acquisition:
   method: unknown_legacy
   recorded_at: '2026-07-18'
 verification:
-  method: local_integrity_only
-  checked_at: '2026-09-03'
+  method: manual_confirmation
+  checked_at: '2026-12-03'
   checked_by:
     role: corpus_maintainer
   scope:
-    content: full_text
+    content: fragment
+    fragment: Поправки № 420-ФЗ, № 421-ФЗ, № 251-ФЗ и содержание статей 13.11, 13.11.3 КоАП и 137,
+      272, 272.1 УК.
     metadata: []
   result:
-    overall: unverified
-    content_match: unverified
-    scope_completeness: complete
+    overall: partially_verified
+    content_match: partially_verified
+    scope_completeness: partial
     metadata:
       author: unverified
       locator: unverified
       publication_date: unverified
+  evidence:
+  - https://rg.ru/documents/2024/12/06/administrativnie-pravonarusheniya-doc.html
+  - https://rg.ru/documents/2024/12/06/personalnye-dannye-dok.html
+  - https://epp.genproc.gov.ru/ru/proc_szfo/activity/legal-education/explain/e8616846/
+  - https://base.garant.ru/411024052/1cafb24d049dcd1e7707a22d98e9858f/
+  - https://base.garant.ru/411024054/
+  - https://base.garant.ru/414652950/1cafb24d049dcd1e7707a22d98e9858f/
+  - https://base.garant.ru/12125267/b369434ee740927935cc6f0a04242543/
+  - https://base.garant.ru/10108000/ebc50e6ddaded94a364f6da2a2cc3355/
+  - https://base.garant.ru/10108000/8258b99e15c780ec0d7c9a628d13c3b2/
+  - https://base.garant.ru/10108000/3c34f22d1e2d123fef83b0ecd7fbff04/
+  - https://base.garant.ru/12125267/e9eafe51df9108a0f2197063f477b84f/
   limitations:
-  - Способ получения старого снимка не зафиксирован.
-  - 3 сентября 2026 года официальное опубликование не ответило на проверочное обращение.
+  - Официальные публикации № 420-ФЗ и № 421-ФЗ не заменяют сводные редакции кодексов. Сводные тексты
+    сверены по справочным копиям.
+  - Полная официальная сверка редакции на дату работы не выполнена.

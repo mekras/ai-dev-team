@@ -8,7 +8,12 @@ priority: high
 carrier_type: website
 source_kind: reference
 long_source: false
-adapter: manual
+adapter: project.http-index
+index_targets:
+  A42D-domain-model:
+    - https://docs.arc42.org/tips/8-5/
+    - https://docs.arc42.org/tips/8-6/
+    - https://docs.arc42.org/tips/8-7/
 storage_strategy: index_only
 processing_scope: selected_fragments
 retrieval_mode: on_demand

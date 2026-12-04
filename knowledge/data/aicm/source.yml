@@ -5,7 +5,13 @@ status: approved
 priority: high
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_confirm_markers: true
+index_targets:
+  AICM-source:
+  # Сам каталог и указатель выпусков издателя. Метка v1.1 не различает 1.1.0 и 1.1.1.
+  - https://raw.githubusercontent.com/CloudSecurityAlliance-DataSets/dataset-public-laws-regulations-standards/main/control/cloudsecurityalliance.org/aicm/1.1.1/aicm-1.1.1.json
+  - https://raw.githubusercontent.com/CloudSecurityAlliance-DataSets/dataset-public-laws-regulations-standards/main/control/cloudsecurityalliance.org/aicm/README.md
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

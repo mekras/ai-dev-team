@@ -5,7 +5,18 @@ title: Внешний публичный набор страниц проект�
 status: approved
 carrier_type: document
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  REUS-source:
+  - https://reuse.software
+  REUS-spec-3-3:
+  - https://reuse.software/spec-3.3/
+  REUS-spec:
+  - https://reuse.software/spec/
+  REUS-faq:
+  - https://reuse.software/faq/
+  REUS-specifications:
+  - https://reuse.software/specifications/
 access:
   default: Смотри карточки единиц источника в knowledge/data/reus/ и общие ограничения
     в knowledge/source-attribution.md.

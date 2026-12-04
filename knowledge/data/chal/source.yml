@@ -5,7 +5,14 @@ title: Внешний публичный сайт `Choose a License`, включ
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  CHAL-source:
+  - https://choosealicense.com
+  CHAL-home:
+  - https://choosealicense.com/
+  CHAL-licenses:
+  - https://choosealicense.com/licenses/
 access:
   default: Смотри карточки единиц источника в knowledge/data/chal/ и общие ограничения
     в knowledge/source-attribution.md.

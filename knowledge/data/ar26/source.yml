@@ -5,7 +5,14 @@ title: Внешний публичный научный источник `arXiv`
 status: approved
 carrier_type: web_page
 source_kind: research
-adapter: manual
+adapter: project.http-index
+index_targets:
+  AR26-source:
+  - https://arxiv.org/html/2602.11988v1
+  AR26-2602.11988v1:
+  - https://arxiv.org/html/2602.11988v1
+index_local_units:
+- AR26-normalized-AR26-pages-2602.11988v1-index.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/ar26/ и общие ограничения
     в knowledge/source-attribution.md.

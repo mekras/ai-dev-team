@@ -6,7 +6,14 @@ title: Стандарт `OWASP Application Security Verification Standard 4.0.3`
 status: approved
 carrier_type: document
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ASVS-pdf:
+  - https://raw.githubusercontent.com/OWASP/ASVS/v4.0.3/4.0/OWASP%20Application%20Security%20Verification%20Standard%204.0.3-en.pdf
+index_local_units:
+- ASVS-source
+- ASVS-text
+- ASVS-primary-ASVS-page-index.tsv
 access:
   default: Смотри карточки единиц источника в knowledge/data/asvs/ и общие ограничения
     в knowledge/source-attribution.md.

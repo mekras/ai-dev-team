@@ -6,7 +6,12 @@ status: approved
 priority: high
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  DTCG-source:
+  - https://www.designtokens.org/
+  DTCG-format:
+  - https://www.designtokens.org/tr/2025.10/format/
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

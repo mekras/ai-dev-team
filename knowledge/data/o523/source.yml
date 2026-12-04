@@ -5,7 +5,12 @@ title: Внешний публичный текст спецификации `Op
 status: approved
 carrier_type: document
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  O523-source:
+  - https://raw.githubusercontent.com/OpenChain-Project/License-Compliance-Specification/refs/heads/master/ISO-5230-2020/en/ISO-5230-2020.md
+  O523-iso-5230-2020:
+  - https://raw.githubusercontent.com/OpenChain-Project/License-Compliance-Specification/refs/heads/master/ISO-5230-2020/en/ISO-5230-2020.md
 access:
   default: Смотри карточки единиц источника в knowledge/data/o523/ и общие ограничения
     в knowledge/source-attribution.md.

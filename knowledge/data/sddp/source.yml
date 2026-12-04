@@ -7,7 +7,10 @@ status: approved
 priority: high
 carrier_type: document
 source_kind: research
-adapter: manual
+adapter: project.http-index
+index_targets:
+  SDDP-paper:
+  - https://arxiv.org/html/2602.00180v1
 storage_strategy: external_reference
 processing_scope: selected_fragments
 retrieval_mode: on_demand

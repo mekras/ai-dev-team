@@ -5,7 +5,30 @@ status: approved
 priority: normal
 carrier_type: website
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_html_revision: true
+index_confirm_markers: true
+index_targets:
+  TFA-source:
+  - https://raw.githubusercontent.com/heroku/12factor/main/locales/ru.yml
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/admin-processes.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/background.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/backing-services.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/build-release-run.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/codebase.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/concurrency.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/config.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/dependencies.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/dev-prod-parity.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/disposability.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/intro.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/logs.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/port-binding.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/processes.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/toc.md
+  - https://raw.githubusercontent.com/heroku/12factor/main/content/ru/who.md
+index_local_units:
+- TFA-normalized-TFA-source.md
 storage_strategy: external_reference
 processing_scope: fragments_only
 retrieval_mode: on_demand

@@ -145,31 +145,23 @@ concepts:
       - policy
     authority:
       type: source-synthesis
-      ref: AM32-003, TG10-003, BMM-002
+      ref: BMM-002, BMM-003, BMM-007
     authority_note: >-
-      AM32, TG10 и BMM разделяют цели, принципы, политики и требования.
-      Нейтральная основная форма обозначает их общую направляющую функцию, но
-      не объединяет исходные метамодели.
+      BMM различает цели, средства и политики. Проект применяет
+      «направляющее положение» как нейтральную форму и не объединяет
+      внешние метамодели.
     defined_by:
-      - AM32-003
-      - AM32-004
-      - AM32-005
-      - TG10-003
-      - TG10-004
-      - TG10-005
       - BMM-002
       - BMM-003
       - BMM-004
       - BMM-007
-    cite_as: [AM32, TG10, BMM]
+    cite_as: [BMM]
     covered_in:
       - ait-req-analysis/SKILL.md
       - ait-req-analysis/references/guiding-statements.md
       - ait-req-management/SKILL.md
       - ait-req-revalidation/SKILL.md
     synonyms_by_source:
-      AM32: Goal и Principle в области Motivation
-      TG10: Business Principles, Goals, and Drivers и Architecture Principles
       BMM: Ends, Means и Business Policy
     reconciliation:
       - >-
@@ -186,8 +178,7 @@ concepts:
         источником требований, но само не обязано задавать проверяемое
         поведение или измеримый результат.
       - >-
-        Не считать Goal и Principle ArchiMate, Architecture Principles TOGAF и
-        Business Policy BMM взаимозаменяемыми.
+        Не считать политику BMM прямым синонимом архитектурного принципа.
 
   - id: architecture-principle
     primary: архитектурный принцип
@@ -201,22 +192,17 @@ concepts:
     forms_ru: [направляющий архитектурный принцип]
     forms_en: [architecture principle, principle]
     authority:
-      type: source-synthesis
-      ref: AM32-003, TG10-003
+      type: project_decision
+      ref: .ai-dev-team/decisions/togaf-knowledge-scope-2026-12-03.yml
     authority_note: >-
-      AM32 и TG10. Общая русская форма совпадает, а значения не объединяются.
-    defined_by: [AM32-003, AM32-004, TG10-003, TG10-004]
-    cite_as: [AM32, TG10, BMM]
+      Рабочее определение проекта, не нормативное определение TOGAF.
+    defined_by: []
+    decision:
+      ref: .ai-dev-team/decisions/togaf-knowledge-scope-2026-12-03.yml
+      sha256: 82476d4ec90940c48432ac018165b1cbdee3aa7c13e50125f7a01a2efda28f8a
     synonyms_by_source:
-      AM32: Principle в области Motivation
-      TG10: Architecture Principle
       BMM: Business Policy — связанное, но не тождественное понятие
     reconciliation:
-      - >-
-        В ArchiMate Principle — элемент модели мотивации рядом с Goal,
-        Requirement и Constraint. В TOGAF Architecture Principles —
-        самостоятельный результат и техника архитектурной работы. Одинаковое
-        название не означает одинаковый договор хранения и применения.
       - >-
         Business Policy в BMM выполняет близкую направляющую функцию, но
         относится к Means и раскрывается через Business Rules. Поэтому она не
@@ -226,9 +212,6 @@ concepts:
         Не путать архитектурный принцип с проверяемым требованием. Принцип
         направляет выбор и порождение требований, но не обязан сам задавать
         измеримый критерий приёмки.
-      - >-
-        Не считать Principle ArchiMate, Architecture Principle TOGAF и Business
-        Policy BMM взаимозаменяемыми без явного выбора подхода.
     related_concepts: [guiding-statement]
 
   - id: business-rule

@@ -5,7 +5,14 @@ title: 'Внешний публичный веб-источник: пост GitH
 status: approved
 carrier_type: repository
 source_kind: source_code
-adapter: manual
+adapter: project.http-index
+index_html_revision: true
+index_targets:
+  GHAB-how-to-write-a-great-agents-md-lessons-from-over-2500-repositories:
+  - https://blog.github.com/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/
+index_local_units:
+- GHAB-source
+- GHAB-primary-GHAB-page-index.tsv
 access:
   default: Смотри карточки единиц источника в knowledge/data/ghab/ и общие ограничения
     в knowledge/source-attribution.md.

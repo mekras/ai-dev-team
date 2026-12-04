@@ -4,7 +4,14 @@ title: Официальная спецификация Conventional Commits 1.0.
 status: approved
 carrier_type: web_page
 source_kind: normative
-adapter: manual
+adapter: project.http-index
+index_targets:
+  CCMT-source:
+  - https://www.conventionalcommits.org/en/v1.0.0/
+  CCMT-specification:
+  - https://www.conventionalcommits.org/en/v1.0.0/
+  CCMT-ecosystem:
+  - https://www.conventionalcommits.org/en/about/
 storage_strategy: external_reference
 retrieval_mode: on_demand
 copy_policy: fragments_only

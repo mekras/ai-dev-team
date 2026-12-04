@@ -5,7 +5,22 @@ title: Внешний публичный набор страниц Open Data Com
 status: approved
 carrier_type: document
 source_kind: reference
-adapter: manual
+adapter: project.http-index
+index_targets:
+  ODCM-source:
+  - https://opendatacommons.org
+  ODCM-licenses:
+  - https://opendatacommons.org/licenses/
+  ODCM-odbl:
+  - https://opendatacommons.org/licenses/odbl/
+  ODCM-by:
+  - https://opendatacommons.org/licenses/by/
+  ODCM-pddl:
+  - https://opendatacommons.org/licenses/pddl/
+  ODCM-faq-licenses:
+  - https://opendatacommons.org/faq/licenses/
+index_local_units:
+- ODCM-primary-ODCM-page-index.tsv
 access:
   default: Смотри карточки единиц источника в knowledge/data/odcm/ и общие ограничения
     в knowledge/source-attribution.md.
