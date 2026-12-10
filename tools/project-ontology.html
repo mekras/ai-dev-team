@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Онтология ai-dev-team</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    font: 16px/1.5 system-ui, sans-serif;
+    --ink: light-dark(#192839, #e1eaf2);
+    --surface: light-dark(#f4f7fa, #101c29);
+    --node: light-dark(#fff, #172637);
+    --border: light-dark(#a1b1c1, #536a7d);
+    --edge: #687a8b;
+    --basis: #00766e;
+    --impact: #426588;
+    --membership: #674098;
+    --incoming: #00766e;
+    --outgoing: #975214;
+    --selected: light-dark(#274d96, #9ebcff);
+  }
+  body { max-width: 88rem; margin: auto; padding: 1.5rem; color: var(--ink); }
+  header { display: flex; align-items: baseline; flex-wrap: wrap; gap: .35rem 1rem; margin: 0 0 .75rem; }
+  h1 { margin: 0; line-height: 1.2; }
+  .legend { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; margin: 0 0 .75rem; }
+  .legend span::before { content: "→ "; color: var(--edge-color, var(--edge)); font-weight: 800; }
+  .legend .membership::before { content: "┄→ "; color: var(--membership); }
+  .legend .basis { --edge-color: var(--basis); }
+  .legend .impact { --edge-color: var(--impact); }
+  .incoming { --edge-color: var(--incoming); }
+  .outgoing { --edge-color: var(--outgoing); }
+  .frame { overflow: auto; border: 1px solid var(--border); border-radius: .75rem; }
+  .whole-page { box-sizing: border-box; height: 100dvh; max-width: none; }
+  .whole-page main, .whole-page #view { display: flex; flex-direction: column; min-height: 0; }
+  .whole-page main { height: 100%; }
+  .whole-page #view, .wall-frame { flex: 1; }
+  .wall-frame { background: var(--surface); cursor: grab; }
+  .wall-frame.dragging { cursor: grabbing; }
+  .world { position: relative; overflow: hidden; }
+  .wall { position: absolute; transform-origin: top left; }
+  .wall .layer {
+    position: absolute; box-sizing: border-box;
+    border: 1px solid var(--layer-border); border-top-width: 4px; border-radius: 12px;
+    background: var(--layer-surface);
+  }
+  .wall .layer-heading {
+    position: absolute; margin: 0; z-index: 1;
+    transform: translateY(-50%);
+    font-size: 22px; font-weight: 720; line-height: 1.15;
+    color: var(--ink);
+  }
+  .layer.context {
+    --layer-border: light-dark(#829bb3, #728ca2);
+    --layer-surface: light-dark(#e8f0f7, #213447);
+  }
+  .layer.knowledge {
+    --layer-border: light-dark(#8a9e70, #9cad84);
+    --layer-surface: light-dark(#eaf0e2, #283522);
+  }
+  .layer.specification {
+    --layer-border: light-dark(#5f9a93, #65a69f);
+    --layer-surface: light-dark(#e2f2ef, #173733);
+  }
+  .layer.execution {
+    --layer-border: light-dark(#ae8e5c, #bba06a);
+    --layer-surface: light-dark(#f5eee2, #382f22);
+  }
+  .layer.assurance {
+    --layer-border: light-dark(#a592b6, #a18bb7);
+    --layer-surface: light-dark(#f0eaf6, #30283e);
+  }
+  .wall .node {
+    position: absolute; width: 176px; height: 62px; transform: translate(-50%, -50%);
+    font-size: .9rem;
+  }
+  .wall .node span {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+  .wall .project-node {
+    border-color: var(--impact); font-weight: 650;
+  }
+  .wall .layer-title-node { font-size: 19px; font-weight: 720; }
+  .wall .layer-hub { border: 2px solid var(--membership); }
+  .wall .node:focus-visible { outline: 3px solid var(--selected); outline-offset: 2px; }
+  .toolbar {
+    display: flex; align-items: center; flex-wrap: wrap; gap: .35rem; margin-bottom: .6rem;
+  }
+  .toolbar button { font: inherit; min-width: 2rem; }
+  .toolbar output { min-width: 3.5rem; text-align: center; }
+  .toolbar .hint { margin-left: .4rem; font-size: .85rem; }
+  .map {
+    position: relative; min-width: 47rem; background: var(--surface);
+    background-image: radial-gradient(var(--border) .65px, transparent .65px);
+    background-size: 15px 15px;
+  }
+  .overview { height: clamp(35rem, 67vh, 44rem); }
+  .local {
+    min-height: 15rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center; gap: 5%; padding: 1.25rem 3%;
+  }
+  .lane { display: grid; gap: .7rem; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .node {
+    z-index: 1; position: relative; display: grid; place-content: center;
+    box-sizing: border-box; min-height: 3.2rem; padding: .5rem .7rem;
+    color: var(--ink); text-align: center; text-decoration: none; overflow-wrap: anywhere;
+    line-height: 1.25; border: 1px solid var(--edge-color, var(--border));
+    border-radius: .55rem; background: var(--node);
+  }
+  .overview .node {
+    position: absolute; width: clamp(9rem, 17%, 13rem);
+    transform: translate(-50%, -50%);
+  }
+  a.node:hover, a.node:focus-visible { text-decoration: underline; }
+  .node.current { border: 3px solid var(--selected); font-weight: 650; }
+  .node.dim { color: light-dark(#586575, #acbac8); }
+  .detail { display: block; font-size: .9rem; }
+  .links { padding-left: 1.3rem; }
+  .links li { margin-bottom: .5rem; }
+  .source { margin-left: .5rem; font-size: .85rem; }
+  .navigation { display: flex; gap: .4rem 1.4rem; flex-wrap: wrap; margin-top: 1rem; }
+  details { margin: 1rem 0; }
+  summary { cursor: pointer; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --edge: #9fb3c5; --membership: #bf9fe7; --incoming: #67d7c9; --outgoing: #ffba79;
+      --basis: #72d6bf; --impact: #a4c7f5;
+    }
+  }
+  @media (max-width: 42rem) { body { padding: .9rem; } }
+</style>
+<main>
+  <header>
+    <h1>Онтология ai-dev-team</h1>
+    <a id="back-to-graph" href="#overview" hidden>Вернуться ко всему графу</a>
+  </header>
+  <div id="view"></div>
+  <noscript>Для просмотра графа включите JavaScript.</noscript>
+</main>
+<script id="ontology-data" type="application/json">__ONTOLOGY_DATA__</script>
+<script>
+  const { graph, cards } = JSON.parse(document.querySelector("#ontology-data").textContent);
+  const view = document.querySelector("#view");
+  const backToGraph = document.querySelector("#back-to-graph");
+  const nodes = new Map(graph.nodes.map(node => [node.id, node]));
+  const requirements = new Map(cards.map(card => [card.id, card]));
+  const routes = new Map([...nodes.keys(), ...requirements.keys()]
+    .map(id => [encodeURIComponent(id), id]));
+  let observer;
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function link(text, href, className) {
+    const node = element("a", text, className);
+    node.href = href;
+    return node;
+  }
+
+  function destination(item) {
+    return item.id ? "#" + encodeURIComponent(item.id) : item.href;
+  }
+
+  function renderDetails(title, items) {
+    if (!items.length) return;
+    const details = element("details");
+    const list = element("ul", null, "links");
+    for (const item of items) {
+      const row = element("li");
+      row.append(link(item.title, destination(item)));
+      if (item.id && item.href) row.append(link("источник", item.href, "source"));
+      if (item.detail) row.append(element("span", item.detail, "detail"));
+      list.append(row);
+    }
+    details.append(element("summary", title), list);
+    view.append(details);
+  }
+
+  function legend(labels) {
+    const strip = element("p", null, "legend");
+    for (const [style, label] of labels) strip.append(element("span", label, style));
+    view.append(strip);
+  }
+
+  function arrow(context, start, end, bend, passage) {
+    const dx = end.x - start.x;
+    const dy = end.y - start.y;
+    const length = Math.hypot(dx, dy);
+    if (!length) return;
+    const boundary = box => Math.min(box.width / (2 * Math.abs(dx)),
+      box.height / (2 * Math.abs(dy)));
+    const from = boundary(start);
+    const to = boundary(end);
+    const x1 = start.x + dx * from;
+    const y1 = start.y + dy * from;
+    let x2 = end.x - dx * to;
+    let y2 = end.y - dy * to;
+    let angle;
+    context.beginPath();
+    if (passage) {
+      const direction = Math.sign(dy);
+      const enter = direction > 0 ? passage.top : passage.bottom;
+      const exit = direction > 0 ? passage.bottom : passage.top;
+      const startY = start.y + direction * start.height / 2;
+      x2 = end.x;
+      y2 = end.y - direction * end.height / 2;
+      angle = direction * Math.PI / 2;
+      context.moveTo(start.x, startY);
+      context.bezierCurveTo(start.x, enter, passage.x, startY, passage.x, enter);
+      context.lineTo(passage.x, exit);
+      context.bezierCurveTo(passage.x, y2, x2, exit, x2, y2);
+    } else {
+      const cx = (x1 + x2) / 2 - bend * dy / length;
+      const cy = (y1 + y2) / 2 + bend * dx / length;
+      angle = Math.atan2(y2 - cy, x2 - cx);
+      context.moveTo(x1, y1);
+      context.quadraticCurveTo(cx, cy, x2, y2);
+    }
+    context.stroke();
+    context.beginPath();
+    context.moveTo(x2, y2);
+    for (const offset of [-.5, .5]) {
+      context.lineTo(x2 - 9 * Math.cos(angle + offset), y2 - 9 * Math.sin(angle + offset));
+    }
+    context.closePath();
+    context.fill();
+  }
+
+  function draw(map, canvas, connections, zoom = 1) {
+    const { left, top } = map.getBoundingClientRect();
+    const scale = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(map.offsetWidth * scale);
+    canvas.height = Math.round(map.offsetHeight * scale);
+    const context = canvas.getContext("2d");
+    context.scale(scale, scale);
+    const boxes = new Map([...map.querySelectorAll(".node")].map(node => {
+      const box = node.getBoundingClientRect();
+      return [node.dataset.key, {
+        x: (box.left + box.width / 2 - left) / zoom,
+        y: (box.top + box.height / 2 - top) / zoom,
+        width: box.width / zoom, height: box.height / zoom,
+      }];
+    }));
+    const colors = getComputedStyle(map);
+    const hasFocus = connections.some(edge => edge.style || edge.highlight);
+    for (const { from, to, style, type, highlight, bend = 0, passage } of connections) {
+      const membership = type === "membership";
+      const ink = colors.getPropertyValue("--" + (type || style || "edge")).trim();
+      context.strokeStyle = context.fillStyle = ink;
+      context.globalAlpha = style || highlight ? (membership ? .75 : 1) : hasFocus ? .11 :
+        membership ? .20 : type === "impact" ? .68 : .58;
+      context.lineWidth = style || highlight ? (membership ? 1.8 : 2.8) : type === "impact" ? 1.8 : 1.2;
+      context.setLineDash(membership ? [3, 5] : []);
+      arrow(context, boxes.get(from), boxes.get(to), bend, passage);
+    }
+  }
+
+  function renderGraph(lanes, connections, overview = false) {
+    const frame = element("div", null, "frame");
+    frame.tabIndex = 0;
+    frame.setAttribute("role", "region");
+    frame.setAttribute("aria-label", "Граф связей");
+    const map = element("div", null, "map " + (overview ? "overview" : "local"));
+    const canvas = element("canvas");
+    canvas.setAttribute("aria-hidden", "true");
+    map.append(canvas);
+    for (const entries of lanes) {
+      const lane = overview ? map : element("div", null, "lane");
+      entries.forEach((item, index) => {
+        const label = item.title;
+        const node = item.current && !overview
+          ? element("strong", label, "node") : link(label, destination(item), "node");
+        node.dataset.key = item.key;
+        if (item.style) node.classList.add(item.style);
+        if (item.current) node.classList.add("current");
+        if (item.detail) node.title = item.detail;
+        if (overview) {
+          const angle = index * 2 * Math.PI / entries.length - Math.PI / 2;
+          node.style.left = (50 + 38 * Math.cos(angle)) + "%";
+          node.style.top = (50 + 41 * Math.sin(angle)) + "%";
+        }
+        lane.append(node);
+      });
+      if (!overview) map.append(lane);
+    }
+    frame.append(map);
+    view.append(frame);
+    if (!overview) frame.scrollLeft = (frame.scrollWidth - frame.clientWidth) / 2;
+    observer = new ResizeObserver(() => draw(map, canvas, connections));
+    observer.observe(map);
+  }
+
+  function renderRequirement(card) {
+    const sources = card.basis.map((item, i) => ({ ...item, key: "basis-" + i, style: "incoming" }));
+    const results = [...card.dependents, ...card.implementation].map((item, i) =>
+      ({ ...item, key: "result-" + i, style: "outgoing" }));
+    legend([["incoming", "Основания"], ["outgoing", "Зависимые требования, реализация и проверки"]]);
+    renderGraph(
+      [sources, [{ ...card, key: "current", current: true }], results],
+      [
+        ...sources.map(item => ({ from: item.key, to: "current", style: item.style })),
+        ...results.map(item => ({ from: "current", to: item.key, style: item.style })),
+      ],
+    );
+    const navigation = element("div", null, "navigation");
+    navigation.append(link("Открыть карточку требования", card.href),
+      link("Влияние на уровне проекта", "#requirements"));
+    view.append(navigation);
+    if (card.basisNotes.length) {
+      const notes = element("details");
+      notes.append(element("summary", "Текст основания в карточке"));
+      for (const text of card.basisNotes) notes.append(element("p", text));
+      view.append(notes);
+    }
+    renderDetails("Основания и последствия списком", [...sources, ...results]);
+    renderDetails("Входит в узлы проекта", graph.memberships.filter(edge => edge.from === card.id)
+      .map(edge => nodes.get(edge.to)));
+    renderDetails("Другие связи из карточки", card.related);
+  }
+
+  function addViewport(frame, world, map, canvas, edges, width, height) {
+    const toolbar = element("div", null, "toolbar");
+    const smaller = element("button", "−");
+    const bigger = element("button", "+");
+    const fit = element("button", "Вписать граф");
+    const percent = element("output");
+    smaller.setAttribute("aria-label", "Уменьшить масштаб");
+    bigger.setAttribute("aria-label", "Увеличить масштаб");
+    percent.setAttribute("aria-label", "Масштаб");
+    toolbar.append(smaller, bigger, percent, fit,
+      element("span", "Перетащите полотно или прокрутите его · Ctrl+колесо меняет масштаб", "hint"));
+    view.append(toolbar, frame);
+
+    let zoom = 1;
+    let fitted = true;
+    let insetX = 0;
+    let insetY = 0;
+    let drag;
+    const fitScale = () => Math.min(frame.clientWidth / width, frame.clientHeight / height, 1);
+    const maximum = 2;
+    function scaleTo(requested, x = frame.clientWidth / 2, y = frame.clientHeight / 2) {
+      const anchorX = (frame.scrollLeft + x - insetX) / zoom;
+      const anchorY = (frame.scrollTop + y - insetY) / zoom;
+      const minimum = fitScale();
+      zoom = Math.min(maximum, Math.max(minimum, requested));
+      const scaledWidth = width * zoom;
+      const scaledHeight = height * zoom;
+      insetX = Math.max(0, (frame.clientWidth - scaledWidth) / 2);
+      insetY = Math.max(0, (frame.clientHeight - scaledHeight) / 2);
+      world.style.width = Math.round(scaledWidth + 2 * insetX) + "px";
+      world.style.height = Math.round(scaledHeight + 2 * insetY) + "px";
+      map.style.left = insetX + "px";
+      map.style.top = insetY + "px";
+      map.style.transform = "scale(" + zoom + ")";
+      frame.scrollLeft = anchorX * zoom + insetX - x;
+      frame.scrollTop = anchorY * zoom + insetY - y;
+      smaller.disabled = zoom <= minimum;
+      bigger.disabled = zoom >= maximum;
+      percent.value = Math.round(100 * zoom) + "%";
+    }
+
+    function change(amount, x, y) {
+      fitted = false;
+      scaleTo(zoom * amount, x, y);
+    }
+    smaller.addEventListener("click", () => change(1 / 1.35));
+    bigger.addEventListener("click", () => change(1.35));
+    fit.addEventListener("click", () => {
+      fitted = true;
+      scaleTo(fitScale());
+    });
+    frame.addEventListener("wheel", event => {
+      if (!event.ctrlKey || !event.deltaY) return;
+      event.preventDefault();
+      const box = frame.getBoundingClientRect();
+      change(event.deltaY < 0 ? 1.15 : 1 / 1.15,
+        event.clientX - box.left - frame.clientLeft, event.clientY - box.top - frame.clientTop);
+    }, { passive: false });
+
+    frame.addEventListener("pointerdown", event => {
+      if (event.pointerType !== "mouse" || event.button !== 0 || !map.contains(event.target) ||
+          event.target.closest("a")) return;
+      drag = { id: event.pointerId, x: event.clientX, y: event.clientY,
+        left: frame.scrollLeft, top: frame.scrollTop };
+      frame.setPointerCapture(event.pointerId);
+      frame.classList.add("dragging");
+      event.preventDefault();
+    });
+    frame.addEventListener("pointermove", event => {
+      if (!drag || drag.id !== event.pointerId) return;
+      frame.scrollLeft = drag.left + drag.x - event.clientX;
+      frame.scrollTop = drag.top + drag.y - event.clientY;
+    });
+    frame.addEventListener("lostpointercapture", () => {
+      frame.classList.remove("dragging");
+      drag = null;
+    });
+
+    function redraw(key) {
+      const focused = edges.map(edge => ({
+        ...edge,
+        highlight: key === edge.to || key === edge.from,
+      }));
+      focused.sort((a, b) => Number(a.highlight) - Number(b.highlight));
+      draw(map, canvas, focused, zoom);
+    }
+    for (const node of map.querySelectorAll(".node")) {
+      for (const event of ["pointerenter", "focus"]) {
+        node.addEventListener(event, () => redraw(node.dataset.key));
+      }
+      for (const event of ["pointerleave", "blur"]) node.addEventListener(event, () => redraw());
+    }
+    scaleTo(fitScale());
+    redraw();
+    observer = new ResizeObserver(() => scaleTo(fitted ? fitScale() : zoom));
+    observer.observe(frame);
+  }
+
+  function layoutWholeGraph(map, canvas) {
+    const columns = 12;
+    const pitchX = 184;
+    const pitchY = 72;
+    const margin = 14;
+    const gap = 14;
+    const labelWidth = 264;
+    const gridX = margin + labelWidth;
+    const gridWidth = columns * pitchX;
+    const bandWidth = labelWidth + gridWidth;
+    const passageWidth = 104;
+    const width = bandWidth + passageWidth + 2 * margin;
+    const projectRows = new Map();
+    let y = margin;
+
+    function band(title, tone, rows) {
+      const background = element("div", null, "layer " + tone);
+      Object.assign(background.style, {
+        left: margin + "px", top: y + "px", width: bandWidth + "px",
+        height: rows * pitchY + "px",
+      });
+      background.setAttribute("aria-hidden", "true");
+      map.insertBefore(background, canvas);
+      if (!title) return;
+      const heading = element("h2", title, "layer-heading");
+      heading.style.left = margin + gap + "px";
+      heading.style.top = y + pitchY / 2 + "px";
+      heading.style.width = labelWidth - 2 * gap + "px";
+      map.append(heading);
+    }
+
+    function place(item, x, y, projectNode = false) {
+      const node = link(null, destination(item), "node");
+      if (projectNode) node.classList.add("project-node");
+      if (item.id === "requirements") node.classList.add("layer-hub");
+      node.append(element("span", item.title));
+      node.title = item.title;
+      node.dataset.key = item.id;
+      node.style.left = x + "px";
+      node.style.top = y + "px";
+      map.append(node);
+      return node;
+    }
+
+    const remaining = new Set(graph.nodes);
+    function projectLayer(title, tone, matches, order = []) {
+      const items = [...remaining].filter(matches);
+      if (!items.length) return;
+      items.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+      band(title, tone, 1);
+      items.forEach((item, index) => {
+        const nodeX = gridX + gridWidth * (index + 1) / (items.length + 1);
+        const nodeY = y + pitchY / 2;
+        const node = place(item, nodeX, nodeY, true);
+        if (!title) node.classList.add("layer-title-node");
+        projectRows.set(item.id, nodeY);
+        remaining.delete(item);
+      });
+      y += pitchY + gap;
+    }
+
+    projectLayer("Замысел", "context", node => node.kind === "concept");
+    projectLayer(null, "knowledge", node => node.kind === "knowledge");
+    projectLayer("Пользовательский контекст", "context",
+      node => ["personas", "use-cases"].includes(node.id));
+    projectLayer("Спецификация", "specification", node => node.kind === "requirements",
+      ["business-rules", "requirements"]);
+
+    const cardType = card => card.id.split("-")[0];
+    const position = new Map(cards.filter(card => ["БТ", "ПТ"].includes(cardType(card)))
+      .map((card, index) => [card.id, index]));
+    function weight(card) {
+      const upstream = card.basis.map(item => position.get(item.id)).filter(i => i !== undefined);
+      return upstream.length ? upstream.reduce((sum, i) => sum + i, 0) / upstream.length
+        : position.size;
+    }
+
+    const cardLayers = [
+      ["БТ", "Бизнес-требования", "context"],
+      ["ПТ", "Пользовательские требования", "context"],
+      ["БП", "Бизнес-правила", "assurance"],
+      ["ФТ", "Функциональные требования", "specification"],
+      ["КАЧ", "Атрибуты качества", "assurance"],
+      ["ПР", "Правила продукта", "assurance"],
+    ];
+    y += gap;
+    const cardTop = y;
+    for (const [type, title, tone] of cardLayers) {
+      let items = cards.filter(card => cardType(card) === type);
+      if (!items.length) continue;
+      if (type === "ФТ") {
+        // Карточки с общими бизнес- и пользовательскими основаниями соседствуют.
+        items = items.map(card => ({ card, weight: weight(card) }))
+          .sort((a, b) => a.weight - b.weight).map(({ card }) => card);
+      }
+      const rows = Math.ceil(items.length / columns);
+      band(title, tone, rows);
+      const usedColumns = Math.min(items.length, columns);
+      const rowX = gridX + (gridWidth - usedColumns * pitchX) / 2;
+      items.forEach((card, index) => place(card, rowX + (index % columns + .5) * pitchX,
+        y + (Math.floor(index / columns) + .5) * pitchY));
+      y += rows * pitchY + gap;
+    }
+    const cardBottom = y - gap;
+    y += gap;
+    projectLayer("Решения и реализация", "execution",
+      node => ["decision", "implementation"].includes(node.kind));
+    projectLayer("Поставка, проверки и документация", "assurance",
+      node => ["test", "documentation", "delivery"].includes(node.kind),
+      ["delivery", "verification", "project-docs"]);
+    projectLayer("Другие узлы проекта", "context", () => true);
+
+    // Связи между проектными слоями обходят карточки требований по правому краю.
+    const projectOrder = new Map([...projectRows.keys()].map((id, index) => [id, index]));
+    function passageFor({ from, to }) {
+      const upper = Math.min(projectRows.get(from), projectRows.get(to));
+      const lower = Math.max(projectRows.get(from), projectRows.get(to));
+      if (upper >= cardTop || lower <= cardBottom) return;
+      return {
+        x: margin + bandWidth + (projectOrder.get(from) + 1) * passageWidth / (projectRows.size + 1),
+        top: cardTop - gap / 2,
+        bottom: cardBottom + gap / 2,
+      };
+    }
+    return { width, height: y - gap + margin, passageFor };
+  }
+
+  function renderWholeGraph() {
+    const frame = element("div", null, "frame wall-frame");
+    frame.tabIndex = 0;
+    frame.setAttribute("role", "region");
+    frame.setAttribute("aria-label", "Граф проекта и требований");
+    const world = element("div", null, "world");
+    const map = element("div", null, "map wall");
+    const canvas = element("canvas");
+    canvas.setAttribute("aria-hidden", "true");
+    map.append(canvas);
+    world.append(map);
+    frame.append(world);
+
+    const { width, height, passageFor } = layoutWholeGraph(map, canvas);
+    map.style.width = width + "px";
+    map.style.height = height + "px";
+    const requirementEdges = cards.flatMap(card => card.basis
+      .filter(item => requirements.has(item.id))
+      .map(item => ({ from: item.id, to: card.id, type: "basis", bend: 13 })));
+    const edges = graph.edges.map(edge => ({
+      from: edge.from, to: edge.to, type: edge.basis === true ? "basis" : "impact", bend: 25,
+      passage: passageFor(edge),
+    }));
+    const memberships = graph.memberships.map(edge => ({ ...edge, type: "membership" }));
+    legend([["basis", "Основание"], ["impact", "Возможное влияние"],
+      ["membership", "Принадлежность к узлу проекта"]]);
+    addViewport(frame, world, map, canvas, [...memberships, ...requirementEdges, ...edges], width, height);
+  }
+
+  function renderOverview(id) {
+    const connected = new Set([id]);
+    const connections = graph.edges.map(edge => {
+      const style = edge.to === id ? "incoming" : edge.from === id ? "outgoing" : null;
+      if (style) {
+        connected.add(edge.from);
+        connected.add(edge.to);
+      }
+      return { from: edge.from, to: edge.to, style, bend: 13 };
+    });
+    const entries = graph.nodes.map(node => ({
+      ...node, key: node.id, detail: node.type, current: node.id === id,
+      style: connected.has(node.id) ? null : "dim",
+    }));
+    legend([["incoming", "Входящее влияние"], ["outgoing", "Исходящее влияние"]]);
+    renderGraph([entries], connections.sort((a, b) => Number(!!a.style) - Number(!!b.style)), true);
+    const navigation = element("div", null, "navigation");
+    navigation.append(link("Открыть исходный граф", graph.href));
+    view.append(navigation);
+    const describe = (edge, neighbor) => ({
+      id: neighbor, title: nodes.get(neighbor).title,
+      detail: (edge.basis === true ? "Основание. " : "") + edge.rationale,
+    });
+    renderDetails("Входящие связи", graph.edges.filter(edge => edge.to === id)
+      .map(edge => describe(edge, edge.from)));
+    renderDetails("Исходящие связи", graph.edges.filter(edge => edge.from === id)
+      .map(edge => describe(edge, edge.to)));
+    renderDetails("Требования в составе узла", graph.memberships.filter(edge => edge.to === id)
+      .map(edge => requirements.get(edge.from)));
+  }
+
+  function render() {
+    const id = routes.get(location.hash.slice(1)) ?? "overview";
+    backToGraph.hidden = id === "overview";
+    observer?.disconnect();
+    view.replaceChildren();
+    document.body.classList.toggle("whole-page", id === "overview");
+    if (id === "overview") renderWholeGraph();
+    else if (requirements.has(id)) renderRequirement(requirements.get(id));
+    else renderOverview(id);
+  }
+
+  const theme = matchMedia("(prefers-color-scheme: dark)");
+  theme.addEventListener("change", render);
+  window.addEventListener("hashchange", render);
+  render();
+</script>
+</html>

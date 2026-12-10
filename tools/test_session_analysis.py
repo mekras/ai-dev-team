@@ -216,6 +216,89 @@ class SessionAnalysisTest(unittest.TestCase):
         self.assertEqual(changed.returncode, 0, changed.stderr)
         self.assertEqual(json.loads(changed.stdout)["coverage"]["selected_parts"], 1)
 
+    def test_known_service_records_do_not_change_prepared_parts(self) -> None:
+        self.write_sessions()
+        baseline = self.prepare("candidate-baseline.json")
+        self.assertEqual(baseline.returncode, 0, baseline.stderr)
+
+        codex_path = self.codex / "session.jsonl"
+        codex_rows = [
+            json.loads(row) for row in codex_path.read_text(encoding="utf-8").splitlines()
+        ]
+        codex_rows[2:2] = [
+            {"type": "token_usage_record", "payload": {"usage": {}}},
+            {
+                "type": "response_item",
+                "payload": {"type": "additional_tools", "tools": []},
+            },
+            {
+                "type": "response_item",
+                "payload": {
+                    "type": "configuration_update",
+                    "reasoning": {"effort": "medium"},
+                },
+            },
+            {
+                "type": "event_msg",
+                "payload": {
+                    "type": "item_completed",
+                    "turn_id": "turn-one",
+                    "item": {"type": "ImageView", "id": "image", "path": "image.png"},
+                },
+            },
+        ]
+        self.write_jsonl(codex_path, codex_rows)
+
+        claude_path = self.claude / "session.jsonl"
+        claude_rows = [
+            json.loads(row) for row in claude_path.read_text(encoding="utf-8").splitlines()
+        ]
+        claude_rows[1:1] = [
+            {"type": "session-owner", "sessionId": "claude-one"},
+            {"type": "atis-latch", "atis": {}},
+            {"type": "api-request-shape", "shape": {}},
+            {
+                "type": "api-request-blob",
+                "message": {
+                    "role": "user",
+                    "content": [
+                        {"type": "tool_addition"},
+                        {"type": "tool_removal"},
+                        {"type": "text", "text": "Private service data"},
+                    ],
+                },
+            },
+            {"type": "api-request", "params": {}},
+            {"type": "cost-state", "modelUsage": {}},
+            {"type": "tools-used", "tools": []},
+        ]
+        self.write_jsonl(claude_path, claude_rows)
+
+        prepared = self.prepare("candidate-with-service-records.json")
+        self.assertEqual(prepared.returncode, 0, prepared.stdout + prepared.stderr)
+        result = json.loads(prepared.stdout)
+        self.assertEqual(result["units"], json.loads(baseline.stdout)["units"])
+        self.assertTrue(result["commit_allowed_after_successful_report"])
+
+    def test_claude_request_blob_types_are_not_allowed_in_messages(self) -> None:
+        self.write_jsonl(
+            self.claude / "unknown-content.jsonl",
+            [
+                {
+                    "type": "user",
+                    "cwd": str(self.project),
+                    "message": {"role": "user", "content": [{"type": "tool_addition"}]},
+                },
+            ],
+        )
+
+        prepared = self.prepare("candidate-unknown-content.json")
+
+        self.assertEqual(prepared.returncode, 2)
+        result = json.loads(prepared.stdout)
+        self.assertFalse(result["commit_allowed_after_successful_report"])
+        self.assertFalse((self.local / "state.json").exists())
+
     def test_replayed_candidate_is_rejected(self) -> None:
         self.write_sessions()
         self.assertEqual(self.prepare("candidate-first.json").returncode, 0)

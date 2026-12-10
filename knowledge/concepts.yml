@@ -78,6 +78,24 @@ concepts:
     decision:
       ref: .ai-dev-team/decisions/complexity-terminology-2026-11-03.yml
       sha256: 458ccf4fd962c9bf0adc3949901c002473dbac880c00b166dde7bd6a74e7ba1c
+  - id: rule-specificity
+    primary: специфичность правила
+    primary_ru: специфичность правила
+    definition: >-
+      Отношение между правилами по охвату случаев применения. Одно правило
+      специфичнее другого, если его область действия целиком входит в область
+      другого, но не наоборот.
+    boundaries:
+      includes: [сравнение областей действия применимых правил]
+      excludes: [приоритет источников правил, полномочия агента]
+    authority:
+      type: project_decision
+      ref: .ai-dev-team/decisions/rule-specificity-2026-12-08.yml
+    defined_by: []
+    decision:
+      ref: .ai-dev-team/decisions/rule-specificity-2026-12-08.yml
+      sha256: 7ee7631f1f536e64b29865eb78e1ecce758a2bfd860fabee389219c50a955dcc
+    covered_in: [../context/principles.context.md]
   - id: persona
     primary: персонаж
     primary_ru: персонаж
