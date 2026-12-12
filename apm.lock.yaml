@@ -1,5 +1,5 @@
 lockfile_version: '2'
-generated_at: '2026-12-12T02:34:05.335930+00:00'
+generated_at: '2026-12-12T03:25:33.875265+00:00'
 apm_version: 0.33.0
 dependencies:
 - repo_url: mekras/apm-marketplace
@@ -10385,6 +10385,42 @@ deployments:
   content_hash: sha256:43d7f0f1f1c9ab87d9e25dd165c29a7622e708d0bd9431abe9b23ee12165b7b6
 - kind: project-relative
   target: claude
+  value: .claude/skills/ait-docs-refactoring
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ait-docs-refactoring/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:13a24d7476f6c702a2654f2cc55c3a084cfd2a3e08e46b910d9f30c4d342ad2f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ait-docs-refactoring/evals/result-scenarios.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:64b5ca63958e92bf8ac2d60d7cf9d91f3d5d3d1ac3e1574f85d5eebd7ab6885d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ait-docs-refactoring/evals/triggers.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:95dddc60423dc38e197a20124a471e4e43dab5307e704df83e922507cd87a2e1
+- kind: project-relative
+  target: claude
   value: .claude/skills/ait-docs-structure-audit
   runtime: null
   scope: project
@@ -11471,7 +11507,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:54cb55a97c931c9f0b0100a5151456f54e4e0211a5aeeb44ad2989fe5305ee4a
+  content_hash: sha256:e018fd89a4f91aea97b525145b39ab1772244e9f187bd60d84522689ed9ca5fb
 - kind: project-relative
   target: claude
   value: .claude/skills/ait-project-revalidation/references/controller.md
@@ -11633,7 +11669,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:4d61fb0334642592e1101befdd8f9a0ab421df21c655af97f1f9042e8b8d860d
+  content_hash: sha256:a1547e2897aa6cbc19b8f1e42a23a20d3f5b65489e022985fee8139d93c5795d
 - kind: project-relative
   target: claude
   value: .claude/skills/ait-refactoring/evals/result-scenarios.json
@@ -12083,7 +12119,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d64be9e1b6feaeadbebb80a556c27936744f7c79fb785f199972394ab6f73d58
+  content_hash: sha256:d9d7c049815015506014fe61b8ba5d8a27164a3a5fc0da69800987ccfff971e1
 - kind: project-relative
   target: claude
   value: .claude/skills/ait-routing/evals/result-scenarios.json
@@ -12137,7 +12173,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f31bcae6e14cbd9eb5b55b9a509746f0a7806e6cd03a84272b3b707ef2b93288
+  content_hash: sha256:94952e2ae25ca68111aaf371387dec910a3e782cef57e79d13b3dc62ba22e853
 - kind: project-relative
   target: claude
   value: .claude/skills/ait-routing/references/task-execution.md
@@ -16334,6 +16370,42 @@ deployments:
   content_hash: sha256:43d7f0f1f1c9ab87d9e25dd165c29a7622e708d0bd9431abe9b23ee12165b7b6
 - kind: project-relative
   target: legacy
+  value: .agents/skills/ait-docs-refactoring
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/ait-docs-refactoring/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:13a24d7476f6c702a2654f2cc55c3a084cfd2a3e08e46b910d9f30c4d342ad2f
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/ait-docs-refactoring/evals/result-scenarios.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:64b5ca63958e92bf8ac2d60d7cf9d91f3d5d3d1ac3e1574f85d5eebd7ab6885d
+- kind: project-relative
+  target: legacy
+  value: .agents/skills/ait-docs-refactoring/evals/triggers.json
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:95dddc60423dc38e197a20124a471e4e43dab5307e704df83e922507cd87a2e1
+- kind: project-relative
+  target: legacy
   value: .agents/skills/ait-docs-structure-audit
   runtime: null
   scope: project
@@ -17420,7 +17492,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:54cb55a97c931c9f0b0100a5151456f54e4e0211a5aeeb44ad2989fe5305ee4a
+  content_hash: sha256:e018fd89a4f91aea97b525145b39ab1772244e9f187bd60d84522689ed9ca5fb
 - kind: project-relative
   target: legacy
   value: .agents/skills/ait-project-revalidation/references/controller.md
@@ -17582,7 +17654,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:4d61fb0334642592e1101befdd8f9a0ab421df21c655af97f1f9042e8b8d860d
+  content_hash: sha256:a1547e2897aa6cbc19b8f1e42a23a20d3f5b65489e022985fee8139d93c5795d
 - kind: project-relative
   target: legacy
   value: .agents/skills/ait-refactoring/evals/result-scenarios.json
@@ -18077,7 +18149,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d64be9e1b6feaeadbebb80a556c27936744f7c79fb785f199972394ab6f73d58
+  content_hash: sha256:d9d7c049815015506014fe61b8ba5d8a27164a3a5fc0da69800987ccfff971e1
 - kind: project-relative
   target: legacy
   value: .agents/skills/ait-routing/evals/result-scenarios.json
@@ -18140,7 +18212,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f31bcae6e14cbd9eb5b55b9a509746f0a7806e6cd03a84272b3b707ef2b93288
+  content_hash: sha256:94952e2ae25ca68111aaf371387dec910a3e782cef57e79d13b3dc62ba22e853
 - kind: project-relative
   target: legacy
   value: .agents/skills/ait-routing/references/task-execution.md
@@ -19074,6 +19146,10 @@ local_deployed_files:
 - .agents/skills/ait-docs-concept/evals/result-scenarios.json
 - .agents/skills/ait-docs-concept/evals/triggers.json
 - .agents/skills/ait-docs-concept/references/concept-dialogue.md
+- .agents/skills/ait-docs-refactoring
+- .agents/skills/ait-docs-refactoring/SKILL.md
+- .agents/skills/ait-docs-refactoring/evals/result-scenarios.json
+- .agents/skills/ait-docs-refactoring/evals/triggers.json
 - .agents/skills/ait-docs-structure-audit
 - .agents/skills/ait-docs-structure-audit/SKILL.md
 - .agents/skills/ait-docs-structure-audit/evals/result-scenarios.json
@@ -19453,6 +19529,10 @@ local_deployed_files:
 - .claude/skills/ait-docs-concept/evals/result-scenarios.json
 - .claude/skills/ait-docs-concept/evals/triggers.json
 - .claude/skills/ait-docs-concept/references/concept-dialogue.md
+- .claude/skills/ait-docs-refactoring
+- .claude/skills/ait-docs-refactoring/SKILL.md
+- .claude/skills/ait-docs-refactoring/evals/result-scenarios.json
+- .claude/skills/ait-docs-refactoring/evals/triggers.json
 - .claude/skills/ait-docs-structure-audit
 - .claude/skills/ait-docs-structure-audit/SKILL.md
 - .claude/skills/ait-docs-structure-audit/evals/result-scenarios.json
@@ -19815,6 +19895,9 @@ local_deployed_file_hashes:
   .agents/skills/ait-docs-concept/evals/result-scenarios.json: sha256:640115208c766e2ed1b0522f65ebc3c2dace4910bff850d83b08392fc4b6fee6
   .agents/skills/ait-docs-concept/evals/triggers.json: sha256:d0c7163e8718aacf4201f37837c3c1b8ad7713effd239f3ed93a7e652c12191f
   .agents/skills/ait-docs-concept/references/concept-dialogue.md: sha256:43d7f0f1f1c9ab87d9e25dd165c29a7622e708d0bd9431abe9b23ee12165b7b6
+  .agents/skills/ait-docs-refactoring/SKILL.md: sha256:13a24d7476f6c702a2654f2cc55c3a084cfd2a3e08e46b910d9f30c4d342ad2f
+  .agents/skills/ait-docs-refactoring/evals/result-scenarios.json: sha256:64b5ca63958e92bf8ac2d60d7cf9d91f3d5d3d1ac3e1574f85d5eebd7ab6885d
+  .agents/skills/ait-docs-refactoring/evals/triggers.json: sha256:95dddc60423dc38e197a20124a471e4e43dab5307e704df83e922507cd87a2e1
   .agents/skills/ait-docs-structure-audit/SKILL.md: sha256:53afa1d3ae94e02f5612b96ec613acbed5bb3ffb8949cd3078451a482733032c
   .agents/skills/ait-docs-structure-audit/evals/result-scenarios.json: sha256:2955e0ab97dbd7a8c585aa9e616810bf85cf614e3e5cabb7e8a8017544a5ac58
   .agents/skills/ait-docs-structure-audit/evals/triggers.json: sha256:b1850d991d32d380ff872d3142f78540bdd503e59f99f7c30c7184f1fc55e9b3
@@ -19938,7 +20021,7 @@ local_deployed_file_hashes:
   .agents/skills/ait-project-revalidation/evals/script-fixtures/minimal-git-project-with-optional-inputs/capabilities.json: sha256:2aa0058cf6e558785657c6063cd98b18e32c8ee2a903c79b2b3f0b7c7efa7dfe
   .agents/skills/ait-project-revalidation/evals/script-fixtures/minimal-git-project/capabilities.json: sha256:db8015c4fce9574949ce95291ec61b9a4a290a642cde1758d6b843d8e421b250
   .agents/skills/ait-project-revalidation/evals/triggers.json: sha256:331b5d92912641452d0a49d8a611d3d6fef418d2b7cbd53f1a56fccf4ff1356e
-  .agents/skills/ait-project-revalidation/references/capabilities.json: sha256:54cb55a97c931c9f0b0100a5151456f54e4e0211a5aeeb44ad2989fe5305ee4a
+  .agents/skills/ait-project-revalidation/references/capabilities.json: sha256:e018fd89a4f91aea97b525145b39ab1772244e9f187bd60d84522689ed9ca5fb
   .agents/skills/ait-project-revalidation/references/controller.md: sha256:3a8af31d900fc806248c5801ed9135cfa2f30f2eb9bf870b2393593bc7f74709
   .agents/skills/ait-project-revalidation/references/workflow.md: sha256:72ca5abd3a2aa7d08d103f37464bee6251decd9799df13ec9ffc86393278b454
   .agents/skills/ait-project-revalidation/scripts/project_review.py: sha256:ee560f39151a579d6256a3ff24ee2e53a820321ae96a9d126a95057c12d8243e
@@ -19953,7 +20036,7 @@ local_deployed_file_hashes:
   .agents/skills/ait-reconstructability/SKILL.md: sha256:5dbffe85de18dcdf02c60ff475ba869b44076acb064f069bac5c8cf8b0bfd606
   .agents/skills/ait-reconstructability/evals/result-scenarios.json: sha256:0e33ae5ea0591f3c816bfc20b74cf79ad94031371fd79974823ab78cb7bdefa8
   .agents/skills/ait-reconstructability/evals/triggers.json: sha256:3d4da7f3a251ff9b1709ccb940ca3859ec8856b7cf9f35efb8780a1692d99e19
-  .agents/skills/ait-refactoring/SKILL.md: sha256:4d61fb0334642592e1101befdd8f9a0ab421df21c655af97f1f9042e8b8d860d
+  .agents/skills/ait-refactoring/SKILL.md: sha256:a1547e2897aa6cbc19b8f1e42a23a20d3f5b65489e022985fee8139d93c5795d
   .agents/skills/ait-refactoring/evals/result-scenarios.json: sha256:e9a1b313648afa0d2d16a0654132cf41fdd881222f1840e62262a17c332865df
   .agents/skills/ait-refactoring/evals/triggers.json: sha256:7b51ccdb24ae299bf475cd9bcb7364a5e777ef00f2bf4c9e3bd08761a1413c48
   .agents/skills/ait-release-preparation/SKILL.md: sha256:9d931978564fac75d2a60e1f57322a05590da0735a855edf3ca2ed326d53368a
@@ -19997,14 +20080,14 @@ local_deployed_file_hashes:
   .agents/skills/ait-req-validation/SKILL.md: sha256:5d4b282e76f00228ea5b9aba03698328f2f14dd4d5ff01c146ad140fc2212411
   .agents/skills/ait-req-validation/evals/result-scenarios.json: sha256:1370964dfa27b4740f23740d5bcc4f7d0206cfed975c52345cabff69c9cd916a
   .agents/skills/ait-req-validation/evals/triggers.json: sha256:51f0be0044202c0e2e11d90b11cb97e79eeddfe6b09be05a76ecb3b7f223ac0d
-  .agents/skills/ait-routing/SKILL.md: sha256:d64be9e1b6feaeadbebb80a556c27936744f7c79fb785f199972394ab6f73d58
+  .agents/skills/ait-routing/SKILL.md: sha256:d9d7c049815015506014fe61b8ba5d8a27164a3a5fc0da69800987ccfff971e1
   .agents/skills/ait-routing/evals/result-scenarios.json: sha256:13fe6e9f6295f6cec949aa9cccc116a8f8f0eece2406e18563f39fadf944ae4e
   .agents/skills/ait-routing/evals/triggers.json: sha256:568769476ad7b8c50c3589127f8ac1aaf31d3efce54265716cf962b29ce2750f
   .agents/skills/ait-routing/references/complexity-in-software-development.md: sha256:f7f4672dc680347d6af3380193c854518e309f653038cc898ebce29e27cd462e
   .agents/skills/ait-routing/references/complexity-reduction-tools.md: sha256:e6bd34d7ac19c4c2175790bebb0a97e99ecf6886ba2d40a98dfd72681f91a838
   .agents/skills/ait-routing/references/human-texts.md: sha256:f910cf80eb18c8f5950204d5f3e1ec5b9b835c5171e72f775511ce9c71776492
   .agents/skills/ait-routing/references/repository-transition.md: sha256:98fe42c66384fa188333623ff486116033e49e45673279fe83b3007daa53eaa8
-  .agents/skills/ait-routing/references/skill-index.md: sha256:f31bcae6e14cbd9eb5b55b9a509746f0a7806e6cd03a84272b3b707ef2b93288
+  .agents/skills/ait-routing/references/skill-index.md: sha256:94952e2ae25ca68111aaf371387dec910a3e782cef57e79d13b3dc62ba22e853
   .agents/skills/ait-routing/references/task-execution.md: sha256:3d49e2f504dae4215a87308c57503e5a7040516fe99241fa8f7a3536e7df56e5
   .agents/skills/ait-scrum/SKILL.md: sha256:d592e5d0f2315a2999dbacdbdf9dbd12250f2433ebb3effc32a46461a352ca1a
   .agents/skills/ait-scrum/evals/triggers.json: sha256:e04873eaeb1ca9cf70ef88ff8ecc119b9e1293bd06f7058a9e0d1d57e4968749
@@ -20159,6 +20242,9 @@ local_deployed_file_hashes:
   .claude/skills/ait-docs-concept/evals/result-scenarios.json: sha256:640115208c766e2ed1b0522f65ebc3c2dace4910bff850d83b08392fc4b6fee6
   .claude/skills/ait-docs-concept/evals/triggers.json: sha256:d0c7163e8718aacf4201f37837c3c1b8ad7713effd239f3ed93a7e652c12191f
   .claude/skills/ait-docs-concept/references/concept-dialogue.md: sha256:43d7f0f1f1c9ab87d9e25dd165c29a7622e708d0bd9431abe9b23ee12165b7b6
+  .claude/skills/ait-docs-refactoring/SKILL.md: sha256:13a24d7476f6c702a2654f2cc55c3a084cfd2a3e08e46b910d9f30c4d342ad2f
+  .claude/skills/ait-docs-refactoring/evals/result-scenarios.json: sha256:64b5ca63958e92bf8ac2d60d7cf9d91f3d5d3d1ac3e1574f85d5eebd7ab6885d
+  .claude/skills/ait-docs-refactoring/evals/triggers.json: sha256:95dddc60423dc38e197a20124a471e4e43dab5307e704df83e922507cd87a2e1
   .claude/skills/ait-docs-structure-audit/SKILL.md: sha256:53afa1d3ae94e02f5612b96ec613acbed5bb3ffb8949cd3078451a482733032c
   .claude/skills/ait-docs-structure-audit/evals/result-scenarios.json: sha256:2955e0ab97dbd7a8c585aa9e616810bf85cf614e3e5cabb7e8a8017544a5ac58
   .claude/skills/ait-docs-structure-audit/evals/triggers.json: sha256:b1850d991d32d380ff872d3142f78540bdd503e59f99f7c30c7184f1fc55e9b3
@@ -20282,7 +20368,7 @@ local_deployed_file_hashes:
   .claude/skills/ait-project-revalidation/evals/script-fixtures/minimal-git-project-with-optional-inputs/capabilities.json: sha256:2aa0058cf6e558785657c6063cd98b18e32c8ee2a903c79b2b3f0b7c7efa7dfe
   .claude/skills/ait-project-revalidation/evals/script-fixtures/minimal-git-project/capabilities.json: sha256:db8015c4fce9574949ce95291ec61b9a4a290a642cde1758d6b843d8e421b250
   .claude/skills/ait-project-revalidation/evals/triggers.json: sha256:331b5d92912641452d0a49d8a611d3d6fef418d2b7cbd53f1a56fccf4ff1356e
-  .claude/skills/ait-project-revalidation/references/capabilities.json: sha256:54cb55a97c931c9f0b0100a5151456f54e4e0211a5aeeb44ad2989fe5305ee4a
+  .claude/skills/ait-project-revalidation/references/capabilities.json: sha256:e018fd89a4f91aea97b525145b39ab1772244e9f187bd60d84522689ed9ca5fb
   .claude/skills/ait-project-revalidation/references/controller.md: sha256:3a8af31d900fc806248c5801ed9135cfa2f30f2eb9bf870b2393593bc7f74709
   .claude/skills/ait-project-revalidation/references/workflow.md: sha256:72ca5abd3a2aa7d08d103f37464bee6251decd9799df13ec9ffc86393278b454
   .claude/skills/ait-project-revalidation/scripts/project_review.py: sha256:ee560f39151a579d6256a3ff24ee2e53a820321ae96a9d126a95057c12d8243e
@@ -20297,7 +20383,7 @@ local_deployed_file_hashes:
   .claude/skills/ait-reconstructability/SKILL.md: sha256:5dbffe85de18dcdf02c60ff475ba869b44076acb064f069bac5c8cf8b0bfd606
   .claude/skills/ait-reconstructability/evals/result-scenarios.json: sha256:0e33ae5ea0591f3c816bfc20b74cf79ad94031371fd79974823ab78cb7bdefa8
   .claude/skills/ait-reconstructability/evals/triggers.json: sha256:3d4da7f3a251ff9b1709ccb940ca3859ec8856b7cf9f35efb8780a1692d99e19
-  .claude/skills/ait-refactoring/SKILL.md: sha256:4d61fb0334642592e1101befdd8f9a0ab421df21c655af97f1f9042e8b8d860d
+  .claude/skills/ait-refactoring/SKILL.md: sha256:a1547e2897aa6cbc19b8f1e42a23a20d3f5b65489e022985fee8139d93c5795d
   .claude/skills/ait-refactoring/evals/result-scenarios.json: sha256:e9a1b313648afa0d2d16a0654132cf41fdd881222f1840e62262a17c332865df
   .claude/skills/ait-refactoring/evals/triggers.json: sha256:7b51ccdb24ae299bf475cd9bcb7364a5e777ef00f2bf4c9e3bd08761a1413c48
   .claude/skills/ait-release/SKILL.md: sha256:4af3c8929fe0eca930d7522621995d8eccc16cfeb86dd8a2dbba0cdec7b32668
@@ -20337,13 +20423,13 @@ local_deployed_file_hashes:
   .claude/skills/ait-req-validation/SKILL.md: sha256:5d4b282e76f00228ea5b9aba03698328f2f14dd4d5ff01c146ad140fc2212411
   .claude/skills/ait-req-validation/evals/result-scenarios.json: sha256:1370964dfa27b4740f23740d5bcc4f7d0206cfed975c52345cabff69c9cd916a
   .claude/skills/ait-req-validation/evals/triggers.json: sha256:51f0be0044202c0e2e11d90b11cb97e79eeddfe6b09be05a76ecb3b7f223ac0d
-  .claude/skills/ait-routing/SKILL.md: sha256:d64be9e1b6feaeadbebb80a556c27936744f7c79fb785f199972394ab6f73d58
+  .claude/skills/ait-routing/SKILL.md: sha256:d9d7c049815015506014fe61b8ba5d8a27164a3a5fc0da69800987ccfff971e1
   .claude/skills/ait-routing/evals/result-scenarios.json: sha256:13fe6e9f6295f6cec949aa9cccc116a8f8f0eece2406e18563f39fadf944ae4e
   .claude/skills/ait-routing/evals/triggers.json: sha256:568769476ad7b8c50c3589127f8ac1aaf31d3efce54265716cf962b29ce2750f
   .claude/skills/ait-routing/references/complexity-in-software-development.md: sha256:f7f4672dc680347d6af3380193c854518e309f653038cc898ebce29e27cd462e
   .claude/skills/ait-routing/references/complexity-reduction-tools.md: sha256:e6bd34d7ac19c4c2175790bebb0a97e99ecf6886ba2d40a98dfd72681f91a838
   .claude/skills/ait-routing/references/repository-transition.md: sha256:98fe42c66384fa188333623ff486116033e49e45673279fe83b3007daa53eaa8
-  .claude/skills/ait-routing/references/skill-index.md: sha256:f31bcae6e14cbd9eb5b55b9a509746f0a7806e6cd03a84272b3b707ef2b93288
+  .claude/skills/ait-routing/references/skill-index.md: sha256:94952e2ae25ca68111aaf371387dec910a3e782cef57e79d13b3dc62ba22e853
   .claude/skills/ait-routing/references/task-execution.md: sha256:3d49e2f504dae4215a87308c57503e5a7040516fe99241fa8f7a3536e7df56e5
   .claude/skills/ait-scrum/SKILL.md: sha256:d592e5d0f2315a2999dbacdbdf9dbd12250f2433ebb3effc32a46461a352ca1a
   .claude/skills/ait-scrum/evals/triggers.json: sha256:e04873eaeb1ca9cf70ef88ff8ecc119b9e1293bd06f7058a9e0d1d57e4968749

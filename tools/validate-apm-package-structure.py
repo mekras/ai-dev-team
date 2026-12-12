@@ -50,6 +50,7 @@ REQUIRED_SKILLS = {
     "ait-ux-audit",
     "ait-docs-structure-audit",
     "ait-docs-structure-design",
+    "ait-docs-refactoring",
     "ait-docs-structure-rules",
     "ait-hypotheses",
     "ait-impact-analysis",

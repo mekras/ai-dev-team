@@ -14,6 +14,7 @@
     --edge: #687a8b;
     --basis: #00766e;
     --impact: #426588;
+    --reference: #975214;
     --membership: #674098;
     --incoming: #00766e;
     --outgoing: #975214;
@@ -27,6 +28,7 @@
   .legend .membership::before { content: "┄→ "; color: var(--membership); }
   .legend .basis { --edge-color: var(--basis); }
   .legend .impact { --edge-color: var(--impact); }
+  .legend .reference { --edge-color: var(--reference); }
   .incoming { --edge-color: var(--incoming); }
   .outgoing { --edge-color: var(--outgoing); }
   .frame { overflow: auto; border: 1px solid var(--border); border-radius: .75rem; }
@@ -80,7 +82,9 @@
   .wall .project-node {
     border-color: var(--impact); font-weight: 650;
   }
-  .wall .layer-title-node { font-size: 19px; font-weight: 720; }
+  .wall .source-node { height: 39px; padding: 3px 6px; font-size: .82rem; }
+  .wall .source-node span { -webkit-line-clamp: 2; }
+  .wall .source-node.untraced { background: var(--surface); }
   .wall .layer-hub { border: 2px solid var(--membership); }
   .wall .node:focus-visible { outline: 3px solid var(--selected); outline-offset: 2px; }
   .toolbar {
@@ -125,7 +129,7 @@
   @media (prefers-color-scheme: dark) {
     :root {
       --edge: #9fb3c5; --membership: #bf9fe7; --incoming: #67d7c9; --outgoing: #ffba79;
-      --basis: #72d6bf; --impact: #a4c7f5;
+      --basis: #72d6bf; --impact: #a4c7f5; --reference: #ffba79;
     }
   }
   @media (max-width: 42rem) { body { padding: .9rem; } }
@@ -140,12 +144,14 @@
 </main>
 <script id="ontology-data" type="application/json">__ONTOLOGY_DATA__</script>
 <script>
-  const { graph, cards } = JSON.parse(document.querySelector("#ontology-data").textContent);
+  const { graph, cards, sources } = JSON.parse(document.querySelector("#ontology-data").textContent);
   const view = document.querySelector("#view");
   const backToGraph = document.querySelector("#back-to-graph");
   const nodes = new Map(graph.nodes.map(node => [node.id, node]));
   const requirements = new Map(cards.map(card => [card.id, card]));
-  const routes = new Map([...nodes.keys(), ...requirements.keys()]
+  const corpus = new Map(sources.map(source => [source.id, source]));
+  const concepts = { id: "knowledge-concepts", title: "Понятийный аппарат" };
+  const routes = new Map([...nodes.keys(), ...requirements.keys(), ...corpus.keys(), concepts.id]
     .map(id => [encodeURIComponent(id), id]));
   let observer;
 
@@ -166,9 +172,10 @@
     return item.id ? "#" + encodeURIComponent(item.id) : item.href;
   }
 
-  function renderDetails(title, items) {
+  function renderDetails(title, items, open = false) {
     if (!items.length) return;
     const details = element("details");
+    details.open = open;
     const list = element("ul", null, "links");
     for (const item of items) {
       const row = element("li");
@@ -238,7 +245,7 @@
     canvas.height = Math.round(map.offsetHeight * scale);
     const context = canvas.getContext("2d");
     context.scale(scale, scale);
-    const boxes = new Map([...map.querySelectorAll(".node")].map(node => {
+    const boxes = new Map([...map.querySelectorAll("[data-key]")].map(node => {
       const box = node.getBoundingClientRect();
       return [node.dataset.key, {
         x: (box.left + box.width / 2 - left) / zoom,
@@ -321,6 +328,28 @@
     renderDetails("Входит в узлы проекта", graph.memberships.filter(edge => edge.from === card.id)
       .map(edge => nodes.get(edge.to)));
     renderDetails("Другие связи из карточки", card.related);
+    renderDetails("Источники корпуса в основании", sourcesFor("basis", card.id), true);
+  }
+
+  function sourcesFor(type, id) {
+    return sources.filter(source => source.uses.some(use => use.type === type && (!id || use.id === id)));
+  }
+
+  function renderSource(source) {
+    view.append(element("h2", source.code + " · " + source.title),
+      link("Открыть карточку источника", source.href));
+    if (!source.uses.length) {
+      view.append(element("p", "В проверенных разделах нет прямых ссылок на этот источник."));
+    }
+    renderDetails("Требования, которые опираются на источник",
+      source.uses.filter(use => use.type === "basis"), true);
+    renderDetails("Роли и навыки, где указан источник",
+      source.uses.filter(use => use.type === "reference"), true);
+    renderDetails("Проектные решения, где указан источник",
+      source.uses.filter(use => use.type === "decision"), true);
+    renderDetails("Понятия, которые опираются на источник",
+      source.uses.filter(use => use.type === "concept"), true);
+    renderDetails("Упоминания в отчётах о влиянии", source.reports);
   }
 
   function addViewport(frame, world, map, canvas, edges, width, height) {
@@ -436,20 +465,20 @@
     const projectRows = new Map();
     let y = margin;
 
-    function band(title, tone, rows) {
+    function band(title, tone, height) {
       const background = element("div", null, "layer " + tone);
       Object.assign(background.style, {
         left: margin + "px", top: y + "px", width: bandWidth + "px",
-        height: rows * pitchY + "px",
+        height: height + "px",
       });
       background.setAttribute("aria-hidden", "true");
       map.insertBefore(background, canvas);
-      if (!title) return;
       const heading = element("h2", title, "layer-heading");
       heading.style.left = margin + gap + "px";
       heading.style.top = y + pitchY / 2 + "px";
       heading.style.width = labelWidth - 2 * gap + "px";
       map.append(heading);
+      return background;
     }
 
     function place(item, x, y, projectNode = false) {
@@ -470,12 +499,11 @@
       const items = [...remaining].filter(matches);
       if (!items.length) return;
       items.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
-      band(title, tone, 1);
+      band(title, tone, pitchY);
       items.forEach((item, index) => {
         const nodeX = gridX + gridWidth * (index + 1) / (items.length + 1);
         const nodeY = y + pitchY / 2;
-        const node = place(item, nodeX, nodeY, true);
-        if (!title) node.classList.add("layer-title-node");
+        place(item, nodeX, nodeY, true);
         projectRows.set(item.id, nodeY);
         remaining.delete(item);
       });
@@ -483,7 +511,24 @@
     }
 
     projectLayer("Замысел", "context", node => node.kind === "concept");
-    projectLayer(null, "knowledge", node => node.kind === "knowledge");
+    const knowledge = nodes.get("knowledge");
+    if (knowledge) {
+      const sourcePitch = 47;
+      const height = Math.max(2 * pitchY, Math.ceil(sources.length / columns) * sourcePitch + gap);
+      band(knowledge.title, "knowledge", height).dataset.key = knowledge.id;
+      const labelX = margin + labelWidth / 2;
+      place(concepts, labelX, y + 1.5 * pitchY, true);
+      projectRows.set(knowledge.id, y + height / 2);
+      remaining.delete(knowledge);
+      sources.forEach((source, index) => {
+        const sourceY = y + gap / 2 + (Math.floor(index / columns) + .5) * sourcePitch;
+        const label = source.code + " · " + source.title;
+        const node = place({ ...source, title: label }, gridX + (index % columns + .5) * pitchX, sourceY);
+        node.classList.add("source-node");
+        if (!source.uses.length) node.classList.add("untraced");
+      });
+      y += height + gap;
+    }
     projectLayer("Пользовательский контекст", "context",
       node => ["personas", "use-cases"].includes(node.id));
     projectLayer("Спецификация", "specification", node => node.kind === "requirements",
@@ -517,7 +562,7 @@
           .sort((a, b) => a.weight - b.weight).map(({ card }) => card);
       }
       const rows = Math.ceil(items.length / columns);
-      band(title, tone, rows);
+      band(title, tone, rows * pitchY);
       const usedColumns = Math.min(items.length, columns);
       const rowX = gridX + (gridWidth - usedColumns * pitchX) / 2;
       items.forEach((card, index) => place(card, rowX + (index % columns + .5) * pitchX,
@@ -538,7 +583,7 @@
     function passageFor({ from, to }) {
       const upper = Math.min(projectRows.get(from), projectRows.get(to));
       const lower = Math.max(projectRows.get(from), projectRows.get(to));
-      if (upper >= cardTop || lower <= cardBottom) return;
+      if (!(upper < cardTop && lower > cardBottom)) return;
       return {
         x: margin + bandWidth + (projectOrder.get(from) + 1) * passageWidth / (projectRows.size + 1),
         top: cardTop - gap / 2,
@@ -572,9 +617,24 @@
       passage: passageFor(edge),
     }));
     const memberships = graph.memberships.map(edge => ({ ...edge, type: "membership" }));
+    const sourceEdges = [];
+    if (nodes.has("knowledge")) {
+      const groups = { concept: concepts.id, decision: "decisions", reference: "portable-core" };
+      for (const source of sources) {
+        const targets = new Map(source.uses.map(use => [use.id || groups[use.type], use.type]));
+        for (const [to, type] of targets) {
+          if (type !== "basis" && type !== "concept" && !nodes.has(to)) continue;
+          sourceEdges.push({
+            from: source.id, to, type: type === "basis" || type === "concept" ? "basis" : "reference",
+            bend: 18, passage: passageFor({ from: "knowledge", to }),
+          });
+        }
+      }
+    }
     legend([["basis", "Основание"], ["impact", "Возможное влияние"],
-      ["membership", "Принадлежность к узлу проекта"]]);
-    addViewport(frame, world, map, canvas, [...memberships, ...requirementEdges, ...edges], width, height);
+      ["reference", "Ссылка на источник в роли, навыке или решении"], ["membership", "Принадлежность"]]);
+    addViewport(frame, world, map, canvas, [...memberships, ...sourceEdges, ...requirementEdges, ...edges],
+      width, height);
   }
 
   function renderOverview(id) {
@@ -606,6 +666,9 @@
       .map(edge => describe(edge, edge.to)));
     renderDetails("Требования в составе узла", graph.memberships.filter(edge => edge.to === id)
       .map(edge => requirements.get(edge.from)));
+    if (id === "knowledge") renderDetails("Источники корпуса", sources, true);
+    if (id === "portable-core") renderDetails("Опорные источники ролей и навыков", sourcesFor("reference"));
+    if (id === "decisions") renderDetails("Источники, на которые ссылаются решения", sourcesFor("decision"));
   }
 
   function render() {
@@ -616,7 +679,11 @@
     document.body.classList.toggle("whole-page", id === "overview");
     if (id === "overview") renderWholeGraph();
     else if (requirements.has(id)) renderRequirement(requirements.get(id));
-    else renderOverview(id);
+    else if (corpus.has(id)) renderSource(corpus.get(id));
+    else if (id === concepts.id) {
+      view.append(element("h2", concepts.title));
+      renderDetails("Источники, на которых основаны понятия", sourcesFor("concept"), true);
+    } else renderOverview(id);
   }
 
   const theme = matchMedia("(prefers-color-scheme: dark)");

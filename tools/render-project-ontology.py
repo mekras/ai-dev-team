@@ -8,14 +8,18 @@ from fnmatch import fnmatchcase
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
+import yaml
+
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "docs/05-requirements/README.md"
 GRAPH = ROOT / ".ai-dev-team/project-impact.json"
 OUTPUT = ROOT / ".ai-dev-team/local/ontology-connected.html"
 TEMPLATE = Path(__file__).with_name("project-ontology.html")
+KNOWLEDGE = ROOT / "knowledge"
 
 DEFINITION = re.compile(r"^\[([^\]^]+)\]:\s*(<[^>]+>|\S+)", re.MULTILINE)
+FOOTNOTE = re.compile(r"^\[\^([^\]\n]+)\]:[^\n]*(?:\n[ \t]+[^\n]*)*", re.MULTILINE)
 LINK = re.compile(
     r"(?<!!)\[([^\[\]^][^\[\]]*)\]"
     r"(?:\((<[^>]+>|[^()\s]+)\)|\[([^\[\]]*)\])"
@@ -66,7 +70,7 @@ def read_card_links(cards):
     for path, card in cards.items():
         source = path.read_text(encoding="utf-8")
         definitions = {key.casefold(): value for key, value in DEFINITION.findall(source)}
-        body = re.sub(r"^\[\^.+?\]:.*(?:\n[ \t]+[^\n]*)*", "", source, flags=re.MULTILINE)
+        body = FOOTNOTE.sub("", source)
         parts = SECTION.split(DEFINITION.sub("", body))
         for heading, content in zip(parts[1::2], parts[2::2]):
             if heading not in CARD_SECTIONS:
@@ -116,6 +120,115 @@ def read_card_links(cards):
             card[key] = list(unique.values())
 
 
+def sections_with_citations(path):
+    source = path.read_text(encoding="utf-8")
+    definitions = {key.casefold(): value for key, value in DEFINITION.findall(source)}
+    footnotes = {match[1].casefold(): match[0].split("]:", 1)[1]
+                 for match in FOOTNOTE.finditer(source)}
+    parts = SECTION.split(DEFINITION.sub("", FOOTNOTE.sub("", source)))
+    for heading, content in zip(parts[1::2], parts[2::2]):
+        if heading == "Связи":
+            content = "\n".join(line for line in content.splitlines()
+                                if line.strip().lower().startswith("- опирается на"))
+        notes = (footnotes.get(key.casefold(), "") for key in re.findall(r"\[\^([^\]]+)\]", content))
+        yield heading, "\n".join((content, *notes)), definitions
+
+
+def read_sources(cards):
+    def load(path, key):
+        return yaml.safe_load(path.read_text(encoding="utf-8"))[key]
+
+    sources = {}
+    source_by_path = {}
+    for row in load(KNOWLEDGE / "catalog.yml", "sources"):
+        code = row["id"]
+        directory = (KNOWLEDGE / row["path"]).resolve()
+        source_by_path[directory] = code
+        sources[code] = {
+            "id": f"source:{code}",
+            "code": code,
+            "title": row["title"].replace("`", ""),
+            "href": href(directory / "source.yml"),
+            "uses": [],
+            "reports": [],
+        }
+    statement_source = {item["id"]: item["source_id"]
+                        for item in load(KNOWLEDGE / "index/statements.yml", "statements")}
+
+    def citations(path, text, definitions, *, source_codes=False):
+        found = {}
+        for token in re.findall(r"(?<![\w-])[A-Z][A-Z0-9]*(?:-\d+)?(?![\w-])", text):
+            code = statement_source.get(token)
+            if code is None and source_codes and f"`{token}`" in text:
+                code = token
+            if code in sources:
+                found.setdefault(code, set()).add(token)
+        for match in LINK.finditer(text):
+            label, target, reference = match.groups()
+            target = target or definitions.get((reference or label).casefold())
+            if not target:
+                continue
+            destination, url = link_target(path, target)
+            if destination is None:
+                continue
+            for directory in (destination, *destination.parents):
+                if directory in source_by_path:
+                    found.setdefault(source_by_path[directory], set()).add(label.replace("`", ""))
+                    break
+        return found
+
+    def add_uses(path, headings, item, *, source_codes=False):
+        by_source = {}
+        for heading, text, definitions in sections_with_citations(path):
+            if heading not in headings:
+                continue
+            for code, refs in citations(path, text, definitions, source_codes=source_codes).items():
+                by_source.setdefault(code, set()).update(refs)
+        for code, refs in by_source.items():
+            sources[code]["uses"].append({**item, "detail": ", ".join(sorted(refs))})
+
+    for path, card in cards.items():
+        add_uses(path, BASIS_SECTIONS | {"Связи"}, {
+            "id": card["id"], "title": card["title"], "href": card["href"], "type": "basis",
+        })
+
+    package = ROOT / ".apm"
+    artifacts = [*package.glob("skills/*/SKILL.md"), *package.glob("agents/*.agent.md")]
+    for path in sorted(artifacts):
+        title = path.parent.name if path.name == "SKILL.md" else path.name.removesuffix(".agent.md")
+        add_uses(path, {"Опорные источники"}, {
+            "title": title, "href": href(path), "type": "reference",
+        }, source_codes=True)
+
+    decision_files = [*ROOT.glob("docs/06-architecture/adr/*.md"),
+                      *ROOT.glob("docs/04-product/pdr/*.md")]
+    for path in sorted(decision_files):
+        title = path.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ")
+        add_uses(path, {"Контекст", "Решение", "Связанные материалы", "Трассировка"}, {
+            "title": title, "href": href(path), "type": "decision",
+        })
+
+    concepts = KNOWLEDGE / "concepts.yml"
+    for concept in load(concepts, "concepts"):
+        refs = {}
+        for statement in concept.get("defined_by", []):
+            code = statement_source.get(statement)
+            if code in sources:
+                refs.setdefault(code, []).append(statement)
+        for code, statements in refs.items():
+            sources[code]["uses"].append({
+                "title": concept["primary"], "href": href(concepts),
+                "type": "concept", "detail": ", ".join(statements),
+            })
+
+    for report in sorted((KNOWLEDGE / "index/source-impact").glob("*.md")):
+        content = report.read_text(encoding="utf-8")
+        title = content.splitlines()[0].removeprefix("# ").replace("`", "")
+        for code in citations(report, content, {}, source_codes=True):
+            sources[code]["reports"].append({"title": title, "href": href(report)})
+    return sorted(sources.values(), key=lambda source: (not source["uses"], source["code"]))
+
+
 def read_graph(cards):
     graph = json.loads(GRAPH.read_text(encoding="utf-8"))
     memberships = []
@@ -147,7 +260,7 @@ def read_graph(cards):
 def main():
     cards = read_cards()
     read_card_links(cards)
-    data = {"cards": list(cards.values()), "graph": read_graph(cards)}
+    data = {"cards": list(cards.values()), "graph": read_graph(cards), "sources": read_sources(cards)}
     # Значения из Markdown не должны закрывать элемент script.
     json_text = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     page = TEMPLATE.read_text(encoding="utf-8").replace("__ONTOLOGY_DATA__", json_text)
