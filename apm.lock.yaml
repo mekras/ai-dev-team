@@ -1,13 +1,13 @@
 lockfile_version: '2'
-generated_at: '2026-12-12T03:25:33.875265+00:00'
+generated_at: '2026-12-14T15:38:47.924139+00:00'
 apm_version: 0.33.0
 dependencies:
 - repo_url: mekras/apm-marketplace
   name: ai-agent-supervisor
   host: github.com
-  resolved_commit: ea0048bb36f0e11595d0b923e34922f4169f33cd
-  resolved_ref: ai-agent-supervisor--v2.13.0
-  version: 2.13.0
+  resolved_commit: d15b86c3a0f2d24a002d053266d56ea3a181bc5d
+  resolved_ref: ai-agent-supervisor--v2.13.1
+  version: 2.13.1
   virtual_path: packages/ai-agent-supervisor
   is_virtual: true
   package_type: apm_package
@@ -562,13 +562,13 @@ dependencies:
     .agents/skills/ai-apm-update/evals/result-scenarios.json: sha256:fcb8b506d70b9817a5e0e91d97dc82538906ff70bc4d00fddec7673d6e6afa4a
     .agents/skills/ai-apm-update/evals/triggers.json: sha256:cc027f54905ec621e682ea7f2e60f55e80254d6a1e67300415086ab491a5bd9c
     .agents/skills/ai-audit-agent-rules/README.md: sha256:fe4d80da91d70f0dfe0b8d3e465c228c6df7f0b6d63e814bcdb33ffe25d6f186
-    .agents/skills/ai-audit-agent-rules/SKILL.md: sha256:60916d59d3af9a7ef88ce27261d3a0d722381079002bdfce9764bed3a50369ff
+    .agents/skills/ai-audit-agent-rules/SKILL.md: sha256:09d4629100cc3a798ea3f5b2832221fb22daa8b43d863f08d19680c959dbe423
     .agents/skills/ai-audit-agent-rules/agents/openai.yaml: sha256:c01b999a2394d1675737866e94bb9f174ad1cf8b32d2f38c5a71c66193b204cd
-    .agents/skills/ai-audit-agent-rules/evals/result-scenarios.json: sha256:7cc1a913a8a5a082fc2c558f62f4cabc56c1aeec7b076931683a421181d2a814
+    .agents/skills/ai-audit-agent-rules/evals/result-scenarios.json: sha256:2ae21fbcf34a9db6f345f85e74f8408f342fb803fd2e7d74d17acaa9207d11ca
     .agents/skills/ai-audit-agent-rules/evals/triggers.json: sha256:6c35d612969efb9282f64b83d90260159246d72718a37eacb10b639bc47057dd
-    .agents/skills/ai-audit-agent-rules/references/audit-checklist.md: sha256:57e53a1a807a2dc23374e88bf93853c37b5b5c562f86ba74d9706c491635158e
+    .agents/skills/ai-audit-agent-rules/references/audit-checklist.md: sha256:228b3fdab9f132da95f38d4ecfe7fa7c6e2547e2f4fc83635e3a62893c8401fb
     .agents/skills/ai-audit-agent-rules/references/automation-checks.md: sha256:bea6a6f4a9cfe0000fcc1a0169c1ae326aed54f563a320b0e60b84c5e9fa49ae
-    .agents/skills/ai-audit-agent-rules/references/rule-delivery.md: sha256:ff35f180975697fb6d7443ebd95e72e61fafc4148a7dc0b93de16e293fd9d028
+    .agents/skills/ai-audit-agent-rules/references/rule-delivery.md: sha256:489ce26df76d9eee17d8aec02a16093e78a3791166aa706c226fd82e38bdc13d
     .agents/skills/ai-evidence-collection/README.md: sha256:cb130a1bff08301a8472dfa84e9978c297de0818e88125d3fada7f1eb691483c
     .agents/skills/ai-evidence-collection/SKILL.md: sha256:32dd2a8f5def6b08bd75a8b77c6cd20bb76b49f7ee7832aa568ecd726645efec
     .agents/skills/ai-evidence-collection/agents/openai.yaml: sha256:57aab093e62b4181c3f757c6ef140a36c4101332c14ccef19769bec02f5c8ad1
@@ -576,9 +576,9 @@ dependencies:
     .agents/skills/ai-evidence-collection/evals/triggers.json: sha256:8d255ccb7d220340f9a9ab6483b989b7c6c955de835555076a26bf0dd279db97
     .agents/skills/ai-evidence-collection/references/data-collection-procedure.md: sha256:3fd5021f707985d66f48a1374b0db247177e960c12e0b0071896289b8075c44a
     .agents/skills/ai-human-communication/README.md: sha256:6b000f411cddc8187f67a50805031758520191d70ef609465e30c1a213828309
-    .agents/skills/ai-human-communication/SKILL.md: sha256:50eb90310feeea00fcb5590cdf8c8e54b5447671796156f94a2f3158ea224358
+    .agents/skills/ai-human-communication/SKILL.md: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
     .agents/skills/ai-human-communication/agents/openai.yaml: sha256:77e9a274e2e9f1c27ceea61b896bc0b1a5e77304bcd128d56e4e11e39d44c9f7
-    .agents/skills/ai-human-communication/evals/result-scenarios.json: sha256:f8bea238ddf2c0a1f57c6b1fed98cb1cab603d0b3e76576628302094d31525b1
+    .agents/skills/ai-human-communication/evals/result-scenarios.json: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
     .agents/skills/ai-human-communication/evals/triggers.json: sha256:f28b4bffd0bcab2c81e9ea52c5b7ace383f7826a766b246ccbef90716919b2d5
     .agents/skills/ai-model-analysis/README.md: sha256:def69afe40b9493df80173ff37fb4dc81ead392770ee12cfccff2d05c6d876f2
     .agents/skills/ai-model-analysis/SKILL.md: sha256:5edc4815f3ac6917f90fcce0f1db4383779fab77722b4b989d2ee4fd1857eb57
@@ -593,7 +593,7 @@ dependencies:
     .agents/skills/ai-rule-failure-analysis/README.md: sha256:bc2cad850215198aad9f09cd616b55e72f6d859e92635a1e5a9c70504977034f
     .agents/skills/ai-rule-failure-analysis/SKILL.md: sha256:126034498887c36ac82fbc737d5d1f73fa3e61b7e962b99c5728e2cf9aa65781
     .agents/skills/ai-rule-failure-analysis/agents/openai.yaml: sha256:dead7b65a43ae2947d45ef187bb30e931c3a4bbdcc4b53efbcef3b506f5b8b04
-    .agents/skills/ai-rule-failure-analysis/evals/result-scenarios.json: sha256:dd5325e750a456724405f4c60d8c4747983b8cff39e7fbfbb97e29b26cd81dca
+    .agents/skills/ai-rule-failure-analysis/evals/result-scenarios.json: sha256:22f1d7e2c018c45ed21dfa4d26d84af0d0a51577238b9ed573f971acd3a4845a
     .agents/skills/ai-rule-failure-analysis/evals/triggers.json: sha256:c8b46792bf5d52d1bb190b3519039ac9da85065a066ff2a4a494d6b453eb281c
     .agents/skills/ai-session-handoff/README.md: sha256:dcb4235f762d8bea1816e25e97e852d29853efacbaacfd16a52f965c9e148d0e
     .agents/skills/ai-session-handoff/SKILL.md: sha256:d0e0a0cccac25842801bf4d6c23aa3800b3dd0afb42c3771133eb0c61e872f0a
@@ -813,13 +813,13 @@ dependencies:
     .claude/skills/ai-apm-update/evals/result-scenarios.json: sha256:fcb8b506d70b9817a5e0e91d97dc82538906ff70bc4d00fddec7673d6e6afa4a
     .claude/skills/ai-apm-update/evals/triggers.json: sha256:cc027f54905ec621e682ea7f2e60f55e80254d6a1e67300415086ab491a5bd9c
     .claude/skills/ai-audit-agent-rules/README.md: sha256:fe4d80da91d70f0dfe0b8d3e465c228c6df7f0b6d63e814bcdb33ffe25d6f186
-    .claude/skills/ai-audit-agent-rules/SKILL.md: sha256:60916d59d3af9a7ef88ce27261d3a0d722381079002bdfce9764bed3a50369ff
+    .claude/skills/ai-audit-agent-rules/SKILL.md: sha256:09d4629100cc3a798ea3f5b2832221fb22daa8b43d863f08d19680c959dbe423
     .claude/skills/ai-audit-agent-rules/agents/openai.yaml: sha256:c01b999a2394d1675737866e94bb9f174ad1cf8b32d2f38c5a71c66193b204cd
-    .claude/skills/ai-audit-agent-rules/evals/result-scenarios.json: sha256:7cc1a913a8a5a082fc2c558f62f4cabc56c1aeec7b076931683a421181d2a814
+    .claude/skills/ai-audit-agent-rules/evals/result-scenarios.json: sha256:2ae21fbcf34a9db6f345f85e74f8408f342fb803fd2e7d74d17acaa9207d11ca
     .claude/skills/ai-audit-agent-rules/evals/triggers.json: sha256:6c35d612969efb9282f64b83d90260159246d72718a37eacb10b639bc47057dd
-    .claude/skills/ai-audit-agent-rules/references/audit-checklist.md: sha256:57e53a1a807a2dc23374e88bf93853c37b5b5c562f86ba74d9706c491635158e
+    .claude/skills/ai-audit-agent-rules/references/audit-checklist.md: sha256:228b3fdab9f132da95f38d4ecfe7fa7c6e2547e2f4fc83635e3a62893c8401fb
     .claude/skills/ai-audit-agent-rules/references/automation-checks.md: sha256:bea6a6f4a9cfe0000fcc1a0169c1ae326aed54f563a320b0e60b84c5e9fa49ae
-    .claude/skills/ai-audit-agent-rules/references/rule-delivery.md: sha256:ff35f180975697fb6d7443ebd95e72e61fafc4148a7dc0b93de16e293fd9d028
+    .claude/skills/ai-audit-agent-rules/references/rule-delivery.md: sha256:489ce26df76d9eee17d8aec02a16093e78a3791166aa706c226fd82e38bdc13d
     .claude/skills/ai-evidence-collection/README.md: sha256:cb130a1bff08301a8472dfa84e9978c297de0818e88125d3fada7f1eb691483c
     .claude/skills/ai-evidence-collection/SKILL.md: sha256:32dd2a8f5def6b08bd75a8b77c6cd20bb76b49f7ee7832aa568ecd726645efec
     .claude/skills/ai-evidence-collection/agents/openai.yaml: sha256:57aab093e62b4181c3f757c6ef140a36c4101332c14ccef19769bec02f5c8ad1
@@ -827,9 +827,9 @@ dependencies:
     .claude/skills/ai-evidence-collection/evals/triggers.json: sha256:8d255ccb7d220340f9a9ab6483b989b7c6c955de835555076a26bf0dd279db97
     .claude/skills/ai-evidence-collection/references/data-collection-procedure.md: sha256:3fd5021f707985d66f48a1374b0db247177e960c12e0b0071896289b8075c44a
     .claude/skills/ai-human-communication/README.md: sha256:6b000f411cddc8187f67a50805031758520191d70ef609465e30c1a213828309
-    .claude/skills/ai-human-communication/SKILL.md: sha256:50eb90310feeea00fcb5590cdf8c8e54b5447671796156f94a2f3158ea224358
+    .claude/skills/ai-human-communication/SKILL.md: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
     .claude/skills/ai-human-communication/agents/openai.yaml: sha256:77e9a274e2e9f1c27ceea61b896bc0b1a5e77304bcd128d56e4e11e39d44c9f7
-    .claude/skills/ai-human-communication/evals/result-scenarios.json: sha256:f8bea238ddf2c0a1f57c6b1fed98cb1cab603d0b3e76576628302094d31525b1
+    .claude/skills/ai-human-communication/evals/result-scenarios.json: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
     .claude/skills/ai-human-communication/evals/triggers.json: sha256:f28b4bffd0bcab2c81e9ea52c5b7ace383f7826a766b246ccbef90716919b2d5
     .claude/skills/ai-model-analysis/README.md: sha256:def69afe40b9493df80173ff37fb4dc81ead392770ee12cfccff2d05c6d876f2
     .claude/skills/ai-model-analysis/SKILL.md: sha256:5edc4815f3ac6917f90fcce0f1db4383779fab77722b4b989d2ee4fd1857eb57
@@ -844,7 +844,7 @@ dependencies:
     .claude/skills/ai-rule-failure-analysis/README.md: sha256:bc2cad850215198aad9f09cd616b55e72f6d859e92635a1e5a9c70504977034f
     .claude/skills/ai-rule-failure-analysis/SKILL.md: sha256:126034498887c36ac82fbc737d5d1f73fa3e61b7e962b99c5728e2cf9aa65781
     .claude/skills/ai-rule-failure-analysis/agents/openai.yaml: sha256:dead7b65a43ae2947d45ef187bb30e931c3a4bbdcc4b53efbcef3b506f5b8b04
-    .claude/skills/ai-rule-failure-analysis/evals/result-scenarios.json: sha256:dd5325e750a456724405f4c60d8c4747983b8cff39e7fbfbb97e29b26cd81dca
+    .claude/skills/ai-rule-failure-analysis/evals/result-scenarios.json: sha256:22f1d7e2c018c45ed21dfa4d26d84af0d0a51577238b9ed573f971acd3a4845a
     .claude/skills/ai-rule-failure-analysis/evals/triggers.json: sha256:c8b46792bf5d52d1bb190b3519039ac9da85065a066ff2a4a494d6b453eb281c
     .claude/skills/ai-session-handoff/README.md: sha256:dcb4235f762d8bea1816e25e97e852d29853efacbaacfd16a52f965c9e148d0e
     .claude/skills/ai-session-handoff/SKILL.md: sha256:d0e0a0cccac25842801bf4d6c23aa3800b3dd0afb42c3771133eb0c61e872f0a
@@ -1051,10 +1051,10 @@ dependencies:
     .claude/skills/ai-work-result-evaluation/evals/result-scenarios.json: sha256:0f0a57642528cc999c5390f266c465498404112eaae07325424e4ce785c4c6a1
     .claude/skills/ai-work-result-evaluation/evals/triggers.json: sha256:ed39ad95629b336e9d89b31ac6bbada0644f1df5c1aecbc1b1517fd003f6b594
     .claude/skills/ai-work-result-evaluation/references/work-result-evaluation.md: sha256:1baf4f21269ab900baeec61c375ef81d434d419897b78d32d0c1075e885acf37
-  content_hash: sha256:4c349e9ef08f77be22d82f4136b19faa1af5b1d77174d03c7c6c61729de64d77
+  content_hash: sha256:378698b9297171b8dc236160a2e71e57c697ac3cec5f3609e68924a510431b53
   constraint: ^2.0.0
-  resolved_tag: ai-agent-supervisor--v2.13.0
-  resolved_at: '2026-12-05T08:32:31+00:00'
+  resolved_tag: ai-agent-supervisor--v2.13.1
+  resolved_at: '2026-12-14T15:38:41+00:00'
   declared_license: MIT
 - repo_url: mekras/apm-marketplace
   name: ai-russian-language
@@ -1112,7 +1112,7 @@ dependencies:
   content_hash: sha256:bba2be4a9efcb2bae632075f196ba7e8740e046d5fda466cec65c22658936b42
   constraint: ^2.0.0
   resolved_tag: ai-russian-language--v2.1.8
-  resolved_at: '2026-12-05T08:32:31+00:00'
+  resolved_at: '2026-12-14T15:38:41+00:00'
   declared_license: MIT
 - repo_url: mekras/apm-marketplace
   name: project-knowledge-corpus
@@ -2138,7 +2138,7 @@ dependencies:
   content_hash: sha256:cdf242e2a498fdbe68e08f44f2891c38becb05189d11b0c4013d6b4b85ab0e0b
   constraint: ^1.0.0
   resolved_tag: project-knowledge-corpus--v1.1.3
-  resolved_at: '2026-12-05T08:32:31+00:00'
+  resolved_at: '2026-12-14T15:38:41+00:00'
   declared_license: MIT
 - repo_url: talkstream/ru-text
   name: ru-text
@@ -2372,7 +2372,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:60916d59d3af9a7ef88ce27261d3a0d722381079002bdfce9764bed3a50369ff
+  content_hash: sha256:09d4629100cc3a798ea3f5b2832221fb22daa8b43d863f08d19680c959dbe423
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-audit-agent-rules/agents/openai.yaml
@@ -2390,7 +2390,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:7cc1a913a8a5a082fc2c558f62f4cabc56c1aeec7b076931683a421181d2a814
+  content_hash: sha256:2ae21fbcf34a9db6f345f85e74f8408f342fb803fd2e7d74d17acaa9207d11ca
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-audit-agent-rules/evals/triggers.json
@@ -2408,7 +2408,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:57e53a1a807a2dc23374e88bf93853c37b5b5c562f86ba74d9706c491635158e
+  content_hash: sha256:228b3fdab9f132da95f38d4ecfe7fa7c6e2547e2f4fc83635e3a62893c8401fb
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-audit-agent-rules/references/automation-checks.md
@@ -2426,7 +2426,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:ff35f180975697fb6d7443ebd95e72e61fafc4148a7dc0b93de16e293fd9d028
+  content_hash: sha256:489ce26df76d9eee17d8aec02a16093e78a3791166aa706c226fd82e38bdc13d
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-evidence-collection
@@ -2516,7 +2516,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:50eb90310feeea00fcb5590cdf8c8e54b5447671796156f94a2f3158ea224358
+  content_hash: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-human-communication/agents/openai.yaml
@@ -2534,7 +2534,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:f8bea238ddf2c0a1f57c6b1fed98cb1cab603d0b3e76576628302094d31525b1
+  content_hash: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-human-communication/evals/triggers.json
@@ -2687,7 +2687,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:dd5325e750a456724405f4c60d8c4747983b8cff39e7fbfbb97e29b26cd81dca
+  content_hash: sha256:22f1d7e2c018c45ed21dfa4d26d84af0d0a51577238b9ed573f971acd3a4845a
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-rule-failure-analysis/evals/triggers.json
@@ -7511,7 +7511,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:60916d59d3af9a7ef88ce27261d3a0d722381079002bdfce9764bed3a50369ff
+  content_hash: sha256:09d4629100cc3a798ea3f5b2832221fb22daa8b43d863f08d19680c959dbe423
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-audit-agent-rules/agents/openai.yaml
@@ -7529,7 +7529,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:7cc1a913a8a5a082fc2c558f62f4cabc56c1aeec7b076931683a421181d2a814
+  content_hash: sha256:2ae21fbcf34a9db6f345f85e74f8408f342fb803fd2e7d74d17acaa9207d11ca
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-audit-agent-rules/evals/triggers.json
@@ -7547,7 +7547,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:57e53a1a807a2dc23374e88bf93853c37b5b5c562f86ba74d9706c491635158e
+  content_hash: sha256:228b3fdab9f132da95f38d4ecfe7fa7c6e2547e2f4fc83635e3a62893c8401fb
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-audit-agent-rules/references/automation-checks.md
@@ -7565,7 +7565,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:ff35f180975697fb6d7443ebd95e72e61fafc4148a7dc0b93de16e293fd9d028
+  content_hash: sha256:489ce26df76d9eee17d8aec02a16093e78a3791166aa706c226fd82e38bdc13d
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-evidence-collection
@@ -7655,7 +7655,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:50eb90310feeea00fcb5590cdf8c8e54b5447671796156f94a2f3158ea224358
+  content_hash: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-human-communication/agents/openai.yaml
@@ -7673,7 +7673,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:f8bea238ddf2c0a1f57c6b1fed98cb1cab603d0b3e76576628302094d31525b1
+  content_hash: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-human-communication/evals/triggers.json
@@ -7826,7 +7826,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:dd5325e750a456724405f4c60d8c4747983b8cff39e7fbfbb97e29b26cd81dca
+  content_hash: sha256:22f1d7e2c018c45ed21dfa4d26d84af0d0a51577238b9ed573f971acd3a4845a
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-rule-failure-analysis/evals/triggers.json
