@@ -48,7 +48,6 @@ REQUIRED_SKILLS = {
     "ait-code-testing",
     "ait-ux-design",
     "ait-ux-audit",
-    "ait-docs-structure-audit",
     "ait-docs-structure-design",
     "ait-docs-refactoring",
     "ait-docs-structure-rules",
@@ -131,7 +130,7 @@ ORGANIZATION_PRINCIPLE_SKILLS = {
     "ait-architecture",
     "ait-code-construction",
     "ait-code-review",
-    "ait-docs-structure-audit",
+    "ait-docs-refactoring",
     "ait-docs-structure-design",
     "ait-docs-structure-rules",
 }
@@ -443,9 +442,9 @@ def check_decision_status_scenarios() -> None:
 def check_decision_initiative_contract() -> None:
     required_markers = {
         "docs/05-requirements/functional/ФТ-008.md": (
-            "Отказ заказчика фиксируется в состоянии проекта",
+            "Отказ человека фиксируется в состоянии проекта",
             "договор журнала",
-            "при первом значимом решении, принятом заказчиком в диалоге",
+            "при первом значимом решении, принятом человеком в диалоге",
             "незаписанное решение",
         ),
         "docs/05-requirements/functional/ФТ-007.md": (
@@ -466,7 +465,7 @@ def check_decision_initiative_contract() -> None:
         ".apm/skills/ait-docs-structure-design/SKILL.md": (
             "Сначала предложи договор журнала",
             "Первую запись предлагай только",
-            "Отказ заказчика",
+            "Отказ человека",
             "без нового запроса",
         ),
         ".apm/skills/ait-docs-structure-design/evals/result-scenarios.json": (
@@ -1304,7 +1303,7 @@ def check_human_readable_communication_contract() -> None:
             "коды состояний или требования без преобразования",
             "по знаниям читателя и контексту",
             "Не придумывай название ради ссылки",
-            "проверка ожидает решения владельца",
+            "проверка ожидает решения человека",
             "`waiting_decision`",
         ),
         ".apm/skills/ait-project-revalidation/evals/result-scenarios.json": (
@@ -1911,7 +1910,7 @@ def check_result_acceptance_contract() -> None:
         ),
         ".apm/skills/ait-routing/evals/result-scenarios.json": (
             "ait-routing-routing-result-handoff-for-acceptance",
-            "не выдавать успешные автоматические тесты за решение заказчика",
+            "не выдавать успешные автоматические тесты за решение человека",
         ),
         ".apm/skills/ait-routing/SKILL.md": (
             "ai-work-result-evaluation",
@@ -2421,7 +2420,7 @@ def check_project_impact_graph_contract() -> None:
             "review_stages",
             "общий граф проекта",
         ),
-        ".apm/skills/ait-docs-structure-audit/SKILL.md": (
+        ".apm/skills/ait-docs-refactoring/SKILL.md": (
             "смысловой артефакт",
             "единый граф проекта",
         ),
