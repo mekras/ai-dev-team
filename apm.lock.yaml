@@ -1,13 +1,13 @@
 lockfile_version: '2'
-generated_at: '2026-12-28T17:47:07.525626+00:00'
+generated_at: '2027-01-02T08:56:47.570804+00:00'
 apm_version: 0.33.0
 dependencies:
 - repo_url: mekras/apm-marketplace
   name: ai-agent-supervisor
   host: github.com
-  resolved_commit: d15b86c3a0f2d24a002d053266d56ea3a181bc5d
-  resolved_ref: ai-agent-supervisor--v2.13.1
-  version: 2.13.1
+  resolved_commit: 0b287adbbba36d7419f08da80700919f0eee5b28
+  resolved_ref: ai-agent-supervisor--v2.13.2
+  version: 2.13.2
   virtual_path: packages/ai-agent-supervisor
   is_virtual: true
   package_type: apm_package
@@ -576,9 +576,9 @@ dependencies:
     .agents/skills/ai-evidence-collection/evals/triggers.json: sha256:8d255ccb7d220340f9a9ab6483b989b7c6c955de835555076a26bf0dd279db97
     .agents/skills/ai-evidence-collection/references/data-collection-procedure.md: sha256:3fd5021f707985d66f48a1374b0db247177e960c12e0b0071896289b8075c44a
     .agents/skills/ai-human-communication/README.md: sha256:6b000f411cddc8187f67a50805031758520191d70ef609465e30c1a213828309
-    .agents/skills/ai-human-communication/SKILL.md: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
+    .agents/skills/ai-human-communication/SKILL.md: sha256:8ba31e4a12cc47c36757bd6fd51666ea0ca527f0aa35b57cde2aea5dbb9c9931
     .agents/skills/ai-human-communication/agents/openai.yaml: sha256:77e9a274e2e9f1c27ceea61b896bc0b1a5e77304bcd128d56e4e11e39d44c9f7
-    .agents/skills/ai-human-communication/evals/result-scenarios.json: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
+    .agents/skills/ai-human-communication/evals/result-scenarios.json: sha256:981f9af6aa5e88d69f7459eb44096f2c85bdcab7c22d76f20e1a5a8191bc2c39
     .agents/skills/ai-human-communication/evals/triggers.json: sha256:f28b4bffd0bcab2c81e9ea52c5b7ace383f7826a766b246ccbef90716919b2d5
     .agents/skills/ai-model-analysis/README.md: sha256:def69afe40b9493df80173ff37fb4dc81ead392770ee12cfccff2d05c6d876f2
     .agents/skills/ai-model-analysis/SKILL.md: sha256:5edc4815f3ac6917f90fcce0f1db4383779fab77722b4b989d2ee4fd1857eb57
@@ -827,9 +827,9 @@ dependencies:
     .claude/skills/ai-evidence-collection/evals/triggers.json: sha256:8d255ccb7d220340f9a9ab6483b989b7c6c955de835555076a26bf0dd279db97
     .claude/skills/ai-evidence-collection/references/data-collection-procedure.md: sha256:3fd5021f707985d66f48a1374b0db247177e960c12e0b0071896289b8075c44a
     .claude/skills/ai-human-communication/README.md: sha256:6b000f411cddc8187f67a50805031758520191d70ef609465e30c1a213828309
-    .claude/skills/ai-human-communication/SKILL.md: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
+    .claude/skills/ai-human-communication/SKILL.md: sha256:8ba31e4a12cc47c36757bd6fd51666ea0ca527f0aa35b57cde2aea5dbb9c9931
     .claude/skills/ai-human-communication/agents/openai.yaml: sha256:77e9a274e2e9f1c27ceea61b896bc0b1a5e77304bcd128d56e4e11e39d44c9f7
-    .claude/skills/ai-human-communication/evals/result-scenarios.json: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
+    .claude/skills/ai-human-communication/evals/result-scenarios.json: sha256:981f9af6aa5e88d69f7459eb44096f2c85bdcab7c22d76f20e1a5a8191bc2c39
     .claude/skills/ai-human-communication/evals/triggers.json: sha256:f28b4bffd0bcab2c81e9ea52c5b7ace383f7826a766b246ccbef90716919b2d5
     .claude/skills/ai-model-analysis/README.md: sha256:def69afe40b9493df80173ff37fb4dc81ead392770ee12cfccff2d05c6d876f2
     .claude/skills/ai-model-analysis/SKILL.md: sha256:5edc4815f3ac6917f90fcce0f1db4383779fab77722b4b989d2ee4fd1857eb57
@@ -1051,10 +1051,10 @@ dependencies:
     .claude/skills/ai-work-result-evaluation/evals/result-scenarios.json: sha256:0f0a57642528cc999c5390f266c465498404112eaae07325424e4ce785c4c6a1
     .claude/skills/ai-work-result-evaluation/evals/triggers.json: sha256:ed39ad95629b336e9d89b31ac6bbada0644f1df5c1aecbc1b1517fd003f6b594
     .claude/skills/ai-work-result-evaluation/references/work-result-evaluation.md: sha256:1baf4f21269ab900baeec61c375ef81d434d419897b78d32d0c1075e885acf37
-  content_hash: sha256:378698b9297171b8dc236160a2e71e57c697ac3cec5f3609e68924a510431b53
+  content_hash: sha256:66da4baf9c0e245148dd7bd880949ca86a7cd18b056b945639cfef190e345f9c
   constraint: ^2.0.0
-  resolved_tag: ai-agent-supervisor--v2.13.1
-  resolved_at: '2026-12-14T15:38:41+00:00'
+  resolved_tag: ai-agent-supervisor--v2.13.2
+  resolved_at: '2027-01-02T08:56:40+00:00'
   declared_license: MIT
 - repo_url: mekras/apm-marketplace
   name: ai-russian-language
@@ -1112,7 +1112,7 @@ dependencies:
   content_hash: sha256:bba2be4a9efcb2bae632075f196ba7e8740e046d5fda466cec65c22658936b42
   constraint: ^2.0.0
   resolved_tag: ai-russian-language--v2.1.8
-  resolved_at: '2026-12-14T15:38:41+00:00'
+  resolved_at: '2027-01-02T08:56:40+00:00'
   declared_license: MIT
 - repo_url: mekras/apm-marketplace
   name: project-knowledge-corpus
@@ -2138,7 +2138,7 @@ dependencies:
   content_hash: sha256:cdf242e2a498fdbe68e08f44f2891c38becb05189d11b0c4013d6b4b85ab0e0b
   constraint: ^1.0.0
   resolved_tag: project-knowledge-corpus--v1.1.3
-  resolved_at: '2026-12-14T15:38:41+00:00'
+  resolved_at: '2027-01-02T08:56:40+00:00'
   declared_license: MIT
 - repo_url: talkstream/ru-text
   name: ru-text
@@ -2516,7 +2516,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
+  content_hash: sha256:8ba31e4a12cc47c36757bd6fd51666ea0ca527f0aa35b57cde2aea5dbb9c9931
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-human-communication/agents/openai.yaml
@@ -2534,7 +2534,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
+  content_hash: sha256:981f9af6aa5e88d69f7459eb44096f2c85bdcab7c22d76f20e1a5a8191bc2c39
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/ai-human-communication/evals/triggers.json
@@ -7655,7 +7655,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:dccef0f20848e4156e68adf0d0c502970ab225dccc0ac7b1c328ef6849a5527a
+  content_hash: sha256:8ba31e4a12cc47c36757bd6fd51666ea0ca527f0aa35b57cde2aea5dbb9c9931
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-human-communication/agents/openai.yaml
@@ -7673,7 +7673,7 @@ deployments:
   owners:
   - mekras/apm-marketplace/packages/ai-agent-supervisor
   active_owner: mekras/apm-marketplace/packages/ai-agent-supervisor
-  content_hash: sha256:f6bd2ac611747e39678f74027b0829333965ac5e8b061d1d277bd31751e6509d
+  content_hash: sha256:981f9af6aa5e88d69f7459eb44096f2c85bdcab7c22d76f20e1a5a8191bc2c39
 - kind: project-relative
   target: claude
   value: .claude/skills/ai-human-communication/evals/triggers.json
